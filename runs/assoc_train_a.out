@@ -1,0 +1,5 @@
+340 train / 60 held-out windows
+ABLATION: features [4] zeroed
+scorer parameters: 161
+cauchy baseline: train 10.478 deg  heldout 10.210 deg
+epoch   1  train  10.467  heldout  10.060  (10s) *

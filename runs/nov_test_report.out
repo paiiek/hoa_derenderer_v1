@@ -1,0 +1,33 @@
+arm means / medians (classic_cond SI-SDR):
+  soft_knownk        mean +4.55  median +4.90  angle median 4.32
+  hard_knownk        mean +3.40  median +4.31  angle median 5.77
+  A1 bk3_soft        mean +4.22  median +4.38  angle median 4.26
+  A2 bk3_gated       mean +3.04  median +4.04  angle median 5.21
+  A3 bk2_soft(d13)   mean +2.02  median +0.84  angle median 4.32
+  A4 softglobal16    mean +4.98  median +5.67  angle median 3.80
+  A5 softlearn       mean +4.92  median +5.43  angle median 4.26
+
+A1 k-hat accuracy 126/160 = 78.8% [71.8%, 84.4%]  confusion k=2 -> [0, 68, 9], k=3 -> [0, 25, 58]
+A3 (d13) k-hat accuracy 75/160 = 46.9%; counters agree on 91/160 windows
+
+Pre-registered hypotheses (verdict on the Bonferroni CI):
+H1 A1 - soft_knownk          n=160  mean -0.32 [-0.68,+0.03]  Bonf(m=5) [-0.81,+0.12]  median +0.00  wins/losses/ties 14/19/127 (42.4%)  angle -1.35 [-2.24,-0.61]
+   H1 non-inferiority (Bonf lower > -0.5): FAIL
+   ... counted right         n=126  mean +0.00 [+0.00,+0.00]  Bonf(m=5) [+0.00,+0.00]  median +0.00  wins/losses/ties 0/0/126 (0.0%)  angle +0.00 [+0.00,+0.00]
+   ... counted wrong         n= 34  mean -1.52 [-3.13,+0.04]  Bonf(m=5) [-3.59,+0.53]  median -1.06  wins/losses/ties 14/19/1 (42.4%)  angle -6.37 [-9.97,-3.27]
+H2 A1 - A2                   n=160  mean +1.19 [+0.64,+1.75]  Bonf(m=5) [+0.47,+1.92]  median +0.05  wins/losses/ties 124/36/0 (77.5%)  angle -6.69 [-8.67,-4.74]
+   H2 soft>hard under blind k: PASS
+H3 A1 - A3                   n=160  mean +2.20 [+1.53,+2.93]  Bonf(m=5) [+1.33,+3.16]  median +0.00  wins/losses/ties 56/12/92 (82.4%)  angle +0.93 [+0.31,+1.71]
+   H3 existence counter > d13: PASS
+H4 A4 - soft_knownk          n=160  mean +0.43 [+0.21,+0.67]  Bonf(m=5) [+0.15,+0.74]  median +0.19  wins/losses/ties 120/40/0 (75.0%)  angle -1.29 [-2.21,-0.50]
+   H4 smoothness prior: PASS
+H5 A5 - soft_knownk          n=160  mean +0.37 [+0.00,+0.77]  Bonf(m=5) [-0.11,+0.89]  median +0.01  wins/losses/ties 89/71/0 (55.6%)  angle -1.55 [-2.43,-0.81]
+   H5 learned weight: FAIL
+
+Context (not hypotheses):
+A1 - hard_knownk             n=160  mean +0.82 [+0.17,+1.47]  Bonf(m=5) [-0.01,+1.66]  median +0.04  wins/losses/ties 112/48/0 (70.0%)  angle -8.59 [-10.81,-6.45]
+A2 - hard_knownk             n=160  mean -0.37 [-0.76,+0.00]  Bonf(m=5) [-0.89,+0.13]  median +0.00  wins/losses/ties 10/23/127 (30.3%)  angle -1.90 [-3.12,-0.82]
+A3 - hard_knownk             n=160  mean -1.39 [-2.29,-0.48]  Bonf(m=5) [-2.58,-0.20]  median +0.01  wins/losses/ties 85/75/0 (53.1%)  angle -9.52 [-11.87,-7.26]
+A4 - hard_knownk             n=160  mean +1.57 [+0.98,+2.20]  Bonf(m=5) [+0.81,+2.42]  median +0.32  wins/losses/ties 124/36/0 (77.5%)  angle -8.53 [-10.86,-6.24]
+A5 - hard_knownk             n=160  mean +1.52 [+0.95,+2.14]  Bonf(m=5) [+0.77,+2.31]  median +0.05  wins/losses/ties 102/58/0 (63.8%)  angle -8.79 [-11.08,-6.58]
+soft_knownk - hard_knownk    n=160  mean +1.14 [+0.62,+1.68]  Bonf(m=5) [+0.45,+1.86]  median +0.05  wins/losses/ties 122/38/0 (76.2%)  angle -7.23 [-9.28,-5.25]

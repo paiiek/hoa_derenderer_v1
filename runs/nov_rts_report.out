@@ -1,0 +1,11 @@
+hard20         n=160 mean +7.15 median +8.28  angle median 4.93
+soft           n=160 mean +7.69 median +8.29  angle median 4.78
+softfb         n=160 mean +7.84 median +8.50  angle median 4.76
+softglobal16   n=160 mean +8.09 median +9.14  angle median 4.10
+
+softrts        n=160 mean +8.07 median +9.19  angle median 3.94
+  softrts - hard20: paired mean +0.92 [+0.57, +1.28] dB  median +0.24  wins/losses 124/36 (77.5%)  angle -3.84 [-5.13, -2.67] deg
+  softrts - soft: paired mean +0.38 [+0.25, +0.52] dB  median +0.17  wins/losses 130/30 (81.2%)  angle -0.80 [-0.89, -0.70] deg
+  softrts - softfb: paired mean +0.23 [+0.08, +0.39] dB  median +0.13  wins/losses 116/44 (72.5%)  angle -0.89 [-1.26, -0.66] deg
+  softrts - softglobal16: paired mean -0.02 [-0.14, +0.11] dB  median -0.01  wins/losses 74/86 (46.2%)  angle -0.18 [-0.26, -0.10] deg
+

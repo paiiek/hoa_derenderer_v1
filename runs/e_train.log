@@ -1,0 +1,16 @@
+  [0/1468] fold3_room21_mix001 f80 k=1 hard  15.4 soft  15.4
+  [100/1468] fold3_room21_mix014 f80 k=2 hard  86.2 soft  22.5
+  [200/1468] fold3_room21_mix023 f40 k=1 hard  12.9 soft  12.9
+  [300/1468] fold3_room21_mix028 f280 k=1 hard   8.5 soft  10.8
+  [400/1468] fold3_room12_mix001 f200 k=1 hard 123.1 soft 124.4
+  [500/1468] fold3_room12_mix003 f3320 k=2 hard   9.3 soft  20.6
+  [600/1468] fold3_room12_mix009 f840 k=2 hard  76.8 soft  64.3
+  [700/1468] fold3_room13_mix003 f1840 k=1 hard  17.5 soft  13.0
+  [800/1468] fold3_room13_mix008 f1440 k=1 hard  16.4 soft  15.9
+  [900/1468] fold3_room4_mix008 f1400 k=1 hard  74.9 soft  12.1
+  [1000/1468] fold3_room6_mix003 f1400 k=1 hard  74.2 soft  19.0
+  [1100/1468] fold3_room6_mix005 f1920 k=1 hard 133.3 soft  99.6
+  [1200/1468] fold3_room7_mix002 f2600 k=1 hard  35.9 soft  12.7
+  [1300/1468] fold3_room7_mix005 f2400 k=1 hard  79.7 soft  37.1
+  [1400/1468] fold3_room9_mix005 f40 k=1 hard  95.7 soft  23.5
+wrote runs/e_starss23_train.json  n=1468

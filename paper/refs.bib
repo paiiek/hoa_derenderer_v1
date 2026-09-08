@@ -1,0 +1,286 @@
+% References for the HOA de-rendering paper.
+%
+% STATUS TAGS -- read before submission:
+%   [VERIFIED]   checked directly against the publisher page, arXiv abstract, or
+%                the actual source file, during the 2026-08-25 sweep.
+% All entries were verified on 2026-08-25 against the publisher page, the arXiv
+% abstract, or the source file itself. One correction came out of that pass:
+% Traa & Smaragdis is MLSP 2014 (IEEE 6958891), not 2013 as first drafted.
+
+% [VERIFIED] IEEE Xplore document 6855047, ICASSP 2014, Florence.
+@inproceedings{chakrabarty2014,
+  author    = {Chakrabarty, Soumitro and Kowalczyk, Konrad and Taseska, Maja and Habets, Emanu\"{e}l A. P.},
+  title     = {Extended {K}alman filter with probabilistic data association for
+               multiple non-concurrent speaker localization in reverberant environments},
+  booktitle = {Proc. ICASSP},
+  year      = {2014}
+}
+
+% [VERIFIED] canonical PDA reference.
+@article{barshalom1975,
+  author  = {Bar-Shalom, Yaakov and Tse, Edison},
+  title   = {Tracking in a cluttered environment with probabilistic data association},
+  journal = {Automatica},
+  volume  = {11},
+  number  = {5},
+  pages   = {451--460},
+  year    = {1975}
+}
+
+% [VERIFIED] the line-process / robust-statistics unification our weight comes from.
+@article{black1996,
+  author  = {Black, Michael J. and Rangarajan, Anand},
+  title   = {On the unification of line processes, outlier rejection, and robust
+             statistics with applications in early vision},
+  journal = {International Journal of Computer Vision},
+  volume  = {19},
+  number  = {1},
+  pages   = {57--91},
+  year    = {1996}
+}
+
+% [VERIFIED] arXiv:2111.00030 -- soft assignment inside the TRAINING loss.
+@inproceedings{adavanne2021,
+  author    = {Adavanne, Sharath and Politis, Archontis and Virtanen, Tuomas},
+  title     = {Differentiable tracking-based training of deep learning sound source localizers},
+  booktitle = {Proc. WASPAA},
+  year      = {2021}
+}
+
+% [VERIFIED] parameters.py of the DCASE SELD baselines (2023, 2024, 2025):
+%   thresh_unify = 15  "Threshold of unification for inference in degrees"
+%   lad_doa_thresh = 20
+@misc{dcase_baseline,
+  author       = {{DCASE Community}},
+  title        = {{DCASE} sound event localization and detection baseline},
+  howpublished = {\url{https://github.com/partha2409/DCASE2024_seld_baseline}}
+}
+
+% [VERIFIED] arXiv:2409.04843 title/authors/abstract. Simulation only.
+% [VERIFIED] arXiv:2409.04843. Trajectory-conditioned separation with mutual
+% localisation/separation refinement; SIMULATION ONLY, which is why it is cited
+% as the nearest neighbour rather than compared against.
+% [VERIFIED 2026-08-28] TASLP vol. 33, pp. 2337-2348, 2025 (IEEE Xplore 11027436); arXiv:2409.04843 is the preprint.
+@article{wu2025trajectories,
+  author  = {Wu, Donghang and Wu, Xihong and Qu, Tianshu},
+  title   = {Leveraging sound source trajectories for universal sound separation},
+  journal = {IEEE/ACM TASLP},
+  volume  = {33},
+  pages   = {2337--2348},
+  year    = {2025}
+}
+
+% [VERIFIED] Springer 10.1007/978-3-540-69568-4_10, CLEAR 2006, LNCS 4122.
+% Generalises an iterated EKF to a PDAF (with a clutter model) and then to a
+% JPDAF keeping a separate state per speaker -- the distinction our PDA-shaped
+% ablation deliberately does NOT implement.
+@incollection{gehrig2006,
+  author    = {Gehrig, Tobias and McDonough, John},
+  title     = {Tracking multiple speakers with probabilistic data association filters},
+  booktitle = {Multimodal Technologies for Perception of Humans (CLEAR)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4122},
+  pages     = {137--150},
+  publisher = {Springer},
+  year      = {2006}
+}
+
+% [VERIFIED] IEEE Xplore 6958891. MLSP 2014, Reims -- corrected from 2013.
+@inproceedings{traa2014,
+  author    = {Traa, Johannes and Smaragdis, Paris},
+  title     = {Multiple speaker tracking with the factorial von {M}ises-{F}isher filter},
+  booktitle = {Proc. MLSP},
+  year      = {2014}
+}
+
+% [VERIFIED] arXiv:2305.11727 -- title, authors, venue and the fact that the
+% mixtures are STATIC, which is why it is cited rather than compared against.
+@article{lluis2023,
+  author  = {Llu\'{i}s, Francesc and Meyer-Kahlen, Nils and Chatziioannou, Vasileios and Hofmann, Alex},
+  title   = {Direction specific ambisonics source separation with end-to-end deep learning},
+  journal = {Acta Acustica},
+  volume  = {7},
+  pages   = {29},
+  year    = {2023}
+}
+
+% [VERIFIED] isca-archive chen25l_interspeech, arXiv:2506.00273.
+% [VERIFIED 2026-08-30] ISCA archive chen25l_interspeech, pp. 943--947; the archive
+% itself lists the second author as "D Shin" (no expanded given name exists).
+@inproceedings{soundsculpt2025,
+  author    = {Chen, Tuochao and Shin, D. and Erdogan, Hakan and Hersek, Sinan},
+  title     = {{SoundSculpt}: Direction and semantics driven ambisonic target sound extraction},
+  booktitle = {Proc. Interspeech},
+  pages     = {943--947},
+  year      = {2025}
+}
+
+% [VERIFIED] DOI 10.1109/ICASSP.2018.8462608, pp. 6802--6806, Calgary.
+@inproceedings{compass2018,
+  author    = {Politis, Archontis and Tervo, Sakari and Pulkki, Ville},
+  title     = {{COMPASS}: Coding and multidirectional parameterization of ambisonic sound scenes},
+  booktitle = {Proc. ICASSP},
+  pages     = {6802--6806},
+  year      = {2018}
+}
+
+% [VERIFIED] arXiv:2411.06399, IEEE/ACM TASLP vol. 33, pp. 2845--2860, 2025.
+% We ran the published mACCDOA-HTSAT-0.567 checkpoint from the authors' repo.
+@article{pseldnets,
+  author  = {Hu, Jinbo and Cao, Yin and Wu, Ming and others},
+  title   = {{PSELDNets}: pre-trained neural networks on a large-scale synthetic
+             dataset for sound event localization and detection},
+  journal = {IEEE/ACM TASLP},
+  volume  = {33},
+  pages   = {2845--2860},
+  year    = {2025}
+}
+
+% [VERIFIED] arXiv:2607.04471, IWAENC 2026. Moving speakers in HOA, evaluated on
+% real dynamic office-meeting recordings, but takes an initial direction and
+% extracts a signal -- it does not return the trajectory.
+@inproceedings{kienegger2026,
+  author    = {Kienegger, Jakob and Peer, Tal and Khanagha, Sina and Gerkmann, Timo},
+  title     = {Weakly guided and autoregressive beamformer parameterization for
+               generalizable moving speaker extraction in higher-order ambisonics},
+  booktitle = {Proc. IWAENC},
+  year      = {2026}
+}
+
+% --- added 2026-08-27 after the review panel (C: required citations) ---
+% [VERIFIED 2026-08-28 against publisher pages: schmidt1986, nadiri2014, leroux2019, vonneumann2022, fortmann1983 all correct]
+@article{schmidt1986,
+  author  = {Schmidt, Ralph O.},
+  title   = {Multiple emitter location and signal parameter estimation},
+  journal = {IEEE Trans. Antennas Propag.},
+  volume  = {34},
+  number  = {3},
+  pages   = {276--280},
+  year    = {1986}
+}
+
+@article{nadiri2014,
+  author  = {Nadiri, Or and Rafaely, Boaz},
+  title   = {Localization of multiple speakers under high reverberation using a
+             spherical microphone array and the direct-path dominance test},
+  journal = {IEEE/ACM Trans. Audio, Speech, Lang. Process.},
+  volume  = {22},
+  number  = {10},
+  pages   = {1494--1505},
+  year    = {2014}
+}
+
+@inproceedings{leroux2019,
+  author    = {Le Roux, Jonathan and Wisdom, Scott and Erdogan, Hakan and Hershey, John R.},
+  title     = {{SDR} -- half-baked or well done?},
+  booktitle = {Proc. ICASSP},
+  pages     = {626--630},
+  year      = {2019}
+}
+
+@inproceedings{vonneumann2022,
+  author    = {von Neumann, Thilo and Kinoshita, Keisuke and Boeddeker, Christoph and
+               Delcroix, Marc and Haeb-Umbach, Reinhold},
+  title     = {{SA-SDR}: A novel loss function for separation of meeting style data},
+  booktitle = {Proc. ICASSP},
+  pages     = {6022--6026},
+  year      = {2022}
+}
+
+@article{fortmann1983,
+  author  = {Fortmann, Thomas E. and Bar-Shalom, Yaakov and Scheffe, Molly},
+  title   = {Sonar tracking of multiple targets using joint probabilistic data association},
+  journal = {IEEE J. Ocean. Eng.},
+  volume  = {8},
+  number  = {3},
+  pages   = {173--184},
+  year    = {1983}
+}
+
+% --- added 2026-08-28 for the existence-mass framing ---
+% VERIFIED 2026-08-28 (ADS 2013ITSP...61.3406R; DOI 10.1109/TSP.2013.2257765):
+% IEEE TSP 61(13):3406-3430, July 2013. Cited for the exact Bernoulli existence
+% update our linearised recursion is compared against.
+@article{ristic2013,
+  author  = {Ristic, Branko and Vo, Ba-Tuong and Vo, Ba-Ngu and Farina, Alfonso},
+  title   = {A tutorial on {B}ernoulli filters: theory, implementation and applications},
+  journal = {IEEE Trans. Signal Process.},
+  volume  = {61},
+  number  = {13},
+  pages   = {3406--3430},
+  year    = {2013}
+}
+
+
+% VERIFIED 2026-08-28 (Semantic Scholar / IEEE TAC 39(6):1237-1241, 1994):
+% IPDA -- the immediate ancestor of our existence recursion (existence
+% probability propagated jointly with the association weight).
+@article{musicki1994,
+  author  = {Mu\v{s}icki, Darko and Evans, Robin and Stankovi\'{c}, Srdjan},
+  title   = {Integrated probabilistic data association},
+  journal = {IEEE Trans. Autom. Control},
+  volume  = {39},
+  number  = {6},
+  pages   = {1237--1241},
+  year    = {1994}
+}
+
+% [VERIFIED 2026-08-30] arXiv:2306.09126 -- title, 12 authors, NeurIPS 2023 Datasets and Benchmarks track.
+@inproceedings{starss23,
+  author    = {Shimada, Kazuki and Politis, Archontis and Sudarsanam, Parthasaarathy and others},
+  title     = {{STARSS23}: An audio-visual dataset of spatial recordings of real scenes with spatiotemporal annotations of sound events},
+  booktitle = {Proc. NeurIPS Datasets and Benchmarks Track},
+  year      = {2023}
+}
+
+% [VERIFIED 2026-08-30] arXiv:2102.06142, ICASSP 2021 pp. 206--210. Object extraction from a
+% channel-based (5.1) render of real cinematic productions; no trajectories, no HOA.
+@inproceedings{arteaga2021,
+  author    = {Arteaga, Daniel and Pons, Jordi},
+  title     = {Multichannel-based learning for audio object extraction},
+  booktitle = {Proc. ICASSP},
+  pages     = {206--210},
+  year      = {2021}
+}
+
+% [VERIFIED 2026-08-30] arXiv:2603.23723, "submitted to the IEEE for possible publication".
+@article{kienegger2026b,
+  author  = {Kienegger, Jakob and Gerkmann, Timo},
+  title   = {Autoregressive guidance of deep spatially selective filters using {Bayesian} tracking for efficient extraction of moving speakers},
+  journal = {arXiv:2603.23723},
+  year    = {2026}
+}
+
+% [VERIFIED 2026-08-30] arXiv:2210.14536, accepted EUSIPCO 2023.
+@inproceedings{diazguerra2023,
+  author    = {Diaz-Guerra, David and Politis, Archontis and Virtanen, Tuomas},
+  title     = {Position tracking of a varying number of sound sources with sliding permutation invariant training},
+  booktitle = {Proc. EUSIPCO},
+  year      = {2023}
+}
+
+% [VERIFIED 2026-08-30] arXiv:1701.03077, CVPR 2019.
+@inproceedings{barron2019,
+  author    = {Barron, Jonathan T.},
+  title     = {A general and adaptive robust loss function},
+  booktitle = {Proc. CVPR},
+  year      = {2019}
+}
+
+% [VERIFIED 2026-08-30] arXiv:1909.01008, DOI 10.1109/TASLP.2020.2990485.
+@article{locata2020,
+  author  = {Evers, Christine and L{\"o}llmann, Heinrich W. and Mellmann, Heinrich and Schmidt, Alexander and Barfuss, Hendrik and Naylor, Patrick A. and Kellermann, Walter},
+  title   = {The {LOCATA} challenge: Acoustic source localization and tracking},
+  journal = {IEEE/ACM TASLP},
+  volume  = {28},
+  pages   = {1620--1643},
+  year    = {2020}
+}
+
+@misc{paik2027v2,
+  author = {Seungryeol Paik},
+  title  = {Counting, Linking and Separating at Once: Set-Prediction
+            De-rendering of Higher-Order Ambisonic Scenes},
+  year   = {2026},
+  note   = {Companion submission, IEEE ICASSP 2027}
+}

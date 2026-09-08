@@ -1,0 +1,15 @@
+  [0/1363] fold4_room23_mix002 f0 k=2 hard  55.1 soft  50.9
+  [100/1363] fold4_room23_mix012 f40 k=1 hard  33.6 soft  27.4
+  [200/1363] fold4_room24_mix005 f1240 k=1 hard 130.2 soft  62.2
+  [300/1363] fold4_room24_mix012 f1320 k=2 hard  32.7 soft  38.5
+  [400/1363] fold4_room10_mix007 f120 k=1 hard  98.4 soft 109.0
+  [500/1363] fold4_room15_mix002 f1600 k=1 hard  14.8 soft  12.8
+  [600/1363] fold4_room15_mix004 f2240 k=2 hard  39.9 soft  20.3
+  [700/1363] fold4_room15_mix008 f880 k=1 hard 134.0 soft 104.3
+  [800/1363] fold4_room16_mix001 f1000 k=1 hard  11.2 soft   9.9
+  [900/1363] fold4_room16_mix007 f960 k=1 hard 175.4 soft 167.3
+  [1000/1363] fold4_room2_mix002 f320 k=1 hard 101.0 soft 103.7
+  [1100/1363] fold4_room2_mix005 f520 k=1 hard  51.7 soft  17.2
+  [1200/1363] fold4_room8_mix002 f200 k=1 hard  54.3 soft  14.6
+  [1300/1363] fold4_room8_mix008 f120 k=1 hard  21.1 soft   9.5
+wrote runs/e_starss23_test.json  n=1363

@@ -1,0 +1,21 @@
+11:33 start combined/hard on cuda:0 pid 66703
+11:33 start combined/soft on cuda:1 pid 66709
+11:33 start snr20/hard on cuda:0 pid 66715
+11:33 start snr20/soft on cuda:1 pid 66721
+11:33 start snr30/hard on cuda:0 pid 66727
+11:33 start snr30/soft on cuda:1 pid 66733
+11:41 start snr10/hard on cuda:0 pid 103489
+11:41 start snr10/soft on cuda:1 pid 103495
+11:41 start mm1/hard on cuda:0 pid 103501
+11:41 start mm1/soft on cuda:1 pid 103507
+11:42 start mm05/hard on cuda:0 pid 104901
+11:42 start mm05/soft on cuda:1 pid 104910
+11:49 start mm2/hard on cuda:0 pid 133752
+11:49 start mm2/soft on cuda:1 pid 133758
+11:49 start ord3/hard on cuda:0 pid 133764
+11:49 start ord3/soft on cuda:1 pid 133770
+11:49 start ddr0/hard on cuda:0 pid 133776
+11:49 start ddr0/soft on cuda:1 pid 134416
+11:58 start ddrm10/hard on cuda:0 pid 151073
+11:58 start ddrm10/soft on cuda:1 pid 151079
+12:02 ALL DONE

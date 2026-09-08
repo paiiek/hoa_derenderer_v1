@@ -1,0 +1,4 @@
+340 train / 60 held-out windows
+scorer parameters: 161
+cauchy baseline: train 10.271 deg  heldout 11.387 deg
+epoch   1  train  10.136  heldout  11.859  (10s)

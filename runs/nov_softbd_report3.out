@@ -1,0 +1,107 @@
+/home/seung/mmhoa/hoa_derender/tools/nov_softbd_report.py:111: RuntimeWarning: All-NaN slice encountered
+  f"{np.nanmedian(xt):.3f} | {np.nanmedian(kp):.1f} |")
+| arm | mean SI-SDR | median | strict mean | median angle | xtalk | keep |
+|---|---|---|---|---|---|---|
+| softbd | +6.04 | +6.91 | +5.73 | 5.16 | 0.524 | 25.9 |
+| softbd2 | -4.17 | -3.36 | +3.13 | 3.31 | 0.000 | 4.6 |
+| softbd1s | +6.04 | +6.91 | +6.46 | 5.16 | 0.524 | 25.9 |
+| bk2_gated | +4.89 | +2.96 | +4.89 | 4.57 | 0.520 | 22.2 |
+| bk2_soft | +5.09 | +2.96 | +5.09 | 4.44 | 0.488 | 22.8 |
+| bk2_system | +5.09 | +2.96 | +5.09 | 4.44 | 0.488 | 22.8 |
+| soft_knownk | +7.69 | +8.29 | +7.69 | 4.78 | 0.508 | 25.5 |
+| hard_knownk | +7.15 | +8.28 | +7.15 | 4.93 | nan | nan |
+softbd1s: the free surplus stem is worth -1.36 dB (median -1.37) on its 50 over-counted windows -- that is what the strict metric takes back
+softbd vs d13: agree 28.7%, softbd correct 68.1%
+softbd2 vs d13: agree 8.8%, softbd2 correct 1.9%
+vs the d13 counter: agree on 28.7% of 160 windows; d13 correct 59.4% (95/160), softbd correct 68.1% (109/160)
+
+=== softbd ===
+k-hat accuracy 68.1% (109/160), under 0.6%, over 31.2%
+  k=2: [0, 41, 50]
+  k=3: [0, 1, 68]
+softbd - bk2_gated: n=160 paired mean +1.14 [+0.27, +2.02]  median +0.03  wins/losses 85/75  angle -1.58 [-2.91, -0.40] deg
+softbd - bk2_gated {STRICT}: n=110 paired mean +2.88 [+1.91, +3.84]  median +3.32  wins/losses 72/38  angle -1.71 [-3.48, -0.15] deg
+softbd - bk2_gated [counted right]: n=109 paired mean +2.94 [+1.96, +3.93]  median +3.38  wins/losses 72/37  angle -1.73 [-3.50, -0.12] deg
+softbd - bk2_gated [counted wrong]: n=51 paired mean -2.69 [-3.91, -1.44]  median -2.66  wins/losses 13/38  angle -1.26 [-3.07, +0.12] deg
+
+softbd - bk2_system: n=160 paired mean +0.95 [+0.06, +1.87]  median -0.00  wins/losses 74/81  angle +1.17 [+0.80, +1.56] deg
+softbd - bk2_system {STRICT}: n=110 paired mean +2.67 [+1.62, +3.75]  median +1.05  wins/losses 62/44  angle +1.47 [+1.04, +1.97] deg
+softbd - bk2_system [counted right]: n=109 paired mean +2.72 [+1.66, +3.80]  median +1.08  wins/losses 62/43  angle +1.48 [+1.04, +1.98] deg
+softbd - bk2_system [counted wrong]: n=51 paired mean -2.84 [-4.04, -1.60]  median -2.77  wins/losses 12/38  angle +0.50 [-0.09, +1.08] deg
+
+softbd - bk2_soft: n=160 paired mean +0.95 [+0.06, +1.87]  median -0.00  wins/losses 74/81  angle +1.17 [+0.80, +1.56] deg
+softbd - bk2_soft {STRICT}: n=110 paired mean +2.67 [+1.62, +3.75]  median +1.05  wins/losses 62/44  angle +1.47 [+1.04, +1.97] deg
+softbd - bk2_soft [counted right]: n=109 paired mean +2.72 [+1.66, +3.80]  median +1.08  wins/losses 62/43  angle +1.48 [+1.04, +1.98] deg
+softbd - bk2_soft [counted wrong]: n=51 paired mean -2.84 [-4.04, -1.60]  median -2.77  wins/losses 12/38  angle +0.50 [-0.09, +1.08] deg
+
+softbd - soft_knownk: n=160 paired mean -1.66 [-2.16, -1.16]  median -0.28  wins/losses 36/118  angle +0.87 [+0.53, +1.23] deg
+softbd - soft_knownk {STRICT}: n=110 paired mean -1.12 [-1.53, -0.72]  median -0.14  wins/losses 24/81  angle +1.03 [+0.64, +1.51] deg
+softbd - soft_knownk [counted right]: n=109 paired mean -1.16 [-1.57, -0.76]  median -0.15  wins/losses 23/81  angle +1.08 [+0.68, +1.54] deg
+softbd - soft_knownk [counted wrong]: n=51 paired mean -2.73 [-3.96, -1.49]  median -2.77  wins/losses 13/37  angle +0.42 [-0.19, +1.01] deg
+
+softbd - hard_knownk: n=160 paired mean -1.11 [-1.68, -0.55]  median -0.15  wins/losses 59/101  angle -2.18 [-3.45, -1.02] deg
+softbd - hard_knownk {STRICT}: n=110 paired mean -0.40 [-0.91, +0.14]  median -0.05  wins/losses 46/64  angle -2.58 [-4.27, -1.14] deg
+softbd - hard_knownk [counted right]: n=109 paired mean -0.41 [-0.94, +0.12]  median -0.05  wins/losses 45/64  angle -2.56 [-4.22, -1.09] deg
+softbd - hard_knownk [counted wrong]: n=51 paired mean -2.61 [-3.84, -1.35]  median -2.26  wins/losses 14/37  angle -1.37 [-3.15, +0.01] deg
+
+
+=== softbd1s ===
+k-hat accuracy 68.1% (109/160), under 0.6%, over 31.2%
+  k=2: [0, 41, 50]
+  k=3: [0, 1, 68]
+softbd1s - bk2_gated: n=160 paired mean +1.14 [+0.27, +2.02]  median +0.03  wins/losses 85/75  angle -1.58 [-2.91, -0.40] deg
+softbd1s - bk2_gated {STRICT}: n=160 paired mean +1.57 [+0.75, +2.39]  median +0.03  wins/losses 85/75  angle -1.58 [-2.91, -0.40] deg
+softbd1s - bk2_gated [counted right]: n=109 paired mean +2.94 [+1.96, +3.93]  median +3.38  wins/losses 72/37  angle -1.73 [-3.50, -0.12] deg
+softbd1s - bk2_gated [counted wrong]: n=51 paired mean -2.69 [-3.91, -1.44]  median -2.66  wins/losses 13/38  angle -1.26 [-3.07, +0.12] deg
+
+softbd1s - bk2_system: n=160 paired mean +0.95 [+0.06, +1.87]  median -0.00  wins/losses 74/81  angle +1.17 [+0.80, +1.56] deg
+softbd1s - bk2_system {STRICT}: n=160 paired mean +1.37 [+0.54, +2.24]  median -0.04  wins/losses 73/83  angle +1.17 [+0.80, +1.56] deg
+softbd1s - bk2_system [counted right]: n=109 paired mean +2.72 [+1.66, +3.80]  median +1.08  wins/losses 62/43  angle +1.48 [+1.04, +1.98] deg
+softbd1s - bk2_system [counted wrong]: n=51 paired mean -2.84 [-4.04, -1.60]  median -2.77  wins/losses 12/38  angle +0.50 [-0.09, +1.08] deg
+
+softbd1s - bk2_soft: n=160 paired mean +0.95 [+0.06, +1.87]  median -0.00  wins/losses 74/81  angle +1.17 [+0.80, +1.56] deg
+softbd1s - bk2_soft {STRICT}: n=160 paired mean +1.37 [+0.54, +2.24]  median -0.04  wins/losses 73/83  angle +1.17 [+0.80, +1.56] deg
+softbd1s - bk2_soft [counted right]: n=109 paired mean +2.72 [+1.66, +3.80]  median +1.08  wins/losses 62/43  angle +1.48 [+1.04, +1.98] deg
+softbd1s - bk2_soft [counted wrong]: n=51 paired mean -2.84 [-4.04, -1.60]  median -2.77  wins/losses 12/38  angle +0.50 [-0.09, +1.08] deg
+
+softbd1s - soft_knownk: n=160 paired mean -1.66 [-2.16, -1.16]  median -0.28  wins/losses 36/118  angle +0.87 [+0.53, +1.23] deg
+softbd1s - soft_knownk {STRICT}: n=160 paired mean -1.23 [-1.65, -0.80]  median -0.47  wins/losses 35/120  angle +0.87 [+0.53, +1.23] deg
+softbd1s - soft_knownk [counted right]: n=109 paired mean -1.16 [-1.57, -0.76]  median -0.15  wins/losses 23/81  angle +1.08 [+0.68, +1.54] deg
+softbd1s - soft_knownk [counted wrong]: n=51 paired mean -2.73 [-3.96, -1.49]  median -2.77  wins/losses 13/37  angle +0.42 [-0.19, +1.01] deg
+
+softbd1s - hard_knownk: n=160 paired mean -1.11 [-1.68, -0.55]  median -0.15  wins/losses 59/101  angle -2.18 [-3.45, -1.02] deg
+softbd1s - hard_knownk {STRICT}: n=160 paired mean -0.69 [-1.19, -0.17]  median -0.22  wins/losses 59/101  angle -2.18 [-3.45, -1.02] deg
+softbd1s - hard_knownk [counted right]: n=109 paired mean -0.41 [-0.94, +0.12]  median -0.05  wins/losses 45/64  angle -2.56 [-4.22, -1.09] deg
+softbd1s - hard_knownk [counted wrong]: n=51 paired mean -2.61 [-3.84, -1.35]  median -2.26  wins/losses 14/37  angle -1.37 [-3.15, +0.01] deg
+
+
+=== softbd2 ===
+k-hat accuracy 1.9% (3/160), under 98.1%, over 0.0%
+  k=2: [89, 2, 0]
+  k=3: [54, 14, 1]
+softbd2 - bk2_gated: n=160 paired mean -9.06 [-10.19, -7.91]  median -8.89  wins/losses 18/142  angle -3.19 [-4.86, -1.60] deg
+softbd2 - bk2_gated {STRICT}: n=160 paired mean -1.76 [-2.90, -0.61]  median -0.82  wins/losses 74/86  angle -3.19 [-4.86, -1.60] deg
+softbd2 - bk2_gated [counted right]: n=3 paired mean -8.51 [-24.49, +5.13]  median -6.17  wins/losses 1/2  angle +29.64 [+6.98, +49.86] deg
+softbd2 - bk2_gated [counted wrong]: n=157 paired mean -9.07 [-10.16, -7.95]  median -8.89  wins/losses 17/140  angle -3.81 [-5.34, -2.48] deg
+
+softbd2 - bk2_system: n=160 paired mean -9.26 [-10.36, -8.15]  median -8.97  wins/losses 14/146  angle -0.44 [-1.51, +0.68] deg
+softbd2 - bk2_system {STRICT}: n=160 paired mean -1.95 [-3.06, -0.83]  median -0.81  wins/losses 78/82  angle -0.44 [-1.51, +0.68] deg
+softbd2 - bk2_system [counted right]: n=3 paired mean -7.87 [-24.52, +7.14]  median -6.22  wins/losses 1/2  angle +33.22 [+7.04, +49.91] deg
+softbd2 - bk2_system [counted wrong]: n=157 paired mean -9.28 [-10.34, -8.22]  median -9.11  wins/losses 13/144  angle -1.08 [-1.87, -0.54] deg
+
+softbd2 - bk2_soft: n=160 paired mean -9.26 [-10.36, -8.15]  median -8.97  wins/losses 14/146  angle -0.44 [-1.51, +0.68] deg
+softbd2 - bk2_soft {STRICT}: n=160 paired mean -1.95 [-3.06, -0.83]  median -0.81  wins/losses 78/82  angle -0.44 [-1.51, +0.68] deg
+softbd2 - bk2_soft [counted right]: n=3 paired mean -7.87 [-24.52, +7.14]  median -6.22  wins/losses 1/2  angle +33.22 [+7.04, +49.91] deg
+softbd2 - bk2_soft [counted wrong]: n=157 paired mean -9.28 [-10.34, -8.22]  median -9.11  wins/losses 13/144  angle -1.08 [-1.87, -0.54] deg
+
+softbd2 - soft_knownk: n=160 paired mean -11.87 [-12.81, -10.92]  median -12.45  wins/losses 6/154  angle -0.74 [-1.84, +0.40] deg
+softbd2 - soft_knownk {STRICT}: n=160 paired mean -4.56 [-5.49, -3.59]  median -6.11  wins/losses 40/120  angle -0.74 [-1.84, +0.40] deg
+softbd2 - soft_knownk [counted right]: n=3 paired mean -11.98 [-24.52, -5.21]  median -6.22  wins/losses 0/3  angle +33.79 [+7.04, +49.91] deg
+softbd2 - soft_knownk [counted wrong]: n=157 paired mean -11.86 [-12.82, -10.90]  median -12.45  wins/losses 6/151  angle -1.40 [-2.20, -0.83] deg
+
+softbd2 - hard_knownk: n=160 paired mean -11.32 [-12.35, -10.27]  median -12.10  wins/losses 11/149  angle -3.79 [-5.54, -2.12] deg
+softbd2 - hard_knownk {STRICT}: n=160 paired mean -4.01 [-5.00, -2.97]  median -5.96  wins/losses 46/114  angle -3.79 [-5.54, -2.12] deg
+softbd2 - hard_knownk [counted right]: n=3 paired mean -10.18 [-24.49, +0.12]  median -6.17  wins/losses 1/2  angle +30.29 [+6.98, +49.86] deg
+softbd2 - hard_knownk [counted wrong]: n=157 paired mean -11.34 [-12.37, -10.30]  median -12.29  wins/losses 10/147  angle -4.44 [-6.06, -3.07] deg
+
+

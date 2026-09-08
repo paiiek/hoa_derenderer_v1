@@ -1,0 +1,43 @@
+160 closed-loop rows, 160 paired with soft and hard20, 3 EM iterations
+
+additivity check: max |iter0 - shipped soft| = 0.00e+00 dB (IDENTICAL)
+
+arm means
+  hard20     mean +7.15 median +8.28 angle median 4.93
+  soft       mean +7.69 median +8.29 angle median 4.78
+  closed-loop it0 mean +7.69 median +8.29 angle median 4.78
+  closed-loop it1 mean +7.85 median +8.22 angle median 4.42
+  closed-loop it2 mean +7.78 median +8.30 angle median 4.37
+  closed-loop it3 mean +7.67 median +8.22 angle median 4.35
+
+vs shipped soft (the plan's N2 baseline)
+  it1 - soft                       n=160 paired mean +0.16 [-0.04, +0.37]  median +0.01  wins/losses 81/79  angle -0.47 [-0.60, -0.36] deg
+  it2 - soft                       n=160 paired mean +0.09 [-0.15, +0.33]  median +0.01  wins/losses 82/78  angle -0.49 [-0.63, -0.35] deg
+  it3 - soft                       n=160 paired mean -0.02 [-0.27, +0.24]  median -0.00  wins/losses 79/81  angle -0.40 [-0.59, -0.20] deg
+
+vs hard20
+  it1 - hard20                     n=160 paired mean +0.70 [+0.33, +1.08]  median +0.08  wins/losses 95/65  angle -3.52 [-4.83, -2.34] deg
+  it2 - hard20                     n=160 paired mean +0.63 [+0.23, +1.04]  median +0.08  wins/losses 93/67  angle -3.54 [-4.84, -2.35] deg
+  it3 - hard20                     n=160 paired mean +0.53 [+0.13, +0.94]  median +0.06  wins/losses 92/68  angle -3.45 [-4.72, -2.29] deg
+
+by k, vs shipped soft
+  k=2 it1 - soft                   n= 91 paired mean +0.41 [+0.13, +0.70]  median +0.07  wins/losses 56/35
+  k=2 it2 - soft                   n= 91 paired mean +0.40 [+0.09, +0.74]  median +0.08  wins/losses 58/33
+  k=2 it3 - soft                   n= 91 paired mean +0.30 [-0.04, +0.66]  median +0.06  wins/losses 55/36
+  k=3 it1 - soft                   n= 69 paired mean -0.17 [-0.42, +0.08]  median -0.08  wins/losses 25/44
+  k=3 it2 - soft                   n= 69 paired mean -0.33 [-0.64, -0.04]  median -0.14  wins/losses 24/45
+  k=3 it3 - soft                   n= 69 paired mean -0.45 [-0.79, -0.12]  median -0.17  wins/losses 24/45
+
+TARGET SET -- windows where soft lost > 1 dB to hard20 (n=10, 6% of val)
+  it1 - soft                       n= 10 paired mean +1.92 [+0.74, +3.29]  median +1.52  wins/losses 8/2  angle -0.37 [-0.67, -0.12] deg
+  it2 - soft                       n= 10 paired mean +1.95 [+0.62, +3.37]  median +1.70  wins/losses 8/2  angle -0.44 [-0.87, -0.06] deg
+  it3 - soft                       n= 10 paired mean +1.94 [+0.53, +3.39]  median +1.66  wins/losses 8/2  angle -0.43 [-0.88, -0.02] deg
+  (4/10 of the target windows are k=3)
+
+COMPLEMENT (n=150)
+  it1 - soft                       n=150 paired mean +0.04 [-0.14, +0.23]  median -0.01  wins/losses 73/77
+  it2 - soft                       n=150 paired mean -0.04 [-0.26, +0.19]  median -0.01  wins/losses 74/76
+  it3 - soft                       n=150 paired mean -0.15 [-0.39, +0.09]  median -0.03  wins/losses 71/79
+
+Decision rule (PLAN_NOVELTY_2026-08-28): promotable only if the paired-mean CI
+lower bound vs shipped soft is > 0 AND sign wins > 50%.

@@ -1,0 +1,186 @@
+[  1/160] k=3 soft  5.55 hard20  5.74
+[  2/160] k=3 soft  4.84 hard20  4.91
+[  3/160] k=2 soft  3.93 hard20  4.07
+[  4/160] k=3 soft  4.89 hard20  4.55
+[  5/160] k=3 soft  4.73 hard20 15.12
+[  6/160] k=3 soft  3.86 hard20  3.88
+[  7/160] k=2 soft  4.88 hard20  4.91
+[  8/160] k=3 soft  4.28 hard20  4.37
+[  9/160] k=2 soft  4.32 hard20  4.40
+[ 10/160] k=3 soft  5.21 hard20 31.12
+[ 11/160] k=3 soft  8.57 hard20  8.79
+[ 12/160] k=3 soft  5.38 hard20  5.39
+[ 13/160] k=2 soft  3.81 hard20  4.00
+[ 14/160] k=3 soft  4.81 hard20  4.76
+[ 15/160] k=2 soft  4.22 hard20  4.37
+[ 16/160] k=3 soft  9.14 hard20 21.74
+[ 17/160] k=3 soft  4.67 hard20 22.78
+[ 18/160] k=2 soft  3.74 hard20  3.98
+[ 19/160] k=3 soft  4.79 hard20  4.80
+[ 20/160] k=3 soft  4.08 hard20  4.09
+[ 21/160] k=2 soft  4.48 hard20  4.53
+[ 22/160] k=2 soft  6.16 hard20  6.33
+[ 23/160] k=3 soft  5.95 hard20  5.99
+[ 24/160] k=3 soft  4.99 hard20  5.06
+[ 25/160] k=2 soft  4.34 hard20  4.57
+[ 26/160] k=3 soft  8.60 hard20 11.67
+[ 27/160] k=2 soft  4.53 hard20  4.56
+[ 28/160] k=2 soft  4.39 hard20  4.56
+[ 29/160] k=2 soft  5.01 hard20  5.01
+[ 30/160] k=3 soft  4.55 hard20  4.62
+[ 31/160] k=2 soft  5.28 hard20  5.47
+[ 32/160] k=3 soft  5.14 hard20  5.14
+[ 33/160] k=3 soft  5.73 hard20  6.17
+[ 34/160] k=2 soft  4.72 hard20 38.15
+[ 35/160] k=2 soft  3.92 hard20  4.08
+[ 36/160] k=3 soft  6.82 hard20 11.12
+[ 37/160] k=2 soft  4.09 hard20  4.16
+[ 38/160] k=3 soft  4.00 hard20  4.04
+[ 39/160] k=3 soft  4.36 hard20  4.58
+[ 40/160] k=3 soft  5.71 hard20 28.52
+[ 41/160] k=2 soft  5.64 hard20  5.58
+[ 42/160] k=2 soft  5.25 hard20  5.28
+[ 43/160] k=2 soft  3.93 hard20  4.03
+[ 44/160] k=2 soft  4.31 hard20 24.74
+[ 45/160] k=3 soft  4.46 hard20  4.50
+[ 46/160] k=2 soft  5.76 hard20 41.03
+[ 47/160] k=2 soft  3.61 hard20  3.71
+[ 48/160] k=3 soft  4.21 hard20  4.39
+[ 49/160] k=2 soft  3.80 hard20  3.96
+[ 50/160] k=2 soft  3.82 hard20  4.04
+[ 51/160] k=2 soft  4.84 hard20  4.88
+[ 52/160] k=3 soft  4.29 hard20  4.33
+[ 53/160] k=3 soft  9.06 hard20 52.44
+[ 54/160] k=2 soft  3.79 hard20  4.01
+[ 55/160] k=3 soft  4.82 hard20  4.86
+[ 56/160] k=3 soft  4.23 hard20  4.32
+[ 57/160] k=2 soft  4.40 hard20  4.45
+[ 58/160] k=2 soft  5.84 hard20 36.81
+[ 59/160] k=3 soft  4.93 hard20  5.06
+[ 60/160] k=2 soft  5.61 hard20  5.62
+[ 61/160] k=2 soft  4.00 hard20  4.04
+[ 62/160] k=2 soft  3.93 hard20  4.05
+[ 63/160] k=2 soft  4.31 hard20  4.38
+[ 64/160] k=3 soft  4.37 hard20  4.43
+[ 65/160] k=2 soft  4.78 hard20  4.99
+[ 66/160] k=3 soft  4.62 hard20  4.67
+[ 67/160] k=3 soft  3.64 hard20  3.71
+[ 68/160] k=3 soft  5.04 hard20  5.11
+[ 69/160] k=2 soft  5.95 hard20  5.93
+[ 70/160] k=2 soft  6.61 hard20  6.69
+[ 71/160] k=3 soft  4.85 hard20  4.92
+[ 72/160] k=2 soft  5.98 hard20 35.17
+[ 73/160] k=2 soft  4.65 hard20  4.68
+[ 74/160] k=3 soft  4.23 hard20 16.95
+[ 75/160] k=2 soft  4.06 hard20  4.11
+[ 76/160] k=2 soft  6.60 hard20  6.83
+[ 77/160] k=3 soft  5.03 hard20 39.58
+[ 78/160] k=2 soft  9.95 hard20 11.34
+[ 79/160] k=3 soft  6.71 hard20  6.91
+[ 80/160] k=2 soft  3.82 hard20  4.00
+[ 81/160] k=2 soft  4.34 hard20  4.43
+[ 82/160] k=2 soft  3.85 hard20  4.01
+[ 83/160] k=3 soft  3.56 hard20  3.68
+[ 84/160] k=3 soft  5.05 hard20  5.15
+[ 85/160] k=3 soft  8.44 hard20  9.48
+[ 86/160] k=2 soft  3.79 hard20  3.87
+[ 87/160] k=2 soft  6.99 hard20  7.02
+[ 88/160] k=2 soft  5.68 hard20  5.75
+[ 89/160] k=2 soft  4.11 hard20  4.19
+[ 90/160] k=2 soft  5.43 hard20  5.48
+[ 91/160] k=2 soft  5.37 hard20  5.39
+[ 92/160] k=2 soft  4.46 hard20  4.56
+[ 93/160] k=2 soft 10.26 hard20 13.34
+[ 94/160] k=2 soft  5.93 hard20  6.13
+[ 95/160] k=3 soft  5.39 hard20  5.20
+[ 96/160] k=2 soft  4.05 hard20  4.11
+[ 97/160] k=3 soft  4.71 hard20  4.81
+[ 98/160] k=2 soft  3.78 hard20 28.05
+[ 99/160] k=2 soft  4.13 hard20  4.15
+[100/160] k=2 soft  4.63 hard20  4.94
+[101/160] k=2 soft  3.71 hard20  3.85
+[102/160] k=2 soft  4.80 hard20  4.88
+[103/160] k=3 soft  4.71 hard20  6.30
+[104/160] k=2 soft  4.71 hard20  4.76
+[105/160] k=2 soft  5.26 hard20  5.30
+[106/160] k=3 soft  5.48 hard20  5.43
+[107/160] k=2 soft  4.45 hard20  4.47
+[108/160] k=2 soft 60.67 hard20 74.69
+[109/160] k=2 soft  4.77 hard20  4.87
+[110/160] k=3 soft  3.64 hard20  3.71
+[111/160] k=2 soft  6.23 hard20 16.93
+[112/160] k=3 soft  5.04 hard20  5.22
+[113/160] k=2 soft  5.15 hard20  5.18
+[114/160] k=2 soft  3.89 hard20  4.00
+[115/160] k=2 soft  3.77 hard20  3.89
+[116/160] k=2 soft  4.80 hard20  4.84
+[117/160] k=3 soft  5.41 hard20  5.47
+[118/160] k=3 soft  3.82 hard20  3.82
+[119/160] k=3 soft  4.38 hard20  4.51
+[120/160] k=2 soft  3.32 hard20  3.55
+[121/160] k=3 soft  3.92 hard20  3.95
+[122/160] k=3 soft  4.16 hard20  4.25
+[123/160] k=2 soft  4.89 hard20  4.95
+[124/160] k=2 soft  4.79 hard20  4.98
+[125/160] k=2 soft 11.04 hard20 14.11
+[126/160] k=3 soft  5.70 hard20  5.70
+[127/160] k=2 soft  3.55 hard20  4.79
+[128/160] k=2 soft  4.27 hard20  4.36
+[129/160] k=3 soft  6.94 hard20  6.91
+[130/160] k=3 soft  6.31 hard20  6.34
+[131/160] k=3 soft  7.94 hard20 10.05
+[132/160] k=3 soft  4.86 hard20 17.65
+[133/160] k=2 soft  6.38 hard20  6.77
+[134/160] k=2 soft  4.11 hard20  4.19
+[135/160] k=2 soft  4.04 hard20 23.73
+[136/160] k=2 soft  5.16 hard20  5.30
+[137/160] k=2 soft  3.46 hard20  3.68
+[138/160] k=3 soft  6.97 hard20  5.94
+[139/160] k=3 soft  5.31 hard20  5.30
+[140/160] k=2 soft  6.09 hard20  6.09
+[141/160] k=3 soft  4.57 hard20  4.61
+[142/160] k=2 soft  4.67 hard20  4.73
+[143/160] k=2 soft  6.18 hard20  6.40
+[144/160] k=2 soft  2.74 hard20  2.90
+[145/160] k=2 soft  4.85 hard20  5.05
+[146/160] k=3 soft  5.27 hard20  5.32
+[147/160] k=2 soft  4.30 hard20  4.37
+[148/160] k=3 soft  7.19 hard20  7.26
+[149/160] k=3 soft  4.22 hard20  4.18
+[150/160] k=3 soft  4.75 hard20 26.35
+[151/160] k=2 soft  4.46 hard20  4.59
+[152/160] k=2 soft  5.48 hard20  5.49
+[153/160] k=3 soft  4.86 hard20  4.90
+[154/160] k=3 soft  6.32 hard20 29.88
+[155/160] k=3 soft  5.11 hard20  5.16
+[156/160] k=3 soft  4.99 hard20  4.99
+[157/160] k=2 soft  4.93 hard20  5.00
+[158/160] k=2 soft  4.23 hard20  4.31
+[159/160] k=2 soft  3.83 hard20  4.06
+[160/160] k=2 soft  5.55 hard20  5.57
+
+n=160  objective = per-window MEDIAN angular error (deg)
+
+-- pda: best pda_q0.03_r5_g0.99_l0.001_pd0.99 mean 8.394 deg
+   pda_q0.03_r5_g0.99_l0.001_pd0.99               mean  8.394 median  4.513 delta vs soft +3.003 wins 109/160
+   pda_q0.03_r5_g0.99_l0.0001_pd0.95              mean  8.405 median  4.500 delta vs soft +3.014 wins 110/160
+   pda_q0.03_r5_g0.99_l0.0001_pd0.9               mean  8.561 median  4.511 delta vs soft +3.170 wins 109/160
+   pda_q0.03_r5_g0.99_l0.001_pd0.95               mean  8.586 median  4.585 delta vs soft +3.196 wins 105/160
+   pda_q0.03_r5_g0.999_l0.001_pd0.99              mean  8.637 median  4.476 delta vs soft +3.247 wins 112/160
+   pda_q0.03_r5_g0.999_l0.0001_pd0.9              mean  8.637 median  4.476 delta vs soft +3.247 wins 112/160
+   pda_q0.03_r5_g0.99_l0.0001_pd0.99              mean  8.667 median  4.522 delta vs soft +3.276 wins 109/160
+   pda_q0.03_r5_g0.99_l0.01_pd0.99                mean  8.683 median  4.599 delta vs soft +3.292 wins 105/160
+   pda_q0.03_r5_g0.999_l0.001_pd0.95              mean  8.870 median  4.505 delta vs soft +3.479 wins 107/160
+   pda_q0.03_r5_g0.999_l0.0001_pd0.99             mean  8.984 median  4.476 delta vs soft +3.593 wins 113/160
+   pda_q0.03_r5_g0.99_l0.001_pd0.9                mean  9.003 median  4.590 delta vs soft +3.612 wins 105/160
+   pda_q0.03_r5_g0.999_l0.0001_pd0.95             mean  9.043 median  4.470 delta vs soft +3.652 wins 113/160
+   pda_q0.03_r5_g0.999_l0.01_pd0.99               mean  9.110 median  4.528 delta vs soft +3.719 wins 107/160
+   pda_q0.03_r5_g0.999_l0.001_pd0.9               mean  9.124 median  4.567 delta vs soft +3.734 wins 106/160
+   pda_q0.03_r5_g0.999_l0.01_pd0.95               mean 10.045 median  4.682 delta vs soft +4.655 wins  99/160
+   pda_q0.03_r5_g0.99_l0.01_pd0.95                mean 11.516 median  4.831 delta vs soft +6.125 wins  92/160
+   pda_q0.03_r5_g0.999_l0.01_pd0.9                mean 34.398 median 28.728 delta vs soft +29.007 wins   1/160
+   pda_q0.03_r5_g0.99_l0.01_pd0.9                 mean 36.361 median 32.433 delta vs soft +30.970 wins   0/160
+   worst on grid: pda_q0.03_r5_g0.99_l0.01_pd0.9  mean 36.361
+   soft                                           mean  5.391 median  4.782
+   hard20                                         mean  8.439 median  4.932
+wrote runs/pda_jpda_tune/tuneB_pda.json

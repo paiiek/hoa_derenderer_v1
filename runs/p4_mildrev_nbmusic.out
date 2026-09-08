@@ -1,0 +1,62 @@
+# Joint estimation: traj_head_anechoic head + oracle_traj_anechoic separator
+
+n=200 scenes, seed0=30000000, order 5, all conditions, head step 600, separator step 600.
+
+| conditioning | + model | + unit (classical readout) | k=2 | k=3 |
+|---|---|---|---|---|
+| oracle | **+18.61** [+14.7, +21.1] | +15.26 | +20.37 | +17.37 |
+| head | **+16.64** [+9.2, +20.2] | +13.86 | +19.19 | +13.18 |
+| classical | **+15.02** [+11.2, +18.8] | +12.82 | +17.23 | +13.83 |
+| head_blind | **+16.64** [+9.2, +20.2] | +13.86 | +19.19 | +12.95 |
+| classical_blind | **+8.34** [+2.6, +13.7] | +7.53 | +9.30 | +5.98 |
+| classical_track | **+4.67** [+0.1, +17.6] | +4.82 | +3.72 | +6.24 |
+| classical_gate | **+14.06** [+7.1, +19.3] | +11.88 | +14.40 | +13.51 |
+
+source count (blind, merge at 20deg), n=200:
+
+- accuracy **60%**, 95% Wilson CI [53%, 66%]
+- majority-class baseline **58%** (k is binary here -- read the accuracy against THIS, not against 0)
+- balanced accuracy 63%, MCC +0.27 (chance-corrected; 0 = chance)
+- per-class recall: k=2 43%, k=3 82%
+- confusion: true 2 -> 1: 1, true 2 -> 2: 50, true 2 -> 3: 65, true 3 -> 2: 15, true 3 -> 3: 69
+
+median SA-SDR (cardinality-aware; over-counting is NOT free here): oracle 18.2, head 5.7, classical 14.7, head_blind 8.2, classical_blind 2.9, classical_track 2.1, classical_gate 2.9 dB
+
+median SI-SIR (leakage; SI-SDR cannot separate leaked from distorted): oracle 23.3, head 21.4, classical 20.4, head_blind 21.8, classical_blind 13.9, classical_track 16.5, classical_gate 21.0 dB
+
+
+median angular error (active frames): head **6.6deg**, classical fine grid 3.4deg
+  head: k=2 5.9deg, k=3 7.4deg
+  classical: k=2 3.4deg, k=3 3.5deg
+  head_blind: 6.7deg
+  classical_blind: 4.1deg
+  classical_track: 8.7deg
+  classical_gate: 4.0deg
+
+## Verdict
+
+Paired per-scene deltas, median [95% bootstrap CI over scenes], with the
+SD of the per-scene difference -- the quantity that decides whether an
+effect this size is supportable at this n.
+
+| comparison | delta dB | 95% CI | paired SD |
+|---|---|---|---|
+| head+model vs classical floor (classical+unit) | **+1.52** | [+1.12, +1.98] | 5.1 |
+| cost of estimating the trajectory (head - oracle) | **-1.37** | [-1.68, -0.97] | 4.2 |
+| head vs classical conditioning, same separator | +0.09 | [-0.11, +0.33] | 4.9 |
+| cost of dropping the permutation and count oracles | +0.00 | [+0.00, +0.00] | 1.2 |
+| blind system vs blind classical, nearest neighbour | **+4.78** | [+3.31, +6.45] | 7.8 |
+| blind system vs constant-velocity tracking (a WEAKER competitor) | **+5.70** | [+3.90, +7.33] | 9.2 |
+| **blind system vs gated linking -- the strongest classical arm** | +0.04 | [-0.04, +0.21] | 8.1 |
+| gated linking vs the truth-assisted classical arm | +0.00 | [-0.00, +0.09] | 6.9 |
+
+Leakage, paired the same way (SI-SIR; higher is cleaner):
+
+| comparison | delta dB | 95% CI | paired SD |
+|---|---|---|---|
+| head_blind vs gated linking | **-0.33** | [-0.70, -0.08] | 9.8 |
+| head_blind vs oracle conditioning | **-1.49** | [-1.76, -1.09] | 5.1 |
+
+per-item values written to runs/p4_mildrev_nbmusic.json
+
+Bold delta = CI excludes zero. A delta whose CI straddles zero is a tie, however large it looks.

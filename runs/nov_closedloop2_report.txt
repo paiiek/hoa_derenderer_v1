@@ -1,0 +1,31 @@
+160 paired val windows (ctx=1 / soft / hard20 / ctx=0)
+
+additivity: max |iter0 - shipped soft| = 0.00e+00 dB
+
+arm means
+  hard20     mean +7.149 median +8.280
+  soft       mean +7.694 median +8.287
+  ctx=0 it1  mean +7.851 median +8.223
+  ctx=1 it1  mean +7.919 median +8.288
+
+ctx=1 it1 vs shipped soft (the plan's headline rule)
+  overall                      n=160 mean +0.225 [+0.018, +0.449]  median +0.053  wins/losses 90/70  angle -0.420 [-0.553, -0.296] deg
+
+by k -- rule B is about this line
+  k=2 ctx=1 - soft             n= 91 mean +0.506 [+0.217, +0.821]  median +0.091  wins/losses 61/30
+  k=2 ctx=0 - soft (it1)       n= 91 mean +0.405 [+0.134, +0.701]  median +0.072  wins/losses 56/35
+  k=3 ctx=1 - soft             n= 69 mean -0.147 [-0.389, +0.094]  median -0.127  wins/losses 29/40
+  k=3 ctx=0 - soft (it1)       n= 69 mean -0.171 [-0.422, +0.075]  median -0.085  wins/losses 25/44
+
+TARGET SET (soft loses > 1 dB to hard20, n=10)
+  ctx=1 - soft                 n= 10 mean +1.885 [+0.611, +3.311]  median +1.443  wins/losses 8/2
+  ctx=0 - soft                 n= 10 mean +1.916 [+0.740, +3.293]  median +1.517  wins/losses 8/2
+
+does pooling change anything at all?
+  ctx=1 - ctx=0 (both it1)     n=160 mean +0.068 [+0.009, +0.134]  median -0.008  wins/losses 71/89
+  k=2 ctx=1 - ctx=0            n= 91 mean +0.101 [+0.013, +0.204]  median -0.009  wins/losses 38/53
+  k=3 ctx=1 - ctx=0            n= 69 mean +0.025 [-0.036, +0.090]  median -0.004  wins/losses 33/36
+
+Rule B (pre-stated): the fix works on its own terms if the k=3 paired mean
+vs soft is no longer negative -- CI lower bound above -0.42 AND point estimate >= 0.
+Headline promotion still needs the plan's original rule over all 160.

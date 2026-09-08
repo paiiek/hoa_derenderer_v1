@@ -1,0 +1,184 @@
+11 scenes usable (paired, calibrated, fit R^2 >= 0.95), side=val
+session mixing: piece spans 314 s
+DEGRADE: DegradeSpec(snr_db=None, gain_db=0.0, phase_deg=0.0, order=None, ddr_db=0.0, diffuse_mode='analytic', n_planewave=128, seed=0, name='ddr=0')
+  mix   1 k=3 ids=[50, 41, 55]  oracle_ref  +0.59  head  -6.75  classic  -2.86  ang h/c   8.0/ 11.5
+  mix   2 k=3 ids=[107, 38, 104]  oracle_ref  +3.10  head  -5.58  classic  +3.33  ang h/c  38.3/  4.8
+  mix   3 k=2 ids=[58, 55]  oracle_ref  +7.86  head  -4.59  classic  +7.87  ang h/c  20.6/  3.8
+  mix   4 k=3 ids=[55, 38, 104]  oracle_ref  -3.58  head -11.44  classic  -8.81  ang h/c  26.7/ 47.5
+  mix   5 k=3 ids=[104, 38, 96]  oracle_ref  +1.78  head  -6.41  classic  +1.21  ang h/c  25.4/  8.3
+  mix   6 k=3 ids=[84, 107, 58]  oracle_ref  +8.03  head  -1.15  classic  +8.04  ang h/c  28.2/  3.8
+  mix   7 k=2 ids=[50, 84]  oracle_ref  +7.08  head  +6.86  classic  +6.73  ang h/c   8.7/  4.8
+  mix   8 k=3 ids=[58, 96, 50]  oracle_ref  +0.91  head  -6.20  classic  -9.17  ang h/c  26.2/ 42.0
+  mix   9 k=2 ids=[58, 50]  oracle_ref  +2.52  head  -7.27  classic -13.29  ang h/c  34.5/ 86.5
+  mix  10 k=3 ids=[55, 50, 58]  oracle_ref  -2.78  head -13.09  classic -14.00  ang h/c  34.1/ 44.6
+  mix  11 k=3 ids=[58, 50, 38]  oracle_ref  -2.25  head  -8.03  classic  -5.88  ang h/c  16.0/ 10.0
+  mix  12 k=3 ids=[50, 107, 38]  oracle_ref  +1.96  head  -5.52  classic  -8.85  ang h/c  29.0/ 45.2
+  mix  13 k=2 ids=[58, 55]  oracle_ref  +8.45  head  +0.11  classic  +8.25  ang h/c  10.1/  3.8
+  mix  14 k=3 ids=[107, 55, 104]  oracle_ref  +2.58  head  -7.86  classic -10.52  ang h/c  37.8/ 46.2
+  mix  15 k=2 ids=[50, 58]  oracle_ref  +1.51  head  -8.75  classic -12.75  ang h/c  31.2/ 51.1
+  mix  16 k=3 ids=[55, 41, 50]  oracle_ref  -1.37  head  -5.18  classic -13.45  ang h/c  12.2/ 42.2
+  mix  17 k=3 ids=[55, 38, 58]  oracle_ref  +4.02  head  +0.54  classic  -2.38  ang h/c  21.1/ 33.8
+  mix  18 k=2 ids=[58, 50]  oracle_ref  +3.47  head  -8.85  classic  -4.12  ang h/c   9.9/ 24.4
+  mix  19 k=3 ids=[38, 58, 55]  oracle_ref  +4.51  head  -5.66  classic  +3.38  ang h/c  21.6/  6.4
+  mix  20 k=3 ids=[58, 55, 50]  oracle_ref  +0.56  head -11.35  classic  -8.21  ang h/c  24.1/ 58.4
+  mix  21 k=2 ids=[50, 58]  oracle_ref  +3.45  head  -1.45  classic  -8.55  ang h/c  14.6/ 61.0
+  mix  22 k=2 ids=[50, 55]  oracle_ref  -5.99  head -10.74  classic -16.07  ang h/c  26.5/ 73.8
+  mix  23 k=3 ids=[50, 107, 41]  oracle_ref  -1.42  head  -9.47  classic -11.65  ang h/c  39.3/ 38.9
+  mix  24 k=3 ids=[104, 41, 50]  oracle_ref  -5.19  head -16.33  classic -11.66  ang h/c  24.5/ 47.4
+  mix  25 k=2 ids=[58, 50]  oracle_ref  +1.39  head  -6.69  classic -10.45  ang h/c  28.9/ 59.0
+  mix  26 k=3 ids=[41, 104, 50]  oracle_ref  -6.42  head -16.25  classic -13.72  ang h/c  24.5/ 34.6
+  mix  27 k=2 ids=[58, 50]  oracle_ref  +1.01  head  -6.39  classic -16.34  ang h/c  35.6/ 78.6
+  mix  28 k=2 ids=[38, 58]  oracle_ref  +3.14  head  -5.71  classic  +3.76  ang h/c  28.8/  4.8
+  mix  29 k=2 ids=[38, 41]  oracle_ref  +4.87  head  -3.57  classic  -7.29  ang h/c  40.2/ 55.4
+  mix  30 k=3 ids=[41, 58, 50]  oracle_ref  +0.24  head -10.18  classic  -9.05  ang h/c  30.7/ 39.6
+  mix  31 k=2 ids=[41, 50]  oracle_ref  +3.89  head  -0.93  classic  +3.86  ang h/c  18.6/  4.9
+  mix  32 k=3 ids=[50, 104, 38]  oracle_ref  -3.84  head -14.29  classic -12.79  ang h/c  19.6/ 50.1
+  mix  33 k=3 ids=[104, 55, 50]  oracle_ref  -5.55  head -16.81  classic -12.94  ang h/c  28.4/ 33.8
+  mix  34 k=2 ids=[58, 50]  oracle_ref  +1.83  head -11.70  classic -15.20  ang h/c  54.7/ 49.3
+  mix  35 k=2 ids=[58, 55]  oracle_ref  +8.44  head  +1.57  classic  +8.33  ang h/c  20.8/  4.1
+  mix  36 k=3 ids=[107, 50, 55]  oracle_ref  -2.76  head  -9.50  classic -13.74  ang h/c  33.4/ 51.1
+  mix  37 k=2 ids=[58, 41]  oracle_ref  +9.82  head  +8.33  classic  +9.75  ang h/c   5.5/  4.0
+  mix  38 k=3 ids=[58, 50, 55]  oracle_ref  +0.79  head -10.73  classic  -0.89  ang h/c  16.5/  9.0
+  mix  39 k=3 ids=[50, 38, 104]  oracle_ref  -0.86  head -10.00  classic  -6.30  ang h/c  42.5/ 40.1
+  mix  40 k=3 ids=[55, 50, 58]  oracle_ref  -1.59  head -11.99  classic -10.83  ang h/c  27.6/ 44.9
+  mix  41 k=2 ids=[50, 107]  oracle_ref  +1.88  head  -2.43  classic  +1.95  ang h/c  14.0/  7.6
+  mix  42 k=2 ids=[55, 50]  oracle_ref  +2.33  head  -5.57  classic  -6.65  ang h/c   8.5/  6.5
+  mix  43 k=2 ids=[58, 55]  oracle_ref  +9.03  head  +1.77  classic  +9.01  ang h/c   8.3/  3.4
+  mix  44 k=2 ids=[104, 38]  oracle_ref  +4.79  head  -3.09  classic  +5.23  ang h/c  32.0/  4.7
+  mix  45 k=3 ids=[58, 41, 38]  oracle_ref  +4.89  head  -3.52  classic  -2.01  ang h/c  20.9/ 29.5
+  mix  46 k=2 ids=[55, 50]  oracle_ref  +4.28  head  -6.75  classic  -3.20  ang h/c  17.2/ 29.7
+  mix  47 k=2 ids=[41, 58]  oracle_ref  +7.67  head  -2.60  classic  +7.63  ang h/c  25.7/  3.7
+  mix  48 k=3 ids=[55, 58, 50]  oracle_ref  +0.94  head  -3.85  classic -12.36  ang h/c  26.1/ 35.4
+  mix  49 k=2 ids=[58, 55]  oracle_ref  +8.87  head  -3.04  classic  +8.88  ang h/c  14.8/  3.5
+  mix  50 k=2 ids=[58, 55]  oracle_ref  +5.22  head  -0.52  classic  +3.33  ang h/c  23.6/  6.3
+  mix  51 k=2 ids=[58, 41]  oracle_ref  +8.95  head  +7.97  classic  +8.93  ang h/c   7.1/  4.2
+  mix  52 k=3 ids=[38, 41, 58]  oracle_ref  +5.82  head  -1.01  classic  +5.95  ang h/c  20.2/  4.4
+  mix  53 k=3 ids=[58, 50, 84]  oracle_ref  +0.12  head  -7.35  classic -12.49  ang h/c  34.1/ 72.5
+  mix  54 k=2 ids=[41, 104]  oracle_ref  +5.08  head  -3.99  classic  +5.00  ang h/c  20.2/  4.2
+  mix  55 k=3 ids=[50, 41, 107]  oracle_ref  -0.36  head -12.36  classic  -5.50  ang h/c  37.5/ 25.9
+  mix  56 k=3 ids=[58, 107, 41]  oracle_ref  +6.86  head  +4.82  classic  -2.16  ang h/c   9.9/ 40.4
+  mix  57 k=2 ids=[38, 50]  oracle_ref  +8.38  head  +8.23  classic  +8.41  ang h/c   4.5/  4.6
+  mix  58 k=2 ids=[50, 55]  oracle_ref  +3.73  head  -8.40  classic  -5.83  ang h/c  16.4/ 36.5
+  mix  59 k=3 ids=[38, 96, 55]  oracle_ref  +4.46  head  +0.02  classic  +4.88  ang h/c  14.1/  5.0
+  mix  60 k=2 ids=[55, 50]  oracle_ref  +2.72  head  -4.52  classic  -9.99  ang h/c  10.1/ 61.6
+  mix  61 k=2 ids=[84, 55]  oracle_ref  +8.62  head  +5.43  classic  +8.65  ang h/c   6.5/  3.6
+  mix  62 k=2 ids=[104, 55]  oracle_ref  +6.27  head  -8.93  classic  +6.23  ang h/c  57.4/  3.9
+  mix  63 k=2 ids=[50, 58]  oracle_ref  +3.71  head  -1.11  classic  +3.76  ang h/c  13.9/  4.3
+  mix  64 k=3 ids=[41, 104, 58]  oracle_ref  +5.13  head  -7.27  classic  +5.14  ang h/c  53.4/  4.4
+  mix  65 k=2 ids=[80, 50]  oracle_ref  +6.89  head  +6.40  classic  +0.12  ang h/c  12.6/ 26.7
+  mix  66 k=3 ids=[104, 50, 107]  oracle_ref  -3.90  head -16.24  classic -15.14  ang h/c  48.6/ 56.5
+  mix  67 k=3 ids=[58, 104, 41]  oracle_ref  +4.38  head  -4.77  classic  -0.29  ang h/c  23.7/ 15.6
+  mix  68 k=3 ids=[107, 50, 58]  oracle_ref  -1.39  head -10.86  classic  -1.92  ang h/c  18.6/  5.7
+  mix  69 k=2 ids=[41, 107]  oracle_ref  +8.32  head  +5.88  classic  +8.08  ang h/c  11.1/  5.4
+  mix  70 k=2 ids=[50, 107]  oracle_ref  +1.28  head  -5.03  classic  +1.63  ang h/c  23.6/  7.1
+  mix  71 k=3 ids=[55, 107, 58]  oracle_ref  +5.29  head  +0.79  classic  +4.10  ang h/c   8.0/  9.6
+  mix  72 k=2 ids=[55, 50]  oracle_ref  +2.43  head  -7.92  classic  -6.89  ang h/c  14.2/ 67.2
+  mix  73 k=2 ids=[50, 80]  oracle_ref  +6.07  head  +1.36  classic  +0.25  ang h/c   6.2/ 19.0
+  mix  74 k=3 ids=[55, 80, 58]  oracle_ref  +5.38  head  +0.13  classic  +1.93  ang h/c  15.2/ 15.1
+  mix  75 k=2 ids=[58, 50]  oracle_ref  +3.01  head  -4.36  classic  -5.67  ang h/c  22.1/ 70.3
+  mix  76 k=2 ids=[55, 107]  oracle_ref  +4.53  head  -1.30  classic  -0.45  ang h/c   9.8/  6.3
+  mix  77 k=3 ids=[50, 58, 55]  oracle_ref  -0.66  head -11.97  classic  -9.02  ang h/c  15.9/ 33.4
+  mix  78 k=2 ids=[41, 50]  oracle_ref  +0.57  head  -3.68  classic  -6.76  ang h/c   8.9/ 11.5
+  mix  79 k=3 ids=[50, 107, 55]  oracle_ref  -2.70  head -12.16  classic  -6.18  ang h/c  38.0/ 35.5
+  mix  80 k=2 ids=[58, 55]  oracle_ref  +7.81  head  -5.65  classic  +7.65  ang h/c  56.7/  3.9
+  mix  81 k=2 ids=[58, 50]  oracle_ref  +2.85  head  -6.48  classic -10.66  ang h/c  18.8/ 42.2
+  mix  82 k=2 ids=[104, 55]  oracle_ref  +6.12  head  -8.68  classic  +6.04  ang h/c  43.9/  3.7
+  mix  83 k=3 ids=[58, 41, 104]  oracle_ref  +4.48  head  -3.91  classic  +4.42  ang h/c  22.6/  3.8
+  mix  84 k=3 ids=[41, 50, 58]  oracle_ref  -2.30  head -11.20  classic  -5.26  ang h/c  30.7/  7.2
+  mix  85 k=3 ids=[55, 107, 58]  oracle_ref  -8.27  head -17.42  classic  -9.68  ang h/c  41.1/ 35.9
+  mix  86 k=2 ids=[58, 55]  oracle_ref  +7.83  head  -4.08  classic  +7.78  ang h/c  40.5/  3.7
+  mix  87 k=2 ids=[41, 50]  oracle_ref  +3.35  head  -2.66  classic  -5.81  ang h/c  13.2/ 54.8
+  mix  88 k=2 ids=[50, 107]  oracle_ref  +1.81  head  -7.01  classic  -2.84  ang h/c  36.7/ 18.5
+  mix  89 k=2 ids=[58, 41]  oracle_ref  +9.41  head  +8.67  classic  +9.25  ang h/c   8.1/  4.0
+  mix  90 k=2 ids=[38, 107]  oracle_ref  +6.06  head  -7.71  classic  +6.06  ang h/c  58.3/  5.1
+  mix  91 k=2 ids=[107, 50]  oracle_ref  +1.71  head -10.77  classic  +1.72  ang h/c  47.8/  6.5
+  mix  92 k=2 ids=[58, 50]  oracle_ref  +1.29  head  -6.76  classic -15.33  ang h/c  30.4/ 65.9
+  mix  93 k=2 ids=[41, 50]  oracle_ref  -0.07  head  -3.05  classic  -8.49  ang h/c  11.5/ 48.0
+  mix  94 k=2 ids=[55, 50]  oracle_ref  +0.37  head  -2.81  classic  -9.59  ang h/c  12.2/ 74.8
+  mix  95 k=3 ids=[80, 55, 50]  oracle_ref  -0.25  head  -5.22  classic  -6.62  ang h/c  16.5/ 20.9
+  mix  96 k=2 ids=[58, 55]  oracle_ref  +7.81  head  -4.81  classic  -0.35  ang h/c  22.0/ 43.1
+  mix  97 k=3 ids=[58, 38, 50]  oracle_ref  +0.31  head  -6.10  classic  -1.19  ang h/c  23.0/ 14.4
+  mix  98 k=2 ids=[58, 80]  oracle_ref  +8.37  head  +8.43  classic  +8.51  ang h/c   5.7/  3.3
+  mix  99 k=2 ids=[38, 104]  oracle_ref  +2.49  head -11.78  classic  +2.24  ang h/c  54.6/  4.6
+  mix 100 k=2 ids=[38, 41]  oracle_ref  +9.54  head  +3.74  classic  +9.46  ang h/c  23.9/  4.9
+  mix 101 k=2 ids=[55, 58]  oracle_ref  +8.38  head  -2.14  classic  +8.35  ang h/c  40.5/  3.7
+  mix 102 k=2 ids=[104, 107]  oracle_ref  +8.24  head  +3.08  classic  -2.80  ang h/c  17.5/ 51.1
+  mix 103 k=3 ids=[38, 50, 104]  oracle_ref  -1.29  head -11.34  classic -10.01  ang h/c  30.1/ 37.4
+  mix 104 k=2 ids=[55, 96]  oracle_ref  +8.62  head  +5.65  classic  +8.85  ang h/c   5.9/  3.9
+  mix 105 k=2 ids=[50, 107]  oracle_ref  +2.46  head  -8.40  classic  -4.15  ang h/c  52.7/ 23.4
+  mix 106 k=3 ids=[107, 55, 104]  oracle_ref  +2.26  head  -7.03  classic  +0.62  ang h/c  45.5/  5.5
+  mix 107 k=2 ids=[41, 104]  oracle_ref  +5.03  head  -6.55  classic  +0.48  ang h/c  26.1/ 28.8
+  mix 108 k=2 ids=[50, 84]  oracle_ref  +2.47  head  -6.64  classic  -8.26  ang h/c  42.4/ 55.1
+  mix 109 k=2 ids=[104, 107]  oracle_ref  +8.26  head  +2.28  classic  +8.28  ang h/c  34.3/  4.5
+  mix 110 k=3 ids=[55, 58, 104]  oracle_ref  +4.36  head  -6.93  classic  -5.04  ang h/c  23.3/ 50.1
+  mix 111 k=2 ids=[55, 50]  oracle_ref  +2.50  head  -6.41  classic  -6.50  ang h/c  14.4/ 38.6
+  mix 112 k=3 ids=[107, 58, 50]  oracle_ref  -3.19  head -11.33  classic -12.92  ang h/c  26.7/ 36.5
+  mix 113 k=2 ids=[55, 38]  oracle_ref  +7.69  head  +5.15  classic  +7.59  ang h/c  14.8/  5.2
+  mix 114 k=2 ids=[58, 55]  oracle_ref  +9.11  head  +4.97  classic  +9.05  ang h/c  10.3/  3.9
+  mix 115 k=2 ids=[55, 58]  oracle_ref  +9.11  head  +3.56  classic  +9.05  ang h/c  30.0/  3.7
+  mix 116 k=2 ids=[107, 104]  oracle_ref  +8.26  head  -3.17  classic  +8.28  ang h/c  68.9/  4.8
+  mix 117 k=3 ids=[104, 41, 107]  oracle_ref  +1.80  head  -9.34  classic  -5.46  ang h/c  48.5/ 43.0
+  mix 118 k=3 ids=[107, 50, 58]  oracle_ref  -0.57  head -14.92  classic -10.65  ang h/c  39.7/ 50.4
+  mix 119 k=3 ids=[55, 58, 50]  oracle_ref  -1.31  head  -9.35  classic -11.12  ang h/c  23.8/ 49.4
+  mix 120 k=2 ids=[104, 58]  oracle_ref  +7.74  head  -3.14  classic  +7.68  ang h/c  54.7/  3.3
+  mix 121 k=3 ids=[55, 41, 104]  oracle_ref  +5.02  head  -5.19  classic  -1.63  ang h/c  35.4/ 26.2
+  mix 122 k=3 ids=[50, 58, 55]  oracle_ref  -0.32  head -13.46  classic -11.42  ang h/c  33.2/ 48.7
+  mix 123 k=2 ids=[50, 38]  oracle_ref  +8.02  head  +4.92  classic  +8.03  ang h/c  16.8/  4.7
+  mix 124 k=2 ids=[58, 38]  oracle_ref  +2.56  head  -6.67  classic  +3.08  ang h/c  19.8/  4.7
+  mix 125 k=2 ids=[41, 50]  oracle_ref  -0.00  head  -2.60  classic  -6.45  ang h/c   9.5/ 72.7
+  mix 126 k=3 ids=[55, 41, 38]  oracle_ref  +3.78  head  -0.58  classic  +4.69  ang h/c  12.5/  5.7
+  mix 127 k=2 ids=[80, 58]  oracle_ref  +8.99  head  +6.60  classic  +8.96  ang h/c  13.8/  3.3
+  mix 128 k=2 ids=[58, 50]  oracle_ref  +4.17  head  -1.33  classic -12.29  ang h/c  15.6/ 59.7
+  mix 129 k=3 ids=[38, 58, 107]  oracle_ref  -0.38  head  -9.06  classic  +1.22  ang h/c  18.1/  6.4
+  mix 130 k=3 ids=[96, 50, 41]  oracle_ref  -1.38  head  -6.77  classic  -9.10  ang h/c  16.4/ 34.8
+  mix 131 k=3 ids=[38, 50, 41]  oracle_ref  -0.50  head  -3.58  classic  -9.00  ang h/c  16.1/ 41.6
+  mix 132 k=3 ids=[50, 55, 58]  oracle_ref  -2.64  head -12.60  classic -12.90  ang h/c  36.0/ 59.6
+  mix 133 k=2 ids=[55, 107]  oracle_ref  +5.43  head  -1.16  classic  +0.94  ang h/c  11.9/ 26.9
+  mix 134 k=2 ids=[38, 104]  oracle_ref  +2.80  head -11.10  classic -11.46  ang h/c  62.8/ 59.9
+  mix 135 k=2 ids=[58, 55]  oracle_ref  -1.21  head  -8.43  classic -17.90  ang h/c  46.5/ 62.6
+  mix 136 k=2 ids=[50, 58]  oracle_ref  -2.40  head  -7.55  classic -11.19  ang h/c  33.6/ 39.1
+  mix 137 k=2 ids=[58, 80]  oracle_ref  +8.94  head  +8.57  classic  +8.92  ang h/c   5.7/  3.2
+  mix 138 k=3 ids=[38, 41, 107]  oracle_ref  -0.07  head  -7.95  classic  -5.85  ang h/c  41.1/ 38.0
+  mix 139 k=3 ids=[55, 107, 38]  oracle_ref  +6.28  head  +2.46  classic  +1.54  ang h/c  19.7/ 18.4
+  mix 140 k=2 ids=[107, 38]  oracle_ref  +2.10  head  -5.02  classic  +0.34  ang h/c  26.5/  5.6
+  mix 141 k=3 ids=[38, 104, 55]  oracle_ref  +2.67  head  -7.43  classic  +2.84  ang h/c  26.7/  5.2
+  mix 142 k=2 ids=[58, 107]  oracle_ref  +9.27  head  +9.21  classic  +9.29  ang h/c   4.7/  4.4
+  mix 143 k=2 ids=[55, 107]  oracle_ref  +3.84  head  +0.53  classic  +2.12  ang h/c  14.6/  6.2
+  mix 144 k=2 ids=[50, 58]  oracle_ref  +4.03  head  -4.22  classic  +2.48  ang h/c  33.5/  5.4
+  mix 145 k=2 ids=[50, 55]  oracle_ref  +4.44  head  -8.52  classic  +4.41  ang h/c   9.5/  5.4
+  mix 146 k=3 ids=[55, 38, 50]  oracle_ref  +3.75  head  -0.59  classic -10.14  ang h/c  18.3/ 65.5
+  mix 147 k=2 ids=[80, 55]  oracle_ref  +9.67  head  +3.80  classic  +9.62  ang h/c  18.7/  4.2
+  mix 148 k=3 ids=[50, 38, 41]  oracle_ref  -0.76  head  -5.58  classic -11.89  ang h/c  14.2/ 46.5
+  mix 149 k=3 ids=[55, 58, 50]  oracle_ref  +1.13  head  -2.55  classic  +0.93  ang h/c  14.7/  5.7
+  mix 150 k=3 ids=[38, 50, 41]  oracle_ref  +1.70  head  -5.55  classic  +2.21  ang h/c  18.4/  5.1
+  mix 151 k=2 ids=[58, 50]  oracle_ref  +2.65  head -10.66  classic  -4.85  ang h/c  62.4/ 30.0
+  mix 152 k=2 ids=[38, 107]  oracle_ref  +6.00  head  -7.46  classic  +5.98  ang h/c  47.4/  5.1
+  mix 153 k=3 ids=[55, 38, 58]  oracle_ref  +3.70  head  -2.52  classic  +2.47  ang h/c  18.3/ 17.2
+  mix 154 k=3 ids=[58, 50, 55]  oracle_ref  -1.47  head -10.75  classic -12.64  ang h/c  26.6/ 46.9
+  mix 155 k=3 ids=[50, 55, 58]  oracle_ref  -2.09  head  -7.39  classic  -3.03  ang h/c  14.6/  7.2
+  mix 156 k=3 ids=[96, 55, 50]  oracle_ref  +0.58  head  -2.11  classic  -4.16  ang h/c  11.1/ 20.7
+  mix 157 k=2 ids=[38, 41]  oracle_ref  +7.89  head  +6.65  classic  +8.27  ang h/c   8.6/  4.4
+  mix 158 k=2 ids=[38, 58]  oracle_ref  +5.36  head  +1.51  classic  +5.62  ang h/c  16.9/  4.1
+  mix 159 k=2 ids=[58, 55]  oracle_ref  +8.80  head  -2.20  classic  +8.51  ang h/c  22.6/  3.6
+  mix 160 k=2 ids=[50, 41]  oracle_ref  +3.87  head  +1.25  classic  +4.30  ang h/c  11.9/  5.9
+
+| arm | SI-SDR median [95% CI] | SA-SDR |
+|---|---|---|
+| oracle_ref | +3.06 [+2.46, +3.90] | +5.07 |
+| head_blind | -5.37 [-6.41, -3.99] | +2.12 |
+| classic_cond | -1.41 [-4.16, +1.09] | +3.53 |
+
+paired head_blind - oracle_ref: -7.98 dB [-8.68, -7.17]
+paired classic_cond - oracle_ref: -4.52 dB [-6.41, -1.52]
+paired head_blind - classic_cond: -3.00 dB [-3.87, -1.80]
+
+angular error vs the isolated-render reference, both conventions:
+| arm | per-frame Hungarian | one permutation per window |
+|---|---|---|
+| head | 22.0 [18.7, 24.9] | 15.8 [14.0, 18.2] |
+| classic | 16.4 [7.1, 28.1] | 6.3 [5.5, 9.4] |
+(head, unmatched -- what the first pass reported: 37.9 deg)
+paired head - classic, per-frame Hungarian: +2.5 deg [-1.6, +5.3]
+classical arm: mean NaN-filled frames 0.0%
+level spread within a mixture (authored): 15.7 dB [13.8, 16.7] -- the axis equal-RMS removed
+wrote runs/b4_val_deg_ddr0_hard.json

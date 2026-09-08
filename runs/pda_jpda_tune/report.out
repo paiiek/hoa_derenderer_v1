@@ -1,0 +1,23 @@
+done
+[oomguard] MemoryMax=8G MemoryHigh=7G swap=0 nice=15 :: env OMP_NUM_THREADS=4 python3 tools/pda_true_report.py
+unpaired means (classical arm SI-SDR, dB) and median angle:
+  hard20      n=160  mean  +7.15  median  +8.28  median angle   4.93
+  soft        n=160  mean  +7.69  median  +8.29  median angle   4.78
+  pdashaped   n=160  mean  +2.97  median  +2.65  median angle   9.84
+  jpdashaped  n=160  mean  +5.94  median  +6.64  median angle   6.06
+  truepda     n=160  mean  +7.13  median  +7.59  median angle   4.51
+  truejpda    n=160  mean  +7.71  median  +8.62  median angle   4.58
+
+truepda - hard20: paired mean -0.02 [-0.51, +0.45]  Bonferroni(m=9) [-0.73, +0.64]  median +0.09  wins/losses 103/57  angle -0.04 [-1.12, +1.09] deg
+soft - truepda: paired mean +0.56 [+0.13, +1.01]  Bonferroni(m=9) [-0.06, +1.21]  median -0.03  wins/losses 67/93  angle -3.00 [-4.37, -1.76] deg
+truepda - pdashaped: paired mean +4.16 [+3.49, +4.86]  Bonferroni(m=9) [+3.23, +5.16]  median +3.27  wins/losses 140/20  angle -8.49 [-10.45, -6.65] deg
+truepda - jpdashaped: paired mean +1.19 [+0.67, +1.70]  Bonferroni(m=9) [+0.45, +1.92]  median +0.97  wins/losses 129/31  angle -1.52 [-2.87, -0.13] deg
+
+truejpda - hard20: paired mean +0.56 [+0.23, +0.91]  Bonferroni(m=9) [+0.10, +1.07]  median +0.05  wins/losses 99/61  angle -3.27 [-4.61, -2.06] deg
+soft - truejpda: paired mean -0.02 [-0.20, +0.15]  Bonferroni(m=9) [-0.28, +0.22]  median -0.01  wins/losses 75/85  angle +0.22 [+0.16, +0.28] deg
+truejpda - pdashaped: paired mean +4.74 [+3.99, +5.51]  Bonferroni(m=9) [+3.69, +5.82]  median +3.79  wins/losses 137/23  angle -11.71 [-14.04, -9.51] deg
+truejpda - jpdashaped: paired mean +1.77 [+1.29, +2.28]  Bonferroni(m=9) [+1.10, +2.49]  median +0.99  wins/losses 126/34  angle -4.74 [-6.29, -3.33] deg
+
+truejpda - truepda: paired mean +0.58 [+0.11, +1.06]  Bonferroni(m=9) [-0.05, +1.28]  median -0.01  wins/losses 70/90  angle -3.23 [-4.61, -1.98] deg
+
+[exited with code 0]

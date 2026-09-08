@@ -1,0 +1,76 @@
+
+=== hoa_re_0829 (the suspect renders)  (n=60) ===
+  mean rel. energy   W=1.0000  Y=0.11314  Z=0.01869  X=0.9705
+  -> lateral (Y) carries 10.264% of the directional energy
+
+  spread under every axis permutation x sign (a convention bug would
+  show up as SOME row having a large azimuth spread):
+    perm=(0, 1, 2) sign=(1, 1, 1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(1, 1, -1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(1, -1, 1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(1, -1, -1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(-1, 1, 1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(-1, 1, -1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(-1, -1, 1): circ-spread=0.039 bins-used=2/12
+    perm=(0, 1, 2) sign=(-1, -1, -1): circ-spread=0.039 bins-used=2/12
+  BEST over all 48 combos: spread=0.495 bins=6/12 perm=(1, 2, 0) sign=(1, 1, 1)
+
+=== baked_foa48 (the clean subset)  (n=60) ===
+  mean rel. energy   W=1.0000  Y=1.23332  Z=0.62769  X=1.6826
+  -> lateral (Y) carries 34.804% of the directional energy
+
+  spread under every axis permutation x sign (a convention bug would
+  show up as SOME row having a large azimuth spread):
+    perm=(0, 1, 2) sign=(1, 1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(1, 1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(1, -1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(1, -1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(-1, 1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(-1, 1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(-1, -1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 1, 2) sign=(-1, -1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(0, 2, 1) sign=(1, 1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(1, 1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(1, -1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(1, -1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(-1, 1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(-1, 1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(-1, -1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(0, 2, 1) sign=(-1, -1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(1, 0, 2) sign=(1, 1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(1, 1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(1, -1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(1, -1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(-1, 1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(-1, 1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(-1, -1, 1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 0, 2) sign=(-1, -1, -1): circ-spread=0.702 bins-used=12/12
+    perm=(1, 2, 0) sign=(1, 1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(1, 1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(1, -1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(1, -1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(-1, 1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(-1, 1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(-1, -1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(1, 2, 0) sign=(-1, -1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 0, 1) sign=(1, 1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(1, 1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(1, -1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(1, -1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(-1, 1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(-1, 1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(-1, -1, 1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 0, 1) sign=(-1, -1, -1): circ-spread=0.643 bins-used=10/12
+    perm=(2, 1, 0) sign=(1, 1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(1, 1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(1, -1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(1, -1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(-1, 1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(-1, 1, -1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(-1, -1, 1): circ-spread=0.660 bins-used=11/12
+    perm=(2, 1, 0) sign=(-1, -1, -1): circ-spread=0.660 bins-used=11/12
+  BEST over all 48 combos: spread=0.702 bins=12/12 perm=(0, 1, 2) sign=(1, 1, 1)
+
+=== VERDICT ===
+hoa_re_0829: recoverable with perm=(1, 2, 0) sign=(1, 1, 1)
+baked_foa48: bins-used=12/12 under the canonical perm -> usable as-is

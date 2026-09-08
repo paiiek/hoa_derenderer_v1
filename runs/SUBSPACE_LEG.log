@@ -1,0 +1,23 @@
+13:10:45 [bart] joint: start
+13:51:59 [bart] joint: done
+13:51:59 [bart] ft: start
+14:02:37 [bart] ft: done
+14:02:37 [bart] eval: start
+14:07:29 [bart] eval: done
+14:07:29 [bart] ARM COMPLETE
+16:32:40 [sub] head training exited, starting leg
+16:32:40 [sub] joint: start
+16:32:40 [both] head training exited, starting leg
+16:32:40 [both] joint: start
+22:12:35 [sub] joint: done
+22:12:35 [sub] ft: start
+22:28:00 [both] joint: done
+22:28:00 [both] ft: start
+22:35:33 [sub] ft: done
+22:35:33 [sub] eval: start
+22:41:51 [sub] eval: done
+22:41:51 [sub] ARM COMPLETE
+22:52:50 [both] ft: done
+22:52:50 [both] eval: start
+22:57:27 [both] eval: done
+22:57:27 [both] ARM COMPLETE

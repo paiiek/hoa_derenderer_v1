@@ -1,0 +1,58 @@
+10:51:54 p7 ft_condnb: start
+10:51:54 p4 anechoic/bartlett: start
+11:03:55 p4 anechoic/bartlett: start
+11:03:55 p7 ft_condnb: start
+12:22:48 p4 anechoic/bartlett: done
+12:22:48 p4 mildrev/bartlett: start
+13:02:32 p7 ft_condnb: done
+13:02:32 p7 eval: start
+13:06:32 p4 mildrev/bartlett: done
+13:06:32 p4 hardrev/bartlett: start
+13:17:31 p7 eval: done
+13:17:31 p2 joint seed 1: start
+13:23:49 p4 hardrev/bartlett: done
+13:23:49 p4 room/bartlett: start
+13:53:51 p4 room/bartlett: done
+13:53:51 p4 anechoic/nbmusic: start
+13:55:32 p2 joint seed 1: done
+13:55:32 p2 ft seed 1: start
+14:07:50 p2 ft seed 1: done
+14:07:50 p2 eval seed 1: start
+14:24:04 p2 eval seed 1: done
+14:24:04 p2 joint seed 2: start
+14:49:11 p4 anechoic/nbmusic: done
+14:49:11 p4 mildrev/nbmusic: start
+15:02:40 p2 joint seed 2: done
+15:02:40 p2 ft seed 2: start
+15:14:55 p2 ft seed 2: done
+15:14:55 p2 eval seed 2: start
+15:31:14 p2 eval seed 2: done
+15:31:14 LANE1 (P7+P2) COMPLETE
+15:33:53 p4 mildrev/nbmusic: done
+15:33:53 p4 hardrev/nbmusic: start
+15:39:27 p4 hardrev/nbmusic: done
+15:39:27 p4 room/nbmusic: start
+15:49:06 p4 room/nbmusic: done
+15:49:06 LANE0 (P4) COMPLETE
+15:49:06 GAPS LEG COMPLETE
+16:12:20 p7 ft_condnb: skip
+16:12:20 p4 anechoic/bartlett: skip
+16:12:20 p7 eval: skip
+16:12:20 p4 mildrev/bartlett: skip
+16:12:20 p4 hardrev/bartlett: skip
+16:12:20 p2 joint seed 1: skip
+16:12:20 p4 room/bartlett: skip
+16:12:20 p2 ft seed 1: skip
+16:12:20 p4 anechoic/nbmusic: skip
+16:12:20 p2 eval seed 1: start
+16:12:20 p4 mildrev/nbmusic: skip
+16:12:20 p4 hardrev/nbmusic: skip
+16:12:20 p4 room/nbmusic: skip
+16:12:20 LANE0 (P4) COMPLETE
+16:15:55 p2 eval seed 1: done
+16:15:55 p2 joint seed 2: skip
+16:15:55 p2 ft seed 2: skip
+16:15:55 p2 eval seed 2: start
+16:18:52 p2 eval seed 2: done
+16:18:52 LANE1 (P7+P2) COMPLETE
+16:18:52 GAPS LEG COMPLETE

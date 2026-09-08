@@ -1,0 +1,44 @@
+340 train / 60 held-out windows
+scorer parameters: 161
+cauchy baseline: train 10.478 deg  heldout 10.210 deg
+epoch   1  train  10.537  heldout  10.335  (10s)
+epoch   2  train   9.999  heldout   9.874  (14s) *
+epoch   3  train   9.929  heldout   9.777  (10s) *
+epoch   4  train   9.637  heldout   9.189  (10s) *
+epoch   5  train  10.121  heldout   9.054  (10s) *
+epoch   6  train  10.222  heldout   9.292  (11s)
+epoch   7  train   9.926  heldout   9.794  (10s)
+epoch   8  train   9.979  heldout   9.202  (10s)
+epoch   9  train  10.033  heldout   9.205  (10s)
+epoch  10  train   9.824  heldout   9.499  (10s)
+epoch  11  train  10.010  heldout   8.957  (10s) *
+epoch  12  train   9.631  heldout   9.297  (10s)
+epoch  13  train   9.848  heldout   8.889  (10s) *
+epoch  14  train   9.556  heldout   8.988  (10s)
+epoch  15  train   9.521  heldout   8.872  (10s) *
+epoch  16  train   9.584  heldout   8.692  (10s) *
+epoch  17  train   9.426  heldout   8.842  (10s)
+epoch  18  train   9.397  heldout   8.937  (9s)
+epoch  19  train   9.493  heldout   9.021  (9s)
+epoch  20  train   9.516  heldout   8.873  (9s)
+epoch  21  train   9.517  heldout   8.577  (9s) *
+epoch  22  train   9.309  heldout   8.650  (9s)
+epoch  23  train   9.308  heldout   8.888  (9s)
+epoch  24  train   9.628  heldout   8.633  (9s)
+epoch  25  train   9.415  heldout   8.555  (11s) *
+epoch  26  train   9.435  heldout   8.913  (9s)
+epoch  27  train   9.077  heldout   8.368  (10s) *
+epoch  28  train   9.495  heldout   9.297  (10s)
+epoch  29  train   9.541  heldout   8.220  (10s) *
+epoch  30  train   9.365  heldout   8.609  (10s)
+epoch  31  train   9.427  heldout   9.680  (10s)
+epoch  32  train   9.338  heldout   8.693  (10s)
+epoch  33  train   9.427  heldout   8.067  (10s) *
+epoch  34  train   9.466  heldout   9.369  (10s)
+epoch  35  train   9.213  heldout   8.538  (10s)
+epoch  36  train   9.302  heldout   8.399  (10s)
+epoch  37  train   9.602  heldout   8.587  (10s)
+epoch  38  train   9.355  heldout   8.343  (10s)
+epoch  39  train   9.479  heldout   9.308  (10s)
+epoch  40  train   9.522  heldout   8.499  (10s)
+best heldout 8.067 deg vs cauchy 10.210 deg -> runs/assoc_scorer_s1/last.pt

@@ -1,0 +1,324 @@
+[mixed   0] k=2 drr=-99.0 hard  16.34 soft  16.50 d +0.16 | deg   3.8->  3.7
+[mixed   1] k=2 drr=-99.0 hard   9.02 soft  15.87 d +6.85 | deg  63.5->  3.5
+[mixed   2] k=2 drr= 10.0 hard  22.97 soft  22.76 d -0.21 | deg   3.0->  3.6
+[mixed   3] k=2 drr=  0.0 hard  11.84 soft  11.83 d -0.01 | deg   3.4->  3.3
+[mixed   4] k=2 drr= 10.0 hard  -7.18 soft  10.89 d +18.07 | deg  69.5->  5.6
+[mixed   5] k=2 drr=-99.0 hard  22.04 soft  22.08 d +0.03 | deg   3.2->  3.0
+[mixed   6] k=3 drr=  0.0 hard  12.18 soft  12.02 d -0.17 | deg   3.9->  4.1
+[mixed   7] k=2 drr=  0.0 hard  16.57 soft  12.96 d -3.61 | deg   3.5->  4.2
+[mixed   8] k=2 drr= 10.0 hard  23.09 soft  23.10 d +0.01 | deg   3.2->  3.0
+[mixed   9] k=2 drr=  0.0 hard   8.68 soft   8.50 d -0.18 | deg  15.2->  6.0
+[mixed  10] k=3 drr= 10.0 hard  17.67 soft  17.75 d +0.08 | deg   2.9->  2.8
+[mixed  11] k=3 drr= 10.0 hard  19.24 soft  19.39 d +0.15 | deg   3.6->  3.3
+[mixed  12] k=2 drr= 10.0 hard  16.32 soft  12.48 d -3.84 | deg   5.8->  5.4
+[mixed  13] k=2 drr=-99.0 hard  13.36 soft   9.62 d -3.74 | deg   3.3->  3.2
+[mixed  14] k=2 drr= 10.0 hard  24.72 soft  24.74 d +0.01 | deg   3.1->  3.3
+[mixed  15] k=2 drr= 10.0 hard  24.30 soft  21.68 d -2.62 | deg   2.7->  3.0
+[mixed  16] k=2 drr= 10.0 hard  20.90 soft  20.92 d +0.02 | deg   3.2->  2.9
+[mixed  17] k=2 drr=-99.0 hard  26.09 soft  24.66 d -1.43 | deg   2.9->  2.9
+[mixed  18] k=2 drr= 10.0 hard   9.24 soft  16.78 d +7.53 | deg  61.0->  3.7
+[mixed  19] k=3 drr=  0.0 hard  10.43 soft  10.30 d -0.13 | deg   4.2->  4.2
+[mixed  20] k=2 drr= 10.0 hard  23.23 soft  13.42 d -9.81 | deg   3.3->  3.5
+[mixed  21] k=2 drr= 10.0 hard  18.74 soft  17.98 d -0.76 | deg   3.3->  3.3
+[mixed  22] k=2 drr=  0.0 hard  12.63 soft  12.62 d -0.01 | deg   3.9->  3.9
+[mixed  23] k=2 drr= 10.0 hard  21.14 soft  21.13 d -0.00 | deg   3.5->  3.3
+[mixed  24] k=2 drr= 10.0 hard  11.92 soft  14.09 d +2.18 | deg   3.3->  3.1
+[mixed  25] k=3 drr= 10.0 hard  11.18 soft  16.14 d +4.96 | deg   8.5->  3.5
+[mixed  26] k=2 drr= 10.0 hard  22.13 soft  22.08 d -0.04 | deg   2.8->  2.9
+[mixed  27] k=3 drr=  0.0 hard   7.71 soft   8.45 d +0.73 | deg  10.4->  6.3
+[mixed  28] k=2 drr=-99.0 hard  12.45 soft   7.14 d -5.31 | deg   3.0->  3.8
+[mixed  29] k=2 drr= 10.0 hard  21.51 soft  21.53 d +0.02 | deg   2.7->  2.7
+[mixed  30] k=2 drr= 10.0 hard  24.62 soft  22.67 d -1.95 | deg   3.2->  3.3
+[mixed  31] k=2 drr=-99.0 hard  19.43 soft  19.42 d -0.01 | deg   3.1->  3.0
+[mixed  32] k=2 drr=-99.0 hard  21.68 soft  22.03 d +0.35 | deg   3.3->  3.3
+[mixed  33] k=3 drr=-99.0 hard   3.96 soft   9.76 d +5.80 | deg  29.9->  5.8
+[mixed  34] k=3 drr=-99.0 hard  23.72 soft  24.82 d +1.10 | deg   3.1->  2.7
+[mixed  35] k=3 drr=  0.0 hard   2.82 soft   8.43 d +5.60 | deg  38.7->  5.2
+[mixed  36] k=3 drr=-99.0 hard  21.55 soft  21.53 d -0.02 | deg   3.5->  3.5
+[mixed  37] k=3 drr=  0.0 hard  -7.59 soft   3.39 d +10.99 | deg  40.6-> 10.5
+[mixed  38] k=2 drr= 10.0 hard  20.91 soft  20.83 d -0.07 | deg   3.1->  3.2
+[mixed  39] k=3 drr= 10.0 hard  14.68 soft  14.66 d -0.02 | deg   3.4->  3.4
+[mixed  40] k=2 drr=-99.0 hard  11.48 soft  10.68 d -0.80 | deg   4.0->  4.3
+[mixed  41] k=2 drr= 10.0 hard  21.46 soft  21.43 d -0.03 | deg   3.1->  3.3
+[mixed  42] k=2 drr=-99.0 hard  20.66 soft  21.24 d +0.58 | deg   3.6->  3.6
+[mixed  43] k=2 drr=  0.0 hard  15.78 soft  15.43 d -0.35 | deg   3.6->  3.7
+[mixed  44] k=3 drr=-99.0 hard   5.27 soft  11.97 d +6.70 | deg  36.8->  4.3
+[mixed  45] k=3 drr=-99.0 hard  -3.39 soft   4.13 d +7.53 | deg  41.1-> 14.9
+[mixed  46] k=3 drr=  0.0 hard   7.18 soft  11.06 d +3.88 | deg  13.6->  4.8
+[mixed  47] k=3 drr= 10.0 hard  -2.11 soft  -2.11 d -0.00 | deg  11.7-> 10.1
+[mixed  48] k=2 drr=  0.0 hard  10.32 soft  13.97 d +3.65 | deg   3.9->  3.5
+[mixed  49] k=2 drr=-99.0 hard  11.44 soft   9.02 d -2.42 | deg   3.0->  4.1
+[mixed  50] k=2 drr=-99.0 hard -13.34 soft   6.65 d +19.99 | deg  50.2->  9.0
+[mixed  51] k=3 drr=  0.0 hard   5.97 soft  10.82 d +4.85 | deg  31.8->  5.8
+[mixed  52] k=3 drr=  0.0 hard  10.52 soft   2.24 d -8.28 | deg   4.0->  7.9
+[mixed  53] k=3 drr=  0.0 hard   9.19 soft   8.91 d -0.29 | deg   4.0->  3.9
+[mixed  54] k=3 drr=  0.0 hard   6.48 soft   7.79 d +1.31 | deg  16.0-> 13.9
+[mixed  55] k=2 drr=-99.0 hard  20.58 soft  16.76 d -3.82 | deg  12.2->  3.6
+[mixed  56] k=3 drr=  0.0 hard   3.82 soft   6.93 d +3.11 | deg  79.6-> 36.0
+[mixed  57] k=3 drr=-99.0 hard   9.18 soft   9.27 d +0.09 | deg  13.5->  7.9
+[mixed  58] k=2 drr=  0.0 hard  15.05 soft  15.08 d +0.03 | deg   3.1->  3.1
+[mixed  59] k=2 drr= 10.0 hard  19.56 soft  19.54 d -0.02 | deg   2.7->  2.7
+[mixed  60] k=3 drr=  0.0 hard  -2.47 soft   6.50 d +8.97 | deg  36.6->  8.3
+[mixed  61] k=2 drr= 10.0 hard  20.18 soft  20.18 d -0.00 | deg   3.4->  3.3
+[mixed  62] k=3 drr= 10.0 hard  15.58 soft  15.60 d +0.02 | deg   5.3->  4.7
+[mixed  63] k=3 drr=-99.0 hard  22.42 soft  21.90 d -0.53 | deg   3.0->  3.1
+[mixed  64] k=2 drr=-99.0 hard  27.27 soft  27.86 d +0.60 | deg   3.1->  3.0
+[mixed  65] k=3 drr=-99.0 hard   8.50 soft  14.27 d +5.77 | deg  20.7->  4.5
+[mixed  66] k=2 drr=-99.0 hard  21.95 soft  21.97 d +0.02 | deg   3.2->  3.2
+[mixed  67] k=2 drr=  0.0 hard  10.65 soft  10.86 d +0.20 | deg   6.6->  4.9
+[mixed  68] k=3 drr= 10.0 hard   2.34 soft  -0.34 d -2.69 | deg  15.1->  8.3
+[mixed  69] k=2 drr=  0.0 hard  12.19 soft  11.15 d -1.04 | deg   3.9->  3.7
+[mixed  70] k=2 drr= 10.0 hard  10.58 soft  10.86 d +0.28 | deg   5.4->  5.4
+[mixed  71] k=3 drr= 10.0 hard   7.31 soft   6.79 d -0.52 | deg  11.2->  7.8
+[mixed  72] k=3 drr=-99.0 hard   8.01 soft  10.01 d +2.00 | deg  56.2->  5.0
+[mixed  73] k=3 drr= 10.0 hard   9.22 soft  10.68 d +1.46 | deg  12.7->  8.4
+[mixed  74] k=2 drr=-99.0 hard   6.96 soft  18.94 d +11.98 | deg  50.4->  3.4
+[mixed  75] k=2 drr=  0.0 hard  13.88 soft  13.85 d -0.03 | deg   3.8->  3.9
+[mixed  76] k=2 drr= 10.0 hard  13.64 soft  17.49 d +3.85 | deg   3.5->  3.1
+[mixed  77] k=2 drr= 10.0 hard  17.75 soft  17.67 d -0.09 | deg   3.4->  3.3
+[mixed  78] k=2 drr=  0.0 hard  15.49 soft  15.51 d +0.02 | deg   3.6->  3.6
+[mixed  79] k=3 drr= 10.0 hard  18.56 soft  18.21 d -0.35 | deg   3.0->  3.2
+[mixed  80] k=3 drr=-99.0 hard   2.58 soft   9.56 d +6.99 | deg  41.6->  8.0
+[mixed  81] k=3 drr= 10.0 hard  15.27 soft  14.88 d -0.39 | deg   3.4->  3.4
+[mixed  82] k=3 drr=  0.0 hard   2.72 soft  -1.16 d -3.88 | deg  16.4->  8.5
+[mixed  83] k=3 drr= 10.0 hard  13.97 soft  14.97 d +1.00 | deg  10.2->  4.5
+[mixed  84] k=2 drr=-99.0 hard  17.02 soft  16.44 d -0.58 | deg   3.4->  3.5
+[mixed  85] k=3 drr=  0.0 hard  12.09 soft  12.10 d +0.00 | deg   3.3->  3.3
+[mixed  86] k=2 drr=-99.0 hard  -1.30 soft  12.25 d +13.55 | deg  37.4->  4.6
+[mixed  87] k=2 drr=  0.0 hard   9.22 soft   9.84 d +0.62 | deg  23.7-> 10.2
+[mixed  88] k=2 drr= 10.0 hard  17.17 soft  17.53 d +0.36 | deg   3.4->  3.3
+[mixed  89] k=2 drr=  0.0 hard  16.42 soft  15.26 d -1.16 | deg   3.6->  5.1
+[mixed  90] k=2 drr=  0.0 hard  -0.78 soft   5.09 d +5.88 | deg  72.3-> 25.2
+[mixed  91] k=3 drr=  0.0 hard  13.69 soft  13.28 d -0.41 | deg   3.7->  4.2
+[mixed  92] k=2 drr=  0.0 hard  14.37 soft  14.44 d +0.06 | deg   3.1->  3.1
+[mixed  93] k=2 drr= 10.0 hard  21.16 soft  21.22 d +0.06 | deg   3.1->  3.1
+[mixed  94] k=2 drr= 10.0 hard  19.96 soft  19.55 d -0.41 | deg   3.2->  3.3
+[mixed  95] k=2 drr=  0.0 hard   9.88 soft   9.69 d -0.19 | deg   3.6->  4.3
+[mixed  96] k=2 drr=  0.0 hard  13.78 soft  13.81 d +0.02 | deg   3.4->  3.3
+[mixed  97] k=2 drr= 10.0 hard  20.56 soft  20.57 d +0.00 | deg   3.1->  3.0
+[mixed  98] k=2 drr=  0.0 hard  15.45 soft  15.46 d +0.01 | deg   3.6->  3.6
+[mixed  99] k=3 drr=  0.0 hard  12.89 soft  12.89 d -0.01 | deg   3.3->  3.6
+[mixed 100] k=2 drr=-99.0 hard  24.09 soft  25.14 d +1.04 | deg   3.4->  3.2
+[mixed 101] k=2 drr=  0.0 hard  13.05 soft  13.07 d +0.01 | deg   3.2->  3.0
+[mixed 102] k=3 drr= 10.0 hard   4.11 soft   5.53 d +1.41 | deg  37.1-> 23.1
+[mixed 103] k=2 drr=  0.0 hard   6.25 soft   5.99 d -0.26 | deg  70.1-> 51.8
+[mixed 104] k=2 drr=  0.0 hard  13.77 soft  13.76 d -0.01 | deg   3.6->  3.5
+[mixed 105] k=2 drr= 10.0 hard  18.19 soft  17.74 d -0.45 | deg   2.8->  3.0
+[mixed 106] k=3 drr=  0.0 hard  -0.40 soft   0.84 d +1.24 | deg  47.3-> 16.6
+[mixed 107] k=2 drr=  0.0 hard  15.82 soft  15.83 d +0.01 | deg   3.2->  3.2
+[mixed 108] k=3 drr= 10.0 hard  11.53 soft  16.70 d +5.17 | deg  14.9->  6.7
+[mixed 109] k=3 drr=  0.0 hard  13.11 soft  13.27 d +0.16 | deg   4.6->  4.7
+[mixed 110] k=2 drr=  0.0 hard  13.07 soft  13.08 d +0.01 | deg   3.4->  3.5
+[mixed 111] k=3 drr= 10.0 hard   1.92 soft  11.35 d +9.43 | deg  54.6->  4.0
+[mixed 112] k=2 drr=  0.0 hard  -0.77 soft   8.76 d +9.53 | deg  72.9-> 12.4
+[mixed 113] k=3 drr=  0.0 hard  13.15 soft  12.39 d -0.76 | deg   3.3->  3.8
+[mixed 114] k=3 drr=-99.0 hard   9.62 soft  10.14 d +0.52 | deg   4.8->  4.5
+[mixed 115] k=3 drr=-99.0 hard  21.19 soft  16.67 d -4.52 | deg   3.1->  3.5
+[mixed 116] k=3 drr=  0.0 hard  -3.70 soft   1.17 d +4.87 | deg  57.7-> 11.1
+[mixed 117] k=3 drr=  0.0 hard  13.20 soft  12.94 d -0.26 | deg   3.5->  4.0
+[mixed 118] k=3 drr=  0.0 hard   2.64 soft   7.55 d +4.91 | deg  36.8-> 12.1
+[mixed 119] k=2 drr=-99.0 hard  26.16 soft  23.00 d -3.17 | deg   3.2->  3.4
+[mixed 120] k=2 drr=-99.0 hard  22.39 soft  22.42 d +0.02 | deg   2.8->  2.8
+[mixed 121] k=2 drr=-99.0 hard  -1.93 soft  -2.45 d -0.52 | deg  33.2->  6.2
+[mixed 122] k=3 drr= 10.0 hard  15.97 soft  15.81 d -0.16 | deg   3.4->  3.2
+[mixed 123] k=3 drr=-99.0 hard  14.54 soft  14.05 d -0.48 | deg   5.4->  5.5
+[mixed 124] k=2 drr=-99.0 hard   7.95 soft  12.84 d +4.89 | deg  12.4->  8.6
+[mixed 125] k=2 drr=-99.0 hard  23.49 soft  23.26 d -0.24 | deg   3.2->  3.3
+[mixed 126] k=3 drr=-99.0 hard  14.05 soft  15.99 d +1.94 | deg   4.3->  3.4
+[mixed 127] k=2 drr=  0.0 hard  14.11 soft  13.96 d -0.15 | deg   3.5->  3.4
+[mixed 128] k=3 drr= 10.0 hard   4.99 soft   5.81 d +0.81 | deg  14.7->  7.8
+[mixed 129] k=3 drr=-99.0 hard  21.29 soft  21.18 d -0.12 | deg   3.1->  3.2
+[mixed 130] k=3 drr=-99.0 hard  12.63 soft  12.86 d +0.22 | deg   7.1->  5.8
+[mixed 131] k=3 drr=  0.0 hard   9.91 soft  10.04 d +0.13 | deg   4.8->  6.0
+[mixed 132] k=3 drr=  0.0 hard   8.97 soft  12.05 d +3.08 | deg  24.5->  4.3
+[mixed 133] k=2 drr= 10.0 hard  21.49 soft  21.52 d +0.03 | deg   3.4->  3.3
+[mixed 134] k=2 drr=-99.0 hard   8.97 soft   7.82 d -1.15 | deg   4.4->  3.8
+[mixed 135] k=3 drr=-99.0 hard  19.77 soft  19.35 d -0.43 | deg   3.2->  3.2
+[mixed 136] k=2 drr=-99.0 hard  13.54 soft  19.27 d +5.73 | deg   3.6->  3.2
+[mixed 137] k=3 drr= 10.0 hard  19.87 soft  19.78 d -0.10 | deg   3.2->  3.2
+[mixed 138] k=2 drr=  0.0 hard   2.52 soft  -0.10 d -2.62 | deg  11.1->  9.4
+[mixed 139] k=2 drr= 10.0 hard  17.55 soft  17.53 d -0.02 | deg   2.7->  2.6
+[mixed 140] k=2 drr=-99.0 hard   0.34 soft   2.93 d +2.59 | deg  17.4->  8.6
+[mixed 141] k=2 drr= 10.0 hard  -3.97 soft   5.74 d +9.71 | deg  28.9->  3.9
+[mixed 142] k=3 drr=  0.0 hard  10.15 soft  12.01 d +1.86 | deg  14.5->  5.1
+[mixed 143] k=2 drr= 10.0 hard  -2.98 soft  10.53 d +13.50 | deg  32.6->  6.5
+[mixed 144] k=3 drr=  0.0 hard  10.86 soft  10.85 d -0.02 | deg   3.3->  3.8
+[mixed 145] k=2 drr=  0.0 hard   4.24 soft  10.65 d +6.41 | deg  32.9->  3.5
+[mixed 146] k=3 drr= 10.0 hard  15.88 soft  15.87 d -0.01 | deg   3.3->  3.1
+[mixed 147] k=3 drr=-99.0 hard  14.63 soft  17.57 d +2.94 | deg   3.9->  3.1
+[mixed 148] k=2 drr=-99.0 hard  26.97 soft  27.18 d +0.20 | deg   3.1->  3.0
+[mixed 149] k=3 drr=  0.0 hard  12.28 soft  12.62 d +0.35 | deg   9.5->  7.3
+[mixed 150] k=2 drr= 10.0 hard  23.15 soft  23.17 d +0.01 | deg   3.2->  3.1
+[mixed 151] k=3 drr= 10.0 hard  19.26 soft  19.20 d -0.07 | deg   3.1->  3.1
+[mixed 152] k=3 drr=  0.0 hard  -2.41 soft  10.16 d +12.57 | deg  16.5->  5.8
+[mixed 153] k=2 drr= 10.0 hard  17.84 soft  17.79 d -0.05 | deg   3.0->  3.1
+[mixed 154] k=2 drr=-99.0 hard  29.94 soft  30.03 d +0.09 | deg   2.8->  2.8
+[mixed 155] k=2 drr=-99.0 hard  21.37 soft  21.14 d -0.23 | deg   3.1->  3.0
+[mixed 156] k=3 drr=-99.0 hard  -3.11 soft   3.61 d +6.72 | deg  27.1->  7.9
+[mixed 157] k=3 drr=-99.0 hard  18.66 soft  15.35 d -3.31 | deg   4.1->  4.1
+[mixed 158] k=3 drr=-99.0 hard  17.87 soft  18.37 d +0.49 | deg   5.8->  5.0
+[mixed 159] k=3 drr=-99.0 hard  11.80 soft  14.13 d +2.33 | deg  65.6->  6.8
+[room   0] k=3 drr=  0.0 hard   0.07 soft   5.84 d +5.77 | deg  40.2->  8.8
+[room   1] k=2 drr=  0.0 hard   9.99 soft   9.67 d -0.32 | deg   4.0->  4.5
+[room   2] k=3 drr= 10.0 hard  12.85 soft  13.28 d +0.43 | deg  14.0-> 10.6
+[room   3] k=3 drr=  0.0 hard  10.24 soft   4.42 d -5.82 | deg   4.9-> 11.8
+[room   4] k=2 drr= 10.0 hard  13.28 soft  13.57 d +0.29 | deg   4.9->  3.6
+[room   5] k=3 drr= 10.0 hard  13.78 soft  13.41 d -0.37 | deg  19.3->  5.1
+[room   6] k=2 drr= 10.0 hard  19.65 soft  18.86 d -0.79 | deg   3.3->  3.6
+[room   7] k=3 drr= 10.0 hard  16.60 soft  16.58 d -0.02 | deg   3.2->  3.3
+[room   8] k=2 drr=  0.0 hard   3.57 soft   1.22 d -2.35 | deg  64.4->  6.5
+[room   9] k=3 drr= 10.0 hard   2.53 soft  10.19 d +7.66 | deg  37.0->  3.9
+[room  10] k=2 drr= 10.0 hard  18.83 soft  18.77 d -0.06 | deg   3.0->  3.0
+[room  11] k=3 drr=  0.0 hard   1.98 soft   1.10 d -0.88 | deg  26.9-> 17.9
+[room  12] k=2 drr= 10.0 hard   5.01 soft   5.41 d +0.39 | deg  32.4->  7.1
+[room  13] k=2 drr= 10.0 hard  14.35 soft  18.31 d +3.96 | deg   5.7->  3.7
+[room  14] k=3 drr=  0.0 hard   4.74 soft   8.33 d +3.59 | deg  13.6->  5.4
+[room  15] k=3 drr= 10.0 hard  16.16 soft  15.39 d -0.77 | deg   3.1->  3.1
+[room  16] k=3 drr=  0.0 hard  11.20 soft   7.33 d -3.87 | deg   8.7-> 14.6
+[room  17] k=3 drr= 10.0 hard  20.15 soft  20.05 d -0.10 | deg   3.3->  3.6
+[room  18] k=2 drr= 10.0 hard  22.00 soft  21.85 d -0.15 | deg   3.1->  3.1
+[room  19] k=2 drr=  0.0 hard  -0.54 soft   8.79 d +9.33 | deg  33.8->  8.3
+[room  20] k=3 drr= 10.0 hard  17.11 soft  16.32 d -0.79 | deg   3.1->  3.2
+[room  21] k=3 drr= 10.0 hard  14.66 soft  12.46 d -2.21 | deg   3.7->  4.4
+[room  22] k=2 drr= 10.0 hard  19.27 soft  19.23 d -0.03 | deg   3.1->  3.1
+[room  23] k=3 drr= 10.0 hard  13.99 soft  13.78 d -0.21 | deg   3.5->  3.8
+[room  24] k=2 drr=  0.0 hard  -0.12 soft   6.59 d +6.71 | deg  70.8->  9.7
+[room  25] k=3 drr=  0.0 hard   4.54 soft   2.58 d -1.96 | deg  43.0-> 21.7
+[room  26] k=3 drr= 10.0 hard  10.14 soft   8.97 d -1.17 | deg  11.5->  9.2
+[room  27] k=2 drr=  0.0 hard   3.75 soft   8.18 d +4.42 | deg  51.4->  4.3
+[room  28] k=3 drr= 10.0 hard  15.87 soft  15.90 d +0.03 | deg   3.0->  3.4
+[room  29] k=2 drr=  0.0 hard   9.17 soft   8.51 d -0.66 | deg   7.0->  8.3
+[room  30] k=2 drr=  0.0 hard  -0.54 soft   3.23 d +3.77 | deg  61.4-> 10.2
+[room  31] k=2 drr= 10.0 hard  18.84 soft  18.75 d -0.09 | deg   3.2->  3.3
+[room  32] k=3 drr= 10.0 hard  14.54 soft  14.71 d +0.17 | deg   3.5->  3.3
+[room  33] k=2 drr= 10.0 hard   7.61 soft  16.40 d +8.79 | deg  27.8->  3.3
+[room  34] k=3 drr= 10.0 hard  -2.75 soft   0.31 d +3.06 | deg  52.8-> 31.3
+[room  35] k=2 drr=  0.0 hard  -7.35 soft   6.37 d +13.72 | deg  55.8->  7.4
+[room  36] k=2 drr= 10.0 hard  17.90 soft  17.89 d -0.01 | deg   2.6->  2.5
+[room  37] k=2 drr= 10.0 hard  15.62 soft  19.77 d +4.16 | deg  16.1->  3.3
+[room  38] k=2 drr=  0.0 hard   3.60 soft   7.11 d +3.50 | deg   9.6->  6.6
+[room  39] k=2 drr=  0.0 hard  -4.63 soft   2.71 d +7.34 | deg  78.9->  7.6
+[room  40] k=3 drr= 10.0 hard  12.66 soft  12.72 d +0.07 | deg   3.7->  3.8
+[room  41] k=3 drr=  0.0 hard   7.07 soft   4.33 d -2.75 | deg  12.6-> 15.2
+[room  42] k=2 drr=  0.0 hard   2.36 soft   6.28 d +3.91 | deg  27.1->  6.9
+[room  43] k=2 drr=  0.0 hard   1.41 soft   8.25 d +6.84 | deg  35.7->  5.9
+[room  44] k=3 drr=  0.0 hard   2.92 soft   0.91 d -2.00 | deg  39.0-> 29.4
+[room  45] k=2 drr=  0.0 hard   7.35 soft   7.64 d +0.28 | deg   4.2->  4.0
+[room  46] k=2 drr= 10.0 hard   6.59 soft  14.24 d +7.65 | deg  53.7->  2.9
+[room  47] k=3 drr= 10.0 hard  16.59 soft  16.58 d -0.01 | deg   3.5->  3.4
+[room  48] k=3 drr= 10.0 hard   5.26 soft   8.04 d +2.77 | deg  41.9-> 22.9
+[room  49] k=3 drr=  0.0 hard   4.38 soft   6.63 d +2.25 | deg  25.4-> 16.3
+[room  50] k=3 drr= 10.0 hard  14.16 soft  14.80 d +0.63 | deg  12.6->  8.9
+[room  51] k=3 drr= 10.0 hard  16.16 soft  17.98 d +1.82 | deg   3.9->  4.3
+[room  52] k=3 drr=  0.0 hard   0.65 soft   2.18 d +1.53 | deg  37.0-> 14.4
+[room  53] k=3 drr=  0.0 hard   8.36 soft   8.26 d -0.10 | deg   5.7->  6.1
+[room  54] k=3 drr=  0.0 hard   2.63 soft   7.78 d +5.15 | deg  54.7->  6.6
+[room  55] k=2 drr= 10.0 hard   1.41 soft  10.29 d +8.89 | deg  51.2-> 23.9
+[room  56] k=2 drr=  0.0 hard   5.74 soft   8.89 d +3.14 | deg  12.0->  4.2
+[room  57] k=3 drr= 10.0 hard  17.69 soft  17.43 d -0.26 | deg   3.1->  3.3
+[room  58] k=3 drr=  0.0 hard   1.41 soft   7.05 d +5.65 | deg  42.5-> 13.3
+[room  59] k=3 drr=  0.0 hard  -1.50 soft   3.35 d +4.85 | deg  46.8-> 13.5
+[room  60] k=3 drr=  0.0 hard   4.51 soft   7.43 d +2.92 | deg  14.8->  8.8
+[room  61] k=3 drr= 10.0 hard   7.70 soft   9.98 d +2.28 | deg  38.3->  7.5
+[room  62] k=2 drr= 10.0 hard  13.01 soft  15.36 d +2.35 | deg  14.6->  3.5
+[room  63] k=3 drr=  0.0 hard  -8.89 soft  -0.50 d +8.39 | deg  52.3-> 15.5
+[room  64] k=3 drr=  0.0 hard   8.62 soft   9.08 d +0.46 | deg  41.5->  8.2
+[room  65] k=3 drr= 10.0 hard  11.45 soft  12.09 d +0.63 | deg  51.3->  7.7
+[room  66] k=3 drr=  0.0 hard   5.95 soft   4.29 d -1.65 | deg   6.2->  7.8
+[room  67] k=2 drr=  0.0 hard   8.74 soft   8.70 d -0.04 | deg   3.7->  3.7
+[room  68] k=2 drr= 10.0 hard   1.40 soft   7.13 d +5.74 | deg  66.8->  4.3
+[room  69] k=3 drr= 10.0 hard   6.25 soft  11.95 d +5.70 | deg  16.8->  5.6
+[room  70] k=3 drr= 10.0 hard   9.24 soft   9.19 d -0.06 | deg  58.2->  6.9
+[room  71] k=3 drr= 10.0 hard  11.95 soft  11.94 d -0.00 | deg   4.6->  4.6
+[room  72] k=2 drr=  0.0 hard  -0.82 soft   6.68 d +7.50 | deg  69.0->  9.8
+[room  73] k=3 drr=  0.0 hard   0.29 soft   6.33 d +6.04 | deg  39.5->  7.5
+[room  74] k=2 drr=  0.0 hard  -4.42 soft  -3.90 d +0.53 | deg  75.6-> 48.2
+[room  75] k=2 drr= 10.0 hard  16.27 soft  16.44 d +0.16 | deg   3.2->  3.3
+[room  76] k=3 drr= 10.0 hard  17.87 soft  17.88 d +0.01 | deg   2.7->  2.6
+[room  77] k=3 drr= 10.0 hard   7.23 soft   9.66 d +2.43 | deg  35.6->  5.0
+[room  78] k=3 drr= 10.0 hard  13.88 soft  11.88 d -2.00 | deg  40.2->  5.3
+[room  79] k=2 drr= 10.0 hard  11.95 soft  12.45 d +0.50 | deg  14.5->  7.5
+[room  80] k=2 drr= 10.0 hard   9.61 soft  15.39 d +5.77 | deg  33.7->  4.1
+[room  81] k=3 drr=  0.0 hard  -0.35 soft  -3.13 d -2.78 | deg  45.1-> 38.8
+[room  82] k=2 drr= 10.0 hard   3.30 soft   7.11 d +3.80 | deg  49.5->  4.0
+[room  83] k=2 drr=  0.0 hard   0.88 soft   1.96 d +1.08 | deg  57.4->  7.8
+[room  84] k=2 drr=  0.0 hard   0.04 soft   7.33 d +7.28 | deg  35.9->  4.5
+[room  85] k=3 drr= 10.0 hard   4.60 soft  14.99 d +10.39 | deg  42.7->  4.2
+[room  86] k=2 drr= 10.0 hard  11.17 soft   6.65 d -4.52 | deg   4.0-> 10.1
+[room  87] k=2 drr= 10.0 hard  17.48 soft  15.86 d -1.61 | deg   3.3->  3.6
+[room  88] k=3 drr=  0.0 hard  -3.61 soft   3.76 d +7.37 | deg  41.8-> 13.4
+[room  89] k=2 drr= 10.0 hard  16.55 soft  16.55 d -0.01 | deg   2.8->  3.0
+[room  90] k=2 drr= 10.0 hard  17.35 soft  17.30 d -0.05 | deg   3.3->  3.3
+[room  91] k=2 drr= 10.0 hard  10.19 soft   7.12 d -3.07 | deg  45.7-> 19.1
+[room  92] k=2 drr= 10.0 hard  18.69 soft  18.65 d -0.04 | deg   3.2->  3.1
+[room  93] k=2 drr= 10.0 hard  19.49 soft  20.58 d +1.09 | deg   3.5->  3.3
+[room  94] k=2 drr=  0.0 hard  -1.18 soft   2.65 d +3.83 | deg  59.2-> 27.3
+[room  95] k=2 drr=  0.0 hard   2.01 soft   4.79 d +2.78 | deg  66.3-> 13.5
+[room  96] k=2 drr=  0.0 hard   4.51 soft   4.83 d +0.33 | deg  21.9-> 11.8
+[room  97] k=2 drr= 10.0 hard   9.14 soft  13.90 d +4.77 | deg  44.2->  3.8
+[room  98] k=3 drr=  0.0 hard   5.53 soft   3.68 d -1.84 | deg  48.5-> 37.3
+[room  99] k=3 drr=  0.0 hard   2.15 soft   4.96 d +2.81 | deg  67.7-> 14.0
+[room 100] k=3 drr=  0.0 hard  11.50 soft  11.36 d -0.15 | deg   6.1->  6.3
+[room 101] k=3 drr=  0.0 hard   9.71 soft   6.36 d -3.35 | deg   4.5->  6.1
+[room 102] k=3 drr=  0.0 hard  -0.84 soft   2.79 d +3.64 | deg  64.1-> 37.5
+[room 103] k=3 drr= 10.0 hard  10.61 soft  15.88 d +5.27 | deg  17.2->  3.2
+[room 104] k=2 drr=  0.0 hard -27.38 soft   4.82 d +32.20 | deg  67.5->  6.2
+[room 105] k=2 drr= 10.0 hard  19.00 soft  18.81 d -0.19 | deg   3.0->  3.0
+[room 106] k=3 drr=  0.0 hard   3.99 soft   7.39 d +3.40 | deg  51.6->  9.7
+[room 107] k=2 drr= 10.0 hard  12.72 soft  15.63 d +2.91 | deg  15.3->  3.2
+[room 108] k=2 drr= 10.0 hard  16.69 soft  16.71 d +0.02 | deg   3.3->  3.3
+[room 109] k=3 drr= 10.0 hard  15.56 soft  15.55 d -0.01 | deg   3.3->  3.1
+[room 110] k=2 drr=  0.0 hard   7.91 soft   3.88 d -4.03 | deg   9.2-> 16.2
+[room 111] k=2 drr=  0.0 hard   0.87 soft   4.65 d +3.78 | deg  62.8-> 12.7
+[room 112] k=2 drr=  0.0 hard   6.64 soft   6.67 d +0.03 | deg   4.0->  3.8
+[room 113] k=2 drr= 10.0 hard   4.82 soft  -1.25 d -6.07 | deg  80.3-> 77.2
+[room 114] k=3 drr= 10.0 hard   4.15 soft   8.11 d +3.96 | deg  30.5->  7.8
+[room 115] k=3 drr= 10.0 hard  14.06 soft  10.38 d -3.68 | deg   3.9->  7.8
+[room 116] k=2 drr= 10.0 hard  13.14 soft  15.75 d +2.61 | deg   4.2->  3.2
+[room 117] k=3 drr= 10.0 hard  11.46 soft   7.54 d -3.92 | deg   9.3-> 12.2
+[room 118] k=2 drr=  0.0 hard  12.65 soft  12.49 d -0.16 | deg   5.6->  7.7
+[room 119] k=3 drr= 10.0 hard  16.66 soft  14.77 d -1.89 | deg   5.1->  5.5
+[room 120] k=3 drr=  0.0 hard  -3.77 soft  -2.21 d +1.56 | deg  43.2-> 44.5
+[room 121] k=3 drr= 10.0 hard  13.08 soft  11.99 d -1.09 | deg  51.2-> 39.8
+[room 122] k=2 drr=  0.0 hard   2.75 soft   4.23 d +1.48 | deg  70.3-> 61.5
+[room 123] k=3 drr=  0.0 hard  -4.74 soft   1.25 d +5.99 | deg  67.7-> 15.1
+[room 124] k=3 drr= 10.0 hard   9.29 soft  13.98 d +4.69 | deg  11.1->  3.7
+[room 125] k=2 drr=  0.0 hard  -7.67 soft   4.77 d +12.43 | deg  60.2->  7.0
+[room 126] k=2 drr= 10.0 hard   6.10 soft   7.59 d +1.49 | deg  83.7-> 79.8
+[room 127] k=3 drr=  0.0 hard   4.78 soft   4.59 d -0.19 | deg  11.8->  7.6
+[room 128] k=2 drr=  0.0 hard  13.50 soft  -1.76 d -15.26 | deg   4.2-> 10.1
+[room 129] k=2 drr= 10.0 hard   7.19 soft   9.21 d +2.02 | deg  27.2-> 10.3
+[room 130] k=2 drr= 10.0 hard  19.00 soft  18.95 d -0.05 | deg   3.3->  3.3
+[room 131] k=2 drr= 10.0 hard  21.52 soft  20.93 d -0.59 | deg   2.7->  3.1
+[room 132] k=2 drr= 10.0 hard  19.83 soft  19.83 d -0.00 | deg   3.3->  3.2
+[room 133] k=2 drr= 10.0 hard  17.12 soft  17.12 d +0.00 | deg   2.7->  2.7
+[room 134] k=3 drr= 10.0 hard  18.26 soft  18.16 d -0.10 | deg   2.9->  2.9
+[room 135] k=3 drr= 10.0 hard   0.05 soft   8.37 d +8.32 | deg  43.2->  6.1
+[room 136] k=2 drr= 10.0 hard   3.62 soft   5.26 d +1.64 | deg  15.7-> 12.6
+[room 137] k=3 drr=  0.0 hard  -0.01 soft   7.73 d +7.74 | deg  55.8-> 12.0
+[room 138] k=3 drr=  0.0 hard   6.54 soft   6.24 d -0.30 | deg  51.0-> 33.5
+[room 139] k=2 drr= 10.0 hard   1.41 soft  10.34 d +8.93 | deg  77.2->  3.7
+[room 140] k=3 drr=  0.0 hard   3.67 soft   5.21 d +1.54 | deg  32.7->  7.6
+[room 141] k=3 drr= 10.0 hard   8.20 soft   8.84 d +0.64 | deg  40.6->  9.4
+[room 142] k=2 drr=  0.0 hard   3.15 soft   0.09 d -3.06 | deg  81.0-> 44.0
+[room 143] k=2 drr= 10.0 hard  18.20 soft  18.06 d -0.14 | deg   3.1->  3.1
+[room 144] k=3 drr=  0.0 hard  -1.66 soft  -0.58 d +1.08 | deg  25.8-> 15.0
+[room 145] k=3 drr= 10.0 hard   4.35 soft  10.19 d +5.84 | deg  37.9->  5.2
+[room 146] k=3 drr=  0.0 hard   1.35 soft   3.57 d +2.21 | deg  37.8-> 14.3
+[room 147] k=2 drr= 10.0 hard   5.75 soft  12.11 d +6.36 | deg  55.4->  3.4
+[room 148] k=2 drr=  0.0 hard   3.65 soft   6.30 d +2.64 | deg  66.7-> 15.3
+[room 149] k=3 drr=  0.0 hard  -3.88 soft   8.30 d +12.18 | deg  31.2->  6.3
+[room 150] k=2 drr=  0.0 hard  -3.54 soft   3.39 d +6.93 | deg  70.3->  7.0
+[room 151] k=3 drr=  0.0 hard   5.03 soft   7.08 d +2.06 | deg  19.5->  7.6
+[room 152] k=2 drr= 10.0 hard  17.19 soft  11.12 d -6.07 | deg   3.5->  3.8
+[room 153] k=2 drr=  0.0 hard  -1.39 soft   3.07 d +4.46 | deg  51.1-> 28.7
+[room 154] k=2 drr=  0.0 hard  -6.22 soft   5.16 d +11.37 | deg  22.0->  4.4
+[room 155] k=2 drr= 10.0 hard  10.56 soft   9.73 d -0.83 | deg  16.2-> 15.4
+[room 156] k=2 drr= 10.0 hard  19.02 soft  18.50 d -0.52 | deg   3.4->  3.6
+[room 157] k=2 drr=  0.0 hard   7.94 soft   6.08 d -1.86 | deg   5.6->  6.4
+[room 158] k=2 drr= 10.0 hard  10.31 soft   9.84 d -0.47 | deg   5.6->  5.4
+[room 159] k=3 drr=  0.0 hard  -1.74 soft  -1.19 d +0.55 | deg  23.0-> 22.4
+mixed {"n": 160, "si_sdr_paired_mean": [1.3360067463479937, 0.7217395989728781, 1.996371102822013], "si_sdr_paired_median": 0.018319129943847656, "wins": 90, "losses": 70, "deg_paired_mean": [-8.010252615463868, -10.59284952661909, -5.724289727160261], "hard_arm_median": 13.448413372039795, "soft_arm_median": 14.010705788930256, "oracle_arm_median": 16.35257053375244}
+room {"n": 160, "si_sdr_paired_mean": [1.9503937040598731, 1.2485775136193054, 2.6875374269957746], "si_sdr_paired_median": 0.5394240245223045, "wins": 96, "losses": 64, "deg_paired_mean": [-17.11143417190812, -20.31972663284991, -13.985324680009887], "hard_arm_median": 7.29138739903768, "soft_arm_median": 8.606619715690613, "oracle_arm_median": 12.52472146352132}
+all {"n": 320, "si_sdr_paired_mean": [1.6432002252039333, 1.1717547171589315, 2.1477450899353574], "si_sdr_paired_median": 0.06529895464579294, "wins": 186, "losses": 134, "deg_paired_mean": [-12.560843393685994, -14.654941617122153, -10.555481954217685], "hard_arm_median": 10.758386929829914, "soft_arm_median": 11.998658426105976, "oracle_arm_median": 14.575074672698975}
+wrote runs/synth_softhard.json

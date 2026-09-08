@@ -1,0 +1,36 @@
+160 paired val windows, re-aggregation only (no new separator calls)
+
+additivity: max |iter0 - shipped soft| = 0.00e+00 dB -- unflagged windows are exact ties by construction
+
+target set (soft loses > 1 dB to hard20): n=10
+
+classic_jitter_deg top 25%  (thr 0.2685, 40 flagged)
+   vs soft, all 160: mean +0.028 [-0.052, +0.123]  Bonf(m=4) [-0.072, +0.154]  wins/losses 15/25  angle -0.115 [-0.192, -0.056] deg
+   among flagged (n=40): mean +0.114  median -0.075  wins/losses 15/25 = 37.5% of non-ties
+   target-set recall: 2/10 caught; their mean gain +0.73 dB; gate precision 5.0%
+   k=3 subset: mean -0.064  k=2 subset: mean +0.099
+
+classic_jitter_deg top 40%  (thr 0.0564, 64 flagged)
+   vs soft, all 160: mean -0.001 [-0.109, +0.115]  Bonf(m=4) [-0.138, +0.149]  wins/losses 25/39  angle -0.167 [-0.248, -0.099] deg
+   among flagged (n=64): mean -0.001  median -0.070  wins/losses 25/39 = 39.1% of non-ties
+   target-set recall: 4/10 caught; their mean gain +0.58 dB; gate precision 6.2%
+   k=3 subset: mean -0.154  k=2 subset: mean +0.116
+
+disagree_bart_deg top 25%  (thr 41.0329, 40 flagged)
+   vs soft, all 160: mean +0.075 [-0.029, +0.204]  Bonf(m=4) [-0.054, +0.248]  wins/losses 27/13  angle -0.092 [-0.135, -0.053] deg
+   among flagged (n=40): mean +0.301  median +0.064  wins/losses 27/13 = 67.5% of non-ties
+   target-set recall: 2/10 caught; their mean gain +4.13 dB; gate precision 5.0%
+   k=3 subset: mean -0.047  k=2 subset: mean +0.168
+
+disagree_bart_deg top 40%  (thr 32.2364, 64 flagged)
+   vs soft, all 160: mean +0.056 [-0.057, +0.191]  Bonf(m=4) [-0.087, +0.237]  wins/losses 35/29  angle -0.155 [-0.214, -0.103] deg
+   among flagged (n=64): mean +0.140  median +0.025  wins/losses 35/29 = 54.7% of non-ties
+   target-set recall: 3/10 caught; their mean gain +3.15 dB; gate precision 4.7%
+   k=3 subset: mean -0.077  k=2 subset: mean +0.157
+
+gate-vs-target association (does the gate know where the loop pays?)
+  classic_jitter_deg: median on target 0.0071 vs 0.0346 elsewhere; rank-corr with the it1 gain -0.156
+  disagree_bart_deg: median on target 25.9101 vs 27.8330 elsewhere; rank-corr with the it1 gain +0.024
+
+Rule A (pre-stated): promotable only if the Bonferroni m=4 CI lower bound
+vs shipped soft is > 0 over all 160 AND sign wins > 50% among flagged windows.

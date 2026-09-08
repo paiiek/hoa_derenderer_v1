@@ -1,0 +1,182 @@
+[  1/160] k=3 soft  5.55 rts1  5.39 rts0.01  5.45
+[  2/160] k=3 soft  4.84 rts1  4.75 rts0.01  4.19
+[  3/160] k=2 soft  3.93 rts1  3.66 rts0.01  2.69
+[  4/160] k=3 soft  4.89 rts1  4.51 rts0.01  4.00
+[  5/160] k=3 soft  4.73 rts1  4.60 rts0.01  4.10
+[  6/160] k=3 soft  3.86 rts1  3.69 rts0.01  3.23
+[  7/160] k=2 soft  4.88 rts1  4.83 rts0.01  4.79
+[  8/160] k=3 soft  4.28 rts1  4.02 rts0.01  3.55
+[  9/160] k=2 soft  4.32 rts1  3.99 rts0.01  3.17
+[ 10/160] k=3 soft  5.21 rts1  4.85 rts0.01  4.96
+[ 11/160] k=3 soft  8.57 rts1  7.97 rts0.01  7.86
+[ 12/160] k=3 soft  5.38 rts1  5.27 rts0.01  5.04
+[ 13/160] k=2 soft  3.81 rts1  3.38 rts0.01  2.61
+[ 14/160] k=3 soft  4.81 rts1  4.64 rts0.01  4.10
+[ 15/160] k=2 soft  4.22 rts1  3.85 rts0.01  3.20
+[ 16/160] k=3 soft  9.14 rts1  8.85 rts0.01  7.73
+[ 17/160] k=3 soft  4.67 rts1  4.34 rts0.01  3.86
+[ 18/160] k=2 soft  3.74 rts1  3.22 rts0.01  2.62
+[ 19/160] k=3 soft  4.79 rts1  4.38 rts0.01  3.64
+[ 20/160] k=3 soft  4.08 rts1  3.81 rts0.01  3.33
+[ 21/160] k=2 soft  4.48 rts1  3.88 rts0.01  3.19
+[ 22/160] k=2 soft  6.16 rts1  5.76 rts0.01  5.39
+[ 23/160] k=3 soft  5.95 rts1  5.88 rts0.01  5.46
+[ 24/160] k=3 soft  4.99 rts1  4.82 rts0.01  4.21
+[ 25/160] k=2 soft  4.34 rts1  3.89 rts0.01  3.04
+[ 26/160] k=3 soft  8.60 rts1  8.38 rts0.01  7.73
+[ 27/160] k=2 soft  4.53 rts1  3.95 rts0.01  3.19
+[ 28/160] k=2 soft  4.39 rts1  4.01 rts0.01  3.01
+[ 29/160] k=2 soft  5.01 rts1  4.91 rts0.01  4.57
+[ 30/160] k=3 soft  4.55 rts1  4.21 rts0.01  3.76
+[ 31/160] k=2 soft  5.28 rts1  5.14 rts0.01  4.94
+[ 32/160] k=3 soft  5.14 rts1  4.83 rts0.01  4.04
+[ 33/160] k=3 soft  5.73 rts1  5.60 rts0.01  4.85
+[ 34/160] k=2 soft  4.72 rts1  4.41 rts0.01  3.83
+[ 35/160] k=2 soft  3.92 rts1  3.55 rts0.01  2.64
+[ 36/160] k=3 soft  6.82 rts1  6.53 rts0.01  5.98
+[ 37/160] k=2 soft  4.09 rts1  3.82 rts0.01  3.28
+[ 38/160] k=3 soft  4.00 rts1  3.70 rts0.01  3.37
+[ 39/160] k=3 soft  4.36 rts1  4.15 rts0.01  3.76
+[ 40/160] k=3 soft  5.71 rts1  5.88 rts0.01  6.13
+[ 41/160] k=2 soft  5.64 rts1  5.54 rts0.01  5.25
+[ 42/160] k=2 soft  5.25 rts1  4.94 rts0.01  4.64
+[ 43/160] k=2 soft  3.93 rts1  3.48 rts0.01  2.58
+[ 44/160] k=2 soft  4.31 rts1  4.11 rts0.01  3.25
+[ 45/160] k=3 soft  4.46 rts1  4.11 rts0.01  3.58
+[ 46/160] k=2 soft  5.76 rts1  5.52 rts0.01  5.82
+[ 47/160] k=2 soft  3.61 rts1  3.49 rts0.01  2.96
+[ 48/160] k=3 soft  4.21 rts1  3.76 rts0.01  3.37
+[ 49/160] k=2 soft  3.80 rts1  3.32 rts0.01  2.59
+[ 50/160] k=2 soft  3.82 rts1  3.54 rts0.01  2.73
+[ 51/160] k=2 soft  4.84 rts1  4.52 rts0.01  3.94
+[ 52/160] k=3 soft  4.29 rts1  4.03 rts0.01  3.48
+[ 53/160] k=3 soft  9.06 rts1  8.15 rts0.01  7.12
+[ 54/160] k=2 soft  3.79 rts1  3.57 rts0.01  3.22
+[ 55/160] k=3 soft  4.82 rts1  4.90 rts0.01  4.96
+[ 56/160] k=3 soft  4.23 rts1  4.09 rts0.01  3.70
+[ 57/160] k=2 soft  4.40 rts1  4.31 rts0.01  3.93
+[ 58/160] k=2 soft  5.84 rts1  5.52 rts0.01  5.71
+[ 59/160] k=3 soft  4.93 rts1  4.39 rts0.01  3.98
+[ 60/160] k=2 soft  5.61 rts1  5.38 rts0.01  5.06
+[ 61/160] k=2 soft  4.00 rts1  3.78 rts0.01  3.37
+[ 62/160] k=2 soft  3.93 rts1  3.55 rts0.01  2.89
+[ 63/160] k=2 soft  4.31 rts1  4.02 rts0.01  3.28
+[ 64/160] k=3 soft  4.37 rts1  4.27 rts0.01  3.60
+[ 65/160] k=2 soft  4.78 rts1  4.73 rts0.01  4.23
+[ 66/160] k=3 soft  4.62 rts1  4.47 rts0.01  4.09
+[ 67/160] k=3 soft  3.64 rts1  3.43 rts0.01  2.70
+[ 68/160] k=3 soft  5.04 rts1  4.72 rts0.01  4.06
+[ 69/160] k=2 soft  5.95 rts1  5.93 rts0.01  5.69
+[ 70/160] k=2 soft  6.61 rts1  6.47 rts0.01  6.23
+[ 71/160] k=3 soft  4.85 rts1  4.75 rts0.01  4.19
+[ 72/160] k=2 soft  5.98 rts1  5.72 rts0.01  6.20
+[ 73/160] k=2 soft  4.65 rts1  4.51 rts0.01  4.18
+[ 74/160] k=3 soft  4.23 rts1  3.79 rts0.01  3.51
+[ 75/160] k=2 soft  4.06 rts1  3.72 rts0.01  3.08
+[ 76/160] k=2 soft  6.60 rts1  6.43 rts0.01  5.84
+[ 77/160] k=3 soft  5.03 rts1  4.31 rts0.01  4.28
+[ 78/160] k=2 soft  9.95 rts1  9.64 rts0.01 10.21
+[ 79/160] k=3 soft  6.71 rts1  6.21 rts0.01  5.90
+[ 80/160] k=2 soft  3.82 rts1  3.41 rts0.01  2.50
+[ 81/160] k=2 soft  4.34 rts1  3.86 rts0.01  3.25
+[ 82/160] k=2 soft  3.85 rts1  3.52 rts0.01  2.82
+[ 83/160] k=3 soft  3.56 rts1  3.43 rts0.01  2.65
+[ 84/160] k=3 soft  5.05 rts1  4.86 rts0.01  4.26
+[ 85/160] k=3 soft  8.44 rts1  8.19 rts0.01  7.38
+[ 86/160] k=2 soft  3.79 rts1  3.48 rts0.01  2.58
+[ 87/160] k=2 soft  6.99 rts1  6.78 rts0.01  6.19
+[ 88/160] k=2 soft  5.68 rts1  5.57 rts0.01  5.41
+[ 89/160] k=2 soft  4.11 rts1  3.91 rts0.01  3.27
+[ 90/160] k=2 soft  5.43 rts1  5.26 rts0.01  4.83
+[ 91/160] k=2 soft  5.37 rts1  5.37 rts0.01  5.31
+[ 92/160] k=2 soft  4.46 rts1  3.86 rts0.01  3.11
+[ 93/160] k=2 soft 10.26 rts1 10.23 rts0.01  9.89
+[ 94/160] k=2 soft  5.93 rts1  5.65 rts0.01  5.49
+[ 95/160] k=3 soft  5.39 rts1  5.08 rts0.01  4.73
+[ 96/160] k=2 soft  4.05 rts1  3.68 rts0.01  2.67
+[ 97/160] k=3 soft  4.71 rts1  4.51 rts0.01  4.07
+[ 98/160] k=2 soft  3.78 rts1  3.68 rts0.01  3.06
+[ 99/160] k=2 soft  4.13 rts1  4.17 rts0.01  3.29
+[100/160] k=2 soft  4.63 rts1  4.32 rts0.01  4.06
+[101/160] k=2 soft  3.71 rts1  3.18 rts0.01  2.41
+[102/160] k=2 soft  4.80 rts1  4.68 rts0.01  4.06
+[103/160] k=3 soft  4.71 rts1  4.39 rts0.01  3.79
+[104/160] k=2 soft  4.71 rts1  4.50 rts0.01  3.96
+[105/160] k=2 soft  5.26 rts1  5.26 rts0.01  5.12
+[106/160] k=3 soft  5.48 rts1  5.24 rts0.01  4.54
+[107/160] k=2 soft  4.45 rts1  4.24 rts0.01  3.77
+[108/160] k=2 soft 60.67 rts1 62.14 rts0.01 62.57
+[109/160] k=2 soft  4.77 rts1  4.67 rts0.01  4.04
+[110/160] k=3 soft  3.64 rts1  3.33 rts0.01  2.54
+[111/160] k=2 soft  6.23 rts1  6.17 rts0.01  6.30
+[112/160] k=3 soft  5.04 rts1  4.90 rts0.01  4.37
+[113/160] k=2 soft  5.15 rts1  4.98 rts0.01  4.66
+[114/160] k=2 soft  3.89 rts1  3.56 rts0.01  2.73
+[115/160] k=2 soft  3.77 rts1  3.24 rts0.01  2.49
+[116/160] k=2 soft  4.80 rts1  4.69 rts0.01  4.08
+[117/160] k=3 soft  5.41 rts1  5.08 rts0.01  4.55
+[118/160] k=3 soft  3.82 rts1  3.70 rts0.01  3.15
+[119/160] k=3 soft  4.38 rts1  4.01 rts0.01  3.52
+[120/160] k=2 soft  3.32 rts1  3.17 rts0.01  2.06
+[121/160] k=3 soft  3.92 rts1  3.84 rts0.01  3.56
+[122/160] k=3 soft  4.16 rts1  3.83 rts0.01  3.39
+[123/160] k=2 soft  4.89 rts1  4.71 rts0.01  4.24
+[124/160] k=2 soft  4.79 rts1  4.31 rts0.01  3.06
+[125/160] k=2 soft 11.04 rts1 10.77 rts0.01  7.58
+[126/160] k=3 soft  5.70 rts1  5.53 rts0.01  5.31
+[127/160] k=2 soft  3.55 rts1  3.33 rts0.01  2.66
+[128/160] k=2 soft  4.27 rts1  3.86 rts0.01  2.94
+[129/160] k=3 soft  6.94 rts1  6.72 rts0.01  5.97
+[130/160] k=3 soft  6.31 rts1  6.00 rts0.01  5.76
+[131/160] k=3 soft  7.94 rts1  7.23 rts0.01  7.03
+[132/160] k=3 soft  4.86 rts1  4.62 rts0.01  4.54
+[133/160] k=2 soft  6.38 rts1  5.90 rts0.01  6.02
+[134/160] k=2 soft  4.11 rts1  3.97 rts0.01  3.24
+[135/160] k=2 soft  4.04 rts1  3.66 rts0.01  2.83
+[136/160] k=2 soft  5.16 rts1  4.85 rts0.01  4.08
+[137/160] k=2 soft  3.46 rts1  3.39 rts0.01  2.81
+[138/160] k=3 soft  6.97 rts1  7.06 rts0.01  6.51
+[139/160] k=3 soft  5.31 rts1  5.07 rts0.01  4.78
+[140/160] k=2 soft  6.09 rts1  5.86 rts0.01  5.23
+[141/160] k=3 soft  4.57 rts1  4.31 rts0.01  3.72
+[142/160] k=2 soft  4.67 rts1  4.37 rts0.01  3.77
+[143/160] k=2 soft  6.18 rts1  6.07 rts0.01  5.32
+[144/160] k=2 soft  2.74 rts1  2.58 rts0.01  2.06
+[145/160] k=2 soft  4.85 rts1  4.58 rts0.01  4.34
+[146/160] k=3 soft  5.27 rts1  5.09 rts0.01  4.98
+[147/160] k=2 soft  4.30 rts1  4.07 rts0.01  3.83
+[148/160] k=3 soft  7.19 rts1  7.28 rts0.01  7.29
+[149/160] k=3 soft  4.22 rts1  3.89 rts0.01  3.31
+[150/160] k=3 soft  4.75 rts1  4.71 rts0.01  4.41
+[151/160] k=2 soft  4.46 rts1  4.04 rts0.01  3.51
+[152/160] k=2 soft  5.48 rts1  5.30 rts0.01  4.75
+[153/160] k=3 soft  4.86 rts1  4.56 rts0.01  3.97
+[154/160] k=3 soft  6.32 rts1  6.47 rts0.01  6.23
+[155/160] k=3 soft  5.11 rts1  4.78 rts0.01  4.03
+[156/160] k=3 soft  4.99 rts1  4.67 rts0.01  4.36
+[157/160] k=2 soft  4.93 rts1  4.85 rts0.01  4.57
+[158/160] k=2 soft  4.23 rts1  4.09 rts0.01  3.13
+[159/160] k=2 soft  3.83 rts1  3.26 rts0.01  2.62
+[160/160] k=2 soft  5.55 rts1  5.42 rts0.01  5.45
+
+n=160  objective = per-window MEDIAN angular error (deg)
+  soft           mean  5.391  median  4.782  delta vs soft +0.000  wins   0/160
+  softfb         mean  5.484  median  4.760  delta vs soft +0.093  wins 102/160
+  softglobal16   mean  4.774  median  4.102  delta vs soft -0.617  wins 142/160
+  rts10000       mean  5.390  median  4.782  delta vs soft -0.000  wins  97/160
+  rts1000        mean  5.388  median  4.783  delta vs soft -0.002  wins 105/160
+  rts100         mean  5.369  median  4.763  delta vs soft -0.022  wins 126/160
+  rts30          mean  5.338  median  4.727  delta vs soft -0.053  wins 140/160
+  rts10          mean  5.295  median  4.690  delta vs soft -0.095  wins 144/160
+  rts3           mean  5.230  median  4.616  delta vs soft -0.160  wins 150/160
+  rts1           mean  5.146  median  4.511  delta vs soft -0.245  wins 152/160
+  rts0.3         mean  5.021  median  4.401  delta vs soft -0.369  wins 153/160
+  rts0.1         mean  4.898  median  4.274  delta vs soft -0.493  wins 153/160
+  rts0.03        mean  4.742  median  4.147  delta vs soft -0.648  wins 155/160
+  rts0.01        mean  4.641  median  4.040  delta vs soft -0.749  wins 152/160
+  rts0.003       mean  4.594  median  3.941  delta vs soft -0.797  wins 147/160
+  rts0.001       mean  4.638  median  3.904  delta vs soft -0.752  wins 150/160
+  rts0.0001      mean  5.218  median  4.245  delta vs soft -0.172  wins 129/160
+
+best RTS ratio on angle: rts0.003 (q/r = 0.003), mean 4.594 deg
+wrote runs/nov_rts_tune.json

@@ -1,0 +1,20 @@
+47 TRAIN scenes usable
+  25/400 windows
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+  50/400 windows
+  75/400 windows
+  100/400 windows
+  125/400 windows
+  150/400 windows
+  175/400 windows
+  200/400 windows
+  225/400 windows
+  250/400 windows
+  275/400 windows
+  300/400 windows
+  325/400 windows
+  350/400 windows
+  375/400 windows
+  400/400 windows
+wrote runs/assoc_train_dump.npz: 400 windows (tries 1096)

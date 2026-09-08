@@ -1,0 +1,180 @@
+joint: head runs/traj_head_v2_big/last.pt + sep runs/oracle_traj_allcond/last.pt (both)
+{'step': 0, 'kind': 'val', 'joint': 10.179643630981445, 'oracle_traj': 17.14913558959961, 'gap': -6.969491958618164, 'n': 83}
+{'step': 25, 'loss': nan, 'gnorm': nan, 'sec': 28.5}
+{'step': 50, 'loss': nan, 'gnorm': nan, 'sec': 52.2}
+{'step': 75, 'loss': nan, 'gnorm': nan, 'sec': 82.5}
+{'step': 100, 'loss': nan, 'gnorm': nan, 'sec': 103.9}
+{'step': 125, 'loss': nan, 'gnorm': nan, 'sec': 122.8}
+{'step': 150, 'loss': nan, 'gnorm': nan, 'sec': 147.4}
+{'step': 175, 'loss': nan, 'gnorm': nan, 'sec': 169.0}
+{'step': 200, 'loss': nan, 'gnorm': nan, 'sec': 190.1}
+{'step': 225, 'loss': nan, 'gnorm': nan, 'sec': 210.2}
+{'step': 250, 'loss': nan, 'gnorm': nan, 'sec': 228.5}
+/home/seung/mmhoa/hoa_derender/model/train_joint.py:154: RuntimeWarning: All-NaN slice encountered
+  return (float(np.nanmedian(joint)), float(np.nanmedian(oracle)),
+{'step': 250, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 275, 'loss': nan, 'gnorm': nan, 'sec': 258.7}
+{'step': 300, 'loss': nan, 'gnorm': nan, 'sec': 280.1}
+{'step': 325, 'loss': nan, 'gnorm': nan, 'sec': 299.1}
+{'step': 350, 'loss': nan, 'gnorm': nan, 'sec': 321.2}
+{'step': 375, 'loss': nan, 'gnorm': nan, 'sec': 344.6}
+{'step': 400, 'loss': nan, 'gnorm': nan, 'sec': 362.7}
+{'step': 425, 'loss': nan, 'gnorm': nan, 'sec': 385.0}
+{'step': 450, 'loss': nan, 'gnorm': nan, 'sec': 400.0}
+{'step': 475, 'loss': nan, 'gnorm': nan, 'sec': 422.2}
+{'step': 500, 'loss': nan, 'gnorm': nan, 'sec': 443.5}
+{'step': 500, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 525, 'loss': nan, 'gnorm': nan, 'sec': 477.7}
+{'step': 550, 'loss': nan, 'gnorm': nan, 'sec': 503.1}
+{'step': 575, 'loss': nan, 'gnorm': nan, 'sec': 524.1}
+{'step': 600, 'loss': nan, 'gnorm': nan, 'sec': 543.2}
+{'step': 625, 'loss': nan, 'gnorm': nan, 'sec': 564.4}
+{'step': 650, 'loss': nan, 'gnorm': nan, 'sec': 581.5}
+{'step': 675, 'loss': nan, 'gnorm': nan, 'sec': 602.0}
+{'step': 700, 'loss': nan, 'gnorm': nan, 'sec': 622.2}
+{'step': 725, 'loss': nan, 'gnorm': nan, 'sec': 644.4}
+{'step': 750, 'loss': nan, 'gnorm': nan, 'sec': 665.0}
+{'step': 750, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 775, 'loss': nan, 'gnorm': nan, 'sec': 695.5}
+{'step': 800, 'loss': nan, 'gnorm': nan, 'sec': 719.9}
+{'step': 825, 'loss': nan, 'gnorm': nan, 'sec': 737.7}
+{'step': 850, 'loss': nan, 'gnorm': nan, 'sec': 757.2}
+{'step': 875, 'loss': nan, 'gnorm': nan, 'sec': 781.9}
+{'step': 900, 'loss': nan, 'gnorm': nan, 'sec': 800.6}
+{'step': 925, 'loss': nan, 'gnorm': nan, 'sec': 816.0}
+{'step': 950, 'loss': nan, 'gnorm': nan, 'sec': 838.8}
+{'step': 975, 'loss': nan, 'gnorm': nan, 'sec': 860.8}
+{'step': 1000, 'loss': nan, 'gnorm': nan, 'sec': 885.7}
+{'step': 1000, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 1025, 'loss': nan, 'gnorm': nan, 'sec': 919.5}
+{'step': 1050, 'loss': nan, 'gnorm': nan, 'sec': 938.8}
+{'step': 1075, 'loss': nan, 'gnorm': nan, 'sec': 959.7}
+{'step': 1100, 'loss': nan, 'gnorm': nan, 'sec': 978.3}
+{'step': 1125, 'loss': nan, 'gnorm': nan, 'sec': 999.0}
+{'step': 1150, 'loss': nan, 'gnorm': nan, 'sec': 1017.2}
+{'step': 1175, 'loss': nan, 'gnorm': nan, 'sec': 1034.9}
+{'step': 1200, 'loss': nan, 'gnorm': nan, 'sec': 1056.5}
+{'step': 1225, 'loss': nan, 'gnorm': nan, 'sec': 1076.7}
+{'step': 1250, 'loss': nan, 'gnorm': nan, 'sec': 1093.2}
+{'step': 1250, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 1275, 'loss': nan, 'gnorm': nan, 'sec': 1130.4}
+{'step': 1300, 'loss': nan, 'gnorm': nan, 'sec': 1148.7}
+{'step': 1325, 'loss': nan, 'gnorm': nan, 'sec': 1170.3}
+{'step': 1350, 'loss': nan, 'gnorm': nan, 'sec': 1189.4}
+{'step': 1375, 'loss': nan, 'gnorm': nan, 'sec': 1209.6}
+{'step': 1400, 'loss': nan, 'gnorm': nan, 'sec': 1227.9}
+{'step': 1425, 'loss': nan, 'gnorm': nan, 'sec': 1247.3}
+{'step': 1450, 'loss': nan, 'gnorm': nan, 'sec': 1270.3}
+{'step': 1475, 'loss': nan, 'gnorm': nan, 'sec': 1294.5}
+{'step': 1500, 'loss': nan, 'gnorm': nan, 'sec': 1314.9}
+{'step': 1500, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 1525, 'loss': nan, 'gnorm': nan, 'sec': 1346.0}
+{'step': 1550, 'loss': nan, 'gnorm': nan, 'sec': 1367.3}
+{'step': 1575, 'loss': nan, 'gnorm': nan, 'sec': 1388.0}
+{'step': 1600, 'loss': nan, 'gnorm': nan, 'sec': 1410.9}
+{'step': 1625, 'loss': nan, 'gnorm': nan, 'sec': 1428.4}
+{'step': 1650, 'loss': nan, 'gnorm': nan, 'sec': 1449.6}
+{'step': 1675, 'loss': nan, 'gnorm': nan, 'sec': 1467.9}
+{'step': 1700, 'loss': nan, 'gnorm': nan, 'sec': 1487.2}
+{'step': 1725, 'loss': nan, 'gnorm': nan, 'sec': 1503.8}
+{'step': 1750, 'loss': nan, 'gnorm': nan, 'sec': 1527.2}
+{'step': 1750, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 1775, 'loss': nan, 'gnorm': nan, 'sec': 1563.9}
+{'step': 1800, 'loss': nan, 'gnorm': nan, 'sec': 1581.8}
+{'step': 1825, 'loss': nan, 'gnorm': nan, 'sec': 1600.6}
+{'step': 1850, 'loss': nan, 'gnorm': nan, 'sec': 1624.3}
+{'step': 1875, 'loss': nan, 'gnorm': nan, 'sec': 1641.2}
+{'step': 1900, 'loss': nan, 'gnorm': nan, 'sec': 1662.8}
+{'step': 1925, 'loss': nan, 'gnorm': nan, 'sec': 1682.7}
+{'step': 1950, 'loss': nan, 'gnorm': nan, 'sec': 1700.9}
+{'step': 1975, 'loss': nan, 'gnorm': nan, 'sec': 1719.2}
+{'step': 2000, 'loss': nan, 'gnorm': nan, 'sec': 1743.2}
+{'step': 2000, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 2025, 'loss': nan, 'gnorm': nan, 'sec': 1774.4}
+{'step': 2050, 'loss': nan, 'gnorm': nan, 'sec': 1798.8}
+{'step': 2075, 'loss': nan, 'gnorm': nan, 'sec': 1819.5}
+{'step': 2100, 'loss': nan, 'gnorm': nan, 'sec': 1836.7}
+{'step': 2125, 'loss': nan, 'gnorm': nan, 'sec': 1856.8}
+{'step': 2150, 'loss': nan, 'gnorm': nan, 'sec': 1879.2}
+{'step': 2175, 'loss': nan, 'gnorm': nan, 'sec': 1898.1}
+{'step': 2200, 'loss': nan, 'gnorm': nan, 'sec': 1914.4}
+{'step': 2225, 'loss': nan, 'gnorm': nan, 'sec': 1935.2}
+{'step': 2250, 'loss': nan, 'gnorm': nan, 'sec': 1954.7}
+{'step': 2250, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 2275, 'loss': nan, 'gnorm': nan, 'sec': 1989.0}
+{'step': 2300, 'loss': nan, 'gnorm': nan, 'sec': 2007.3}
+{'step': 2325, 'loss': nan, 'gnorm': nan, 'sec': 2032.5}
+{'step': 2350, 'loss': nan, 'gnorm': nan, 'sec': 2050.2}
+{'step': 2375, 'loss': nan, 'gnorm': nan, 'sec': 2070.4}
+{'step': 2400, 'loss': nan, 'gnorm': nan, 'sec': 2090.3}
+{'step': 2425, 'loss': nan, 'gnorm': nan, 'sec': 2117.3}
+{'step': 2450, 'loss': nan, 'gnorm': nan, 'sec': 2137.0}
+{'step': 2475, 'loss': nan, 'gnorm': nan, 'sec': 2155.9}
+{'step': 2500, 'loss': nan, 'gnorm': nan, 'sec': 2180.0}
+{'step': 2500, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 2525, 'loss': nan, 'gnorm': nan, 'sec': 2210.9}
+{'step': 2550, 'loss': nan, 'gnorm': nan, 'sec': 2232.7}
+{'step': 2575, 'loss': nan, 'gnorm': nan, 'sec': 2256.4}
+{'step': 2600, 'loss': nan, 'gnorm': nan, 'sec': 2277.6}
+{'step': 2625, 'loss': nan, 'gnorm': nan, 'sec': 2298.4}
+{'step': 2650, 'loss': nan, 'gnorm': nan, 'sec': 2317.6}
+{'step': 2675, 'loss': nan, 'gnorm': nan, 'sec': 2340.4}
+{'step': 2700, 'loss': nan, 'gnorm': nan, 'sec': 2359.9}
+{'step': 2725, 'loss': nan, 'gnorm': nan, 'sec': 2387.9}
+{'step': 2750, 'loss': nan, 'gnorm': nan, 'sec': 2413.0}
+{'step': 2750, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 2775, 'loss': nan, 'gnorm': nan, 'sec': 2457.1}
+{'step': 2800, 'loss': nan, 'gnorm': nan, 'sec': 2480.6}
+{'step': 2825, 'loss': nan, 'gnorm': nan, 'sec': 2506.1}
+{'step': 2850, 'loss': nan, 'gnorm': nan, 'sec': 2527.9}
+{'step': 2875, 'loss': nan, 'gnorm': nan, 'sec': 2549.5}
+{'step': 2900, 'loss': nan, 'gnorm': nan, 'sec': 2572.0}
+{'step': 2925, 'loss': nan, 'gnorm': nan, 'sec': 2591.0}
+{'step': 2950, 'loss': nan, 'gnorm': nan, 'sec': 2618.5}
+{'step': 2975, 'loss': nan, 'gnorm': nan, 'sec': 2644.1}
+{'step': 3000, 'loss': nan, 'gnorm': nan, 'sec': 2669.8}
+{'step': 3000, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 3025, 'loss': nan, 'gnorm': nan, 'sec': 2708.7}
+{'step': 3050, 'loss': nan, 'gnorm': nan, 'sec': 2730.7}
+{'step': 3075, 'loss': nan, 'gnorm': nan, 'sec': 2755.9}
+{'step': 3100, 'loss': nan, 'gnorm': nan, 'sec': 2772.0}
+{'step': 3125, 'loss': nan, 'gnorm': nan, 'sec': 2796.9}
+{'step': 3150, 'loss': nan, 'gnorm': nan, 'sec': 2818.0}
+{'step': 3175, 'loss': nan, 'gnorm': nan, 'sec': 2843.2}
+{'step': 3200, 'loss': nan, 'gnorm': nan, 'sec': 2864.0}
+{'step': 3225, 'loss': nan, 'gnorm': nan, 'sec': 2887.2}
+{'step': 3250, 'loss': nan, 'gnorm': nan, 'sec': 2912.3}
+{'step': 3250, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 3275, 'loss': nan, 'gnorm': nan, 'sec': 2948.1}
+{'step': 3300, 'loss': nan, 'gnorm': nan, 'sec': 2969.5}
+{'step': 3325, 'loss': nan, 'gnorm': nan, 'sec': 2989.2}
+{'step': 3350, 'loss': nan, 'gnorm': nan, 'sec': 3010.7}
+{'step': 3375, 'loss': nan, 'gnorm': nan, 'sec': 3035.7}
+{'step': 3400, 'loss': nan, 'gnorm': nan, 'sec': 3052.5}
+{'step': 3425, 'loss': nan, 'gnorm': nan, 'sec': 3080.3}
+{'step': 3450, 'loss': nan, 'gnorm': nan, 'sec': 3099.2}
+{'step': 3475, 'loss': nan, 'gnorm': nan, 'sec': 3117.1}
+{'step': 3500, 'loss': nan, 'gnorm': nan, 'sec': 3137.8}
+{'step': 3500, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 3525, 'loss': nan, 'gnorm': nan, 'sec': 3171.3}
+{'step': 3550, 'loss': nan, 'gnorm': nan, 'sec': 3194.3}
+{'step': 3575, 'loss': nan, 'gnorm': nan, 'sec': 3211.7}
+{'step': 3600, 'loss': nan, 'gnorm': nan, 'sec': 3235.2}
+{'step': 3625, 'loss': nan, 'gnorm': nan, 'sec': 3252.4}
+{'step': 3650, 'loss': nan, 'gnorm': nan, 'sec': 3273.5}
+{'step': 3675, 'loss': nan, 'gnorm': nan, 'sec': 3295.5}
+{'step': 3700, 'loss': nan, 'gnorm': nan, 'sec': 3316.6}
+{'step': 3725, 'loss': nan, 'gnorm': nan, 'sec': 3338.1}
+{'step': 3750, 'loss': nan, 'gnorm': nan, 'sec': 3355.9}
+{'step': 3750, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}
+{'step': 3775, 'loss': nan, 'gnorm': nan, 'sec': 3389.1}
+{'step': 3800, 'loss': nan, 'gnorm': nan, 'sec': 3412.2}
+{'step': 3825, 'loss': nan, 'gnorm': nan, 'sec': 3431.6}
+{'step': 3850, 'loss': nan, 'gnorm': nan, 'sec': 3450.4}
+{'step': 3875, 'loss': nan, 'gnorm': nan, 'sec': 3468.7}
+{'step': 3900, 'loss': nan, 'gnorm': nan, 'sec': 3485.4}
+{'step': 3925, 'loss': nan, 'gnorm': nan, 'sec': 3504.7}
+{'step': 3950, 'loss': nan, 'gnorm': nan, 'sec': 3523.2}
+{'step': 3975, 'loss': nan, 'gnorm': nan, 'sec': 3543.8}
+{'step': 4000, 'loss': nan, 'gnorm': nan, 'sec': 3564.4}
+{'step': 4000, 'kind': 'val', 'joint': nan, 'oracle_traj': nan, 'gap': nan, 'n': 83}

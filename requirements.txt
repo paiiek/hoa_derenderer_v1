@@ -1,0 +1,8 @@
+# Third-party packages imported by this repository. No versions are pinned.
+numpy
+scipy
+torch
+torchaudio
+soundfile
+matplotlib
+pytest

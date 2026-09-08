@@ -1,0 +1,31 @@
+11 scenes usable (paired, calibrated, fit R^2 >= 0.95), side=val
+session mixing: piece spans 314 s
+  mix   1 k=3 ids=[50, 41, 55]  oracle_ref  +5.31  head  -6.46  classic  -5.35  ang h/c  10.3/  5.7
+  mix   2 k=3 ids=[107, 38, 104]  oracle_ref  +9.73  head  +6.81  classic  +5.37  ang h/c  10.3/  8.3
+  mix   3 k=2 ids=[58, 55]  oracle_ref +14.36  head  -3.19  classic +14.54  ang h/c  11.1/  3.4
+  mix   4 k=3 ids=[55, 38, 104]  oracle_ref  +0.19  head  -1.82  classic  -4.57  ang h/c  19.5/  6.0
+  mix   5 k=3 ids=[104, 38, 96]  oracle_ref  +8.54  head  +5.18  classic  +5.02  ang h/c   9.0/  7.2
+  mix   6 k=3 ids=[84, 107, 58]  oracle_ref +17.18  head  -1.77  classic +17.14  ang h/c  16.9/  3.8
+  mix   7 k=2 ids=[50, 84]  oracle_ref +17.65  head +15.64  classic +17.64  ang h/c   7.5/  4.6
+  mix   8 k=3 ids=[58, 96, 50]  oracle_ref  +7.99  head  +3.28  classic  +3.88  ang h/c  15.6/ 17.3
+
+| arm | SI-SDR median [95% CI] | SA-SDR |
+|---|---|---|
+| oracle_ref | +9.13 [+5.31, +15.77] | +5.15 |
+| head_blind | +0.76 [-3.19, +6.81] | +3.50 |
+| classic_cond | +5.20 [-4.57, +15.84] | +3.72 |
+
+paired head_blind - oracle_ref: -4.03 dB [-15.36, -2.02]
+paired classic_cond - oracle_ref: -3.81 dB [-4.77, -0.03]
+paired head_blind - classic_cond: -0.85 dB [-10.46, +1.44]
+
+angular error vs the isolated-render reference, both conventions:
+| arm | per-frame Hungarian | one permutation per window |
+|---|---|---|
+| head | 10.7 [9.0, 16.9] | 16.0 [8.2, 17.4] |
+| classic | 5.8 [4.0, 8.3] | 4.8 [3.4, 5.9] |
+(head, unmatched -- what the first pass reported: 27.5 deg)
+paired head - classic, per-frame Hungarian: +3.7 deg [+1.8, +13.1]
+classical arm: mean NaN-filled frames 0.0%
+level spread within a mixture (authored): 14.8 dB [7.2, 20.3] -- the axis equal-RMS removed
+wrote runs/b4_val_nov_cl_smoke_power.json

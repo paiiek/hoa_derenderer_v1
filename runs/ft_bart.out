@@ -1,0 +1,42 @@
+train mixing=offset levels=equal; val mixing=session levels=authored
+real fine-tune from runs/joint_ac_bart/last.pt (both), 47 train scenes / 11 val scenes (test untouched)
+{'step': 0, 'kind': 'val', 'joint': 1.8249895572662354, 'oracle_ref': 4.980003833770752, 'n': 113}
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+  step   25  loss -5.726  0.68 s/step
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+  step   50  loss -2.668  0.69 s/step
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+  step   75  loss -1.768  0.62 s/step
+  step  100  loss +0.843  0.64 s/step
+{'step': 100, 'kind': 'val', 'joint': 4.358691215515137, 'oracle_ref': 8.568337440490723, 'n': 113}
+  step  125  loss -7.959  0.87 s/step
+  step  150  loss -3.035  0.82 s/step
+  step  175  loss -4.547  0.81 s/step
+  step  200  loss -6.884  0.77 s/step
+{'step': 200, 'kind': 'val', 'joint': 5.3302483558654785, 'oracle_ref': 10.75867748260498, 'n': 113}
+  step  225  loss -9.480  0.88 s/step
+  step  250  loss -6.990  0.86 s/step
+  step  275  loss -3.598  0.84 s/step
+  step  300  loss -4.051  0.82 s/step
+{'step': 300, 'kind': 'val', 'joint': 4.82635498046875, 'oracle_ref': 10.924100875854492, 'n': 113}
+  step  325  loss -8.227  0.90 s/step
+  step  350  loss -2.466  0.87 s/step
+  step  375  loss -2.389  0.86 s/step
+  step  400  loss -3.818  0.84 s/step
+{'step': 400, 'kind': 'val', 'joint': 4.725345611572266, 'oracle_ref': 10.90823745727539, 'n': 113}
+  step  425  loss -10.177  0.90 s/step
+  step  450  loss -3.112  0.88 s/step
+  step  475  loss -7.305  0.87 s/step
+  step  500  loss -13.083  0.86 s/step
+{'step': 500, 'kind': 'val', 'joint': 4.54652214050293, 'oracle_ref': 10.958138465881348, 'n': 113}
+  step  525  loss -5.402  0.90 s/step
+  step  550  loss -1.869  0.89 s/step
+  step  575  loss -8.729  0.89 s/step
+  step  600  loss -6.300  0.89 s/step
+{'step': 600, 'kind': 'val', 'joint': 4.18589448928833, 'oracle_ref': 10.95477294921875, 'n': 113}
+done. best val-side SI-SDR +5.33 dB (step 0 was +1.82)

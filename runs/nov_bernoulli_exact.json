@@ -1,0 +1,134 @@
+{
+ "real val (cached front end)": {
+  "linear": {
+   "shipped_acc": 0.95625,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    0,
+    98,
+    62
+   ],
+   "best_acc": 0.95625,
+   "best_point": [
+    2.6,
+    25,
+    0.5,
+    1.0
+   ]
+  },
+  "bernoulli": {
+   "shipped_acc": 0.95625,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    0,
+    98,
+    62
+   ],
+   "best_acc": 0.9625,
+   "best_point": [
+    4.5,
+    18,
+    0.5,
+    1.0
+   ]
+  },
+  "bernoulli_soft": {
+   "shipped_acc": 0.95625,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    0,
+    98,
+    62
+   ],
+   "best_acc": 0.95625,
+   "best_point": [
+    2.6,
+    25,
+    0.5,
+    1.0
+   ]
+  },
+  "bernoulli_damped": {
+   "shipped_acc": 0.95625,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    0,
+    98,
+    62
+   ],
+   "best_acc": 0.95625,
+   "best_point": [
+    2.6,
+    25,
+    0.5,
+    1.0
+   ]
+  }
+ },
+ "synthetic val seeds": {
+  "linear": {
+   "shipped_acc": 0.46875,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    41,
+    37,
+    18
+   ],
+   "best_acc": 0.8958333333333334,
+   "best_point": [
+    1.3,
+    12,
+    0.5,
+    1.0
+   ]
+  },
+  "bernoulli": {
+   "shipped_acc": 0.46875,
+   "agreement_with_linear": 0.9895833333333334,
+   "khat": [
+    40,
+    38,
+    18
+   ],
+   "best_acc": 0.8958333333333334,
+   "best_point": [
+    1.3,
+    12,
+    0.5,
+    0.8
+   ]
+  },
+  "bernoulli_soft": {
+   "shipped_acc": 0.46875,
+   "agreement_with_linear": 0.9895833333333334,
+   "khat": [
+    40,
+    38,
+    18
+   ],
+   "best_acc": 0.8958333333333334,
+   "best_point": [
+    1.3,
+    12,
+    0.5,
+    0.8
+   ]
+  },
+  "bernoulli_damped": {
+   "shipped_acc": 0.46875,
+   "agreement_with_linear": 1.0,
+   "khat": [
+    41,
+    37,
+    18
+   ],
+   "best_acc": 0.8958333333333334,
+   "best_point": [
+    1.3,
+    12,
+    0.5,
+    1.0
+   ]
+  }
+ }
+}

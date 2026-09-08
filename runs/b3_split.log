@@ -1,0 +1,156 @@
+/home/seung/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: invalid value encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+  dialogue       1  lag  -10240  corr +1.000  OK
+  dialogue       2  lag  -10240  corr +0.985  OK
+  dialogue       3  lag  -10240  corr +0.998  OK
+  dialogue       4  lag  -10240  corr +0.962  OK
+  dialogue       5  lag  -10240  corr +0.998  OK
+  dialogue       6  lag  +24036  corr -0.044  corr -0.044 < 0.9
+  dialogue       7  lag  -10240  corr +0.943  OK
+  dialogue       8  lag  -10240  corr +0.997  OK
+  dialogue       9  lag  -10240  corr +0.994  OK
+  dialogue      10  lag  -10240  corr +0.986  OK
+  dialogue      11  lag  -10240  corr +0.988  OK
+  dialogue      12  lag  -10240  corr +0.990  OK
+  dialogue      13  lag  -10240  corr +0.998  OK
+  dialogue      14  lag  -10240  corr +0.992  OK
+  dialogue      15  lag  -10240  corr +0.989  OK
+  dialogue      16  lag  -10240  corr +1.000  OK
+  dialogue      17  lag  -10240  corr +1.000  OK
+  dialogue      18  lag  -10240  corr +0.996  OK
+  dialogue      19  lag  -10240  corr +0.998  OK
+  dialogue      20  lag  -10240  corr +1.000  OK
+  dialogue      21  lag  -11264  corr +0.996  OK
+  dialogue      22  lag  -11264  corr +0.997  OK
+  dialogue      23  lag  -11264  corr +1.000  OK
+  dialogue      24  lag  -11265  corr +0.949  OK
+  dialogue      25  lag  -11264  corr +0.999  OK
+  dialogue      26  lag  -11264  corr +0.997  OK
+  dialogue      27  lag  -11264  corr +0.990  OK
+  dialogue      28  lag  -11264  corr +0.995  OK
+  dialogue      29  lag  -11264  corr +0.998  OK
+  dialogue      30  lag  -11264  corr +0.994  OK
+  dialogue      31  lag  -11264  corr +0.981  OK
+  dialogue      32  lag  -11264  corr +0.996  OK
+  dialogue      33  lag  -11264  corr +0.998  OK
+  dialogue      34  lag  -11264  corr +0.996  OK
+  dialogue      35  lag  -11264  corr +0.999  OK
+  dialogue      36  lag  -11264  corr +0.976  OK
+  dialogue      37  lag  -11264  corr +0.981  OK
+  dialogue      38  lag  -11264  corr +0.999  OK
+  dialogue      39  lag  -11264  corr +0.998  OK
+  dialogue      40  lag  -11264  corr +0.978  OK
+  dialogue      41  lag  -12288  corr +0.984  OK
+  dialogue      42  lag  -12288  corr +0.992  OK
+  dialogue      43  lag  -12288  corr +0.997  OK
+  dialogue      44  lag  -12288  corr +0.994  OK
+  dialogue      45  lag  -12275  corr +0.266  corr 0.266 < 0.9
+  dialogue      46  lag  -12288  corr +0.860  corr 0.860 < 0.9
+  dialogue      47  lag  -12288  corr +0.771  corr 0.771 < 0.9
+  dialogue      48  lag  -12288  corr +0.749  corr 0.749 < 0.9
+  dialogue      49  lag  -12288  corr +0.993  OK
+  dialogue      50  lag  -12288  corr +0.998  OK
+  dialogue      51  lag  -12288  corr +0.999  OK
+  dialogue      52  lag  -12288  corr +0.990  OK
+  dialogue      53  lag  -12288  corr +0.993  OK
+  dialogue      54  lag  -12288  corr +0.981  OK
+  dialogue      55  lag  -12288  corr +0.996  OK
+  dialogue      56  lag  -12288  corr +0.999  OK
+  dialogue      57  lag  -12288  corr +0.988  OK
+  dialogue      58  lag  -12288  corr +0.989  OK
+  dialogue      59  lag  -12288  corr +0.989  OK
+  dialogue      60  lag  -12288  corr +1.000  OK
+  dialogue      61  lag  -10240  corr +0.998  OK
+  dialogue      62  lag  -10240  corr +0.997  OK
+  dialogue      63  lag  -10240  corr +0.989  OK
+  dialogue      64  lag  -10240  corr +0.995  OK
+  dialogue      65  lag  -39852  corr +0.007  corr 0.007 < 0.9
+  dialogue      66  lag  +16314  corr +0.005  corr 0.005 < 0.9
+  dialogue      67  lag  -32782  corr +0.018  corr 0.018 < 0.9
+  dialogue      68  lag  -33121  corr -0.029  corr -0.029 < 0.9
+  dialogue      69  lag  -30345  corr +0.004  corr 0.004 < 0.9
+  dialogue      70  lag  +47096  corr +0.022  corr 0.022 < 0.9
+  dialogue      71  lag  +47799  corr +0.003  corr 0.003 < 0.9
+  dialogue      72  lag  +17582  corr +0.014  corr 0.014 < 0.9
+  dialogue      73  lag   -4897  corr -0.037  corr -0.037 < 0.9
+  dialogue      74  lag  +43143  corr -0.018  corr -0.018 < 0.9
+  dialogue      75  lag  -29461  corr -0.013  corr -0.013 < 0.9
+  dialogue      76  lag  -48000  corr +nan  OK
+  dialogue      77  lag   -4059  corr +0.057  corr 0.057 < 0.9
+  dialogue      78  lag  -10852  corr +0.045  corr 0.045 < 0.9
+  dialogue      79  lag  -10241  corr +0.988  OK
+  dialogue      80  lag  -10240  corr +1.000  OK
+  dialogue      81  lag  -13312  corr +0.975  OK
+  dialogue      82  lag  -13312  corr +0.998  OK
+  dialogue      83  lag  -13312  corr +0.992  OK
+  dialogue      84  lag  -13312  corr +0.996  OK
+  dialogue      85  lag  -13312  corr +0.798  corr 0.798 < 0.9
+  dialogue      86  lag  -13312  corr +0.994  OK
+  dialogue      87  lag  -13312  corr +1.000  OK
+  dialogue      88  lag  -13312  corr +1.000  OK
+  dialogue      89  lag  -13312  corr +1.000  OK
+  dialogue      90  lag  -13312  corr +1.000  OK
+  dialogue      91  lag  -13312  corr +1.000  OK
+  dialogue      92  lag  -13312  corr +0.996  OK
+  dialogue      93  lag  -13312  corr +0.997  OK
+  dialogue      94  lag  -13312  corr +0.995  OK
+  dialogue      95  lag  -13312  corr +0.990  OK
+  dialogue      96  lag  -13312  corr +1.000  OK
+  dialogue      97  lag  -13312  corr +1.000  OK
+  dialogue      98  lag  -13312  corr +0.997  OK
+  dialogue      99  lag  -13313  corr +0.996  OK
+  dialogue     101  lag  -13312  corr +0.997  OK
+  dialogue     102  lag  -13312  corr +0.997  OK
+  dialogue     103  lag  -13312  corr +0.998  OK
+  dialogue     104  lag  -13312  corr +0.994  OK
+  dialogue     105  lag    +564  corr +0.090  corr 0.090 < 0.9
+  dialogue     106  lag  -13314  corr +0.978  OK
+  dialogue     107  lag  -13312  corr +0.997  OK
+  dialogue     108  lag  -13312  corr +0.979  OK
+  dialogue     109  lag  -13312  corr +1.000  OK
+  dialogue     110  lag  -13312  corr +1.000  OK
+  dialogue     111  lag  -13312  corr +1.000  OK
+  expedition     1  lag   -1024  corr +0.803  corr 0.803 < 0.9
+  expedition     2  lag   -1024  corr +0.862  corr 0.862 < 0.9
+  expedition     3  lag   -1024  corr +0.874  corr 0.874 < 0.9
+  expedition     4  lag   -2048  corr +0.720  corr 0.720 < 0.9
+  expedition     5  lag   -2048  corr +0.928  OK
+  expedition     6  lag   -1024  corr +0.593  corr 0.593 < 0.9
+  expedition     7  lag   -2048  corr +0.702  corr 0.702 < 0.9
+  expedition     8  lag   -2048  corr +0.704  corr 0.704 < 0.9
+  expedition     9  lag   -2049  corr +0.576  corr 0.576 < 0.9
+  expedition    10  lag   -2049  corr +0.567  corr 0.567 < 0.9
+
+kept but lag outside the family (use with care): [('dialogue', 76, -48000), ('expedition', 5, -2048)]
+
+kept 91  rejected 29  (3.33 h of paired audio)
+  REJECT dialogue/6: corr -0.044 < 0.9
+  REJECT dialogue/45: corr 0.266 < 0.9
+  REJECT dialogue/46: corr 0.860 < 0.9
+  REJECT dialogue/47: corr 0.771 < 0.9
+  REJECT dialogue/48: corr 0.749 < 0.9
+  REJECT dialogue/65: corr 0.007 < 0.9
+  REJECT dialogue/66: corr 0.005 < 0.9
+  REJECT dialogue/67: corr 0.018 < 0.9
+  REJECT dialogue/68: corr -0.029 < 0.9
+  REJECT dialogue/69: corr 0.004 < 0.9
+  REJECT dialogue/70: corr 0.022 < 0.9
+  REJECT dialogue/71: corr 0.003 < 0.9
+  REJECT dialogue/72: corr 0.014 < 0.9
+  REJECT dialogue/73: corr -0.037 < 0.9
+  REJECT dialogue/74: corr -0.018 < 0.9
+  REJECT dialogue/75: corr -0.013 < 0.9
+  REJECT dialogue/77: corr 0.057 < 0.9
+  REJECT dialogue/78: corr 0.045 < 0.9
+  REJECT dialogue/85: corr 0.798 < 0.9
+  REJECT dialogue/105: corr 0.090 < 0.9
+  REJECT expedition/1: corr 0.803 < 0.9
+  REJECT expedition/2: corr 0.862 < 0.9
+  REJECT expedition/3: corr 0.874 < 0.9
+  REJECT expedition/4: corr 0.720 < 0.9
+  REJECT expedition/6: corr 0.593 < 0.9
+  REJECT expedition/7: corr 0.702 < 0.9
+  REJECT expedition/8: corr 0.704 < 0.9
+  REJECT expedition/9: corr 0.576 < 0.9
+  REJECT expedition/10: corr 0.567 < 0.9
+wrote data/splits/dml_pairs.json
