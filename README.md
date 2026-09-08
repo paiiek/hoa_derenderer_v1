@@ -1,6 +1,7 @@
 # One Robust Weight for Linking and Counting Sources in Higher-Order Ambisonic De-rendering
 
-Companion code and review trail for a paper submitted to ICASSP 2027.
+Companion code and review trail for a paper submitted to ICASSP 2027. The submitted manuscript is
+`paper/pdf/hoa_derenderer_v1_icassp2027.pdf`, four pages of content plus a references page.
 
 ## What it is
 
@@ -41,7 +42,8 @@ and no joint enumeration.
 - `scripts/` — shell drivers that chain the tool invocations of a single experimental leg.
 - `data/` — the synthetic scene generator and the split metadata; no audio is included.
 - `docs/` — scope, conventions, data provenance, results, pre-registrations and the review trail.
-- `paper/` — LaTeX source, bibliography, figures, and every review ledger.
+- `paper/` — LaTeX source, bibliography, figures, every review ledger, and the
+  compiled submission under `paper/pdf/`.
 - `runs/` — the small result JSON and text outputs that back the numbers in the paper.
 
 ## How to run
