@@ -10,16 +10,17 @@
 > 입구 [`hoa_derender_v2/docs/INDEX.md`](/home/seung/mmhoa-hoa-derender-v2/mmhoa/hoa_derender_v2/docs/INDEX.md).
 > v2는 v1의 test 분할을 **한 번**(V2-G2-TEST-1) 읽었고 v1 본문은 그것을 Disclosure로 공개한다(b219822).
 
-## 0. 지금 상태 (2026-09-08)
+## 0. 지금 상태 (2026-09-09)
 
 | | |
 |---|---|
-| 논문 | **"One Robust Weight for Linking and Counting Sources in HOA De-rendering"**, ICASSP 2027, 마감 **2026-09-16**. `paper/main.tex` → `paper/main.pdf` = `~/hoa_derender_icassp2027.pdf`(md5 동일). 4쪽 본문 + 참고문헌만 5쪽, overfull 0, 미해결 참조 0 |
-| 헤드라인 | soft 연관 단독 **+1.14 dB**(X2/X33), 제안 시스템(soft + escalation) **+1.21 dB**(X1) — test 160창, 짝지은 평균 + 부트스트랩 CI. 고전 협대역 MUSIC 프런트엔드가 학습 head를 **−5.16 dB**로 이김(X20). **교과서 JPDA도 같은 연관 이득에 도달**(+1.27, X47)하므로 soft 가중치가 사는 것은 정확도가 아니라 **비용·단순성** |
+| 논문 | **"One Robust Weight for Linking and Counting Sources in HOA De-rendering"**, ICASSP 2027, 마감 **2026-09-16**. `paper/main.tex` → `paper/main.pdf` = `~/backups/icassp2027_hoa_derender_v1_2026-09-09.pdf` (제출 준비 완료, e87c81b). 4쪽 본문 + 참고문헌만 5쪽, overfull 0, 미해결 참조 0 |
+| 헤드라인 | soft 연관 단독 **+1.14 dB**(X2/X33), 제안 시스템(soft + escalation) **+1.21 dB**(X1) — test 160창, 짝지은 평균 + 부트스트랩 CI. 고전 협대역 MUSIC 프런트엔드가 학습 head를 **−5.16 dB**로 이김(X20). **교과서 JPDA도 같은 연관 이득에 도달**(+1.27, X47)하므로 soft 가중치가 사는 것은 정확도가 아니라 **비용·단순성**(X48/X49) |
 | test | **네 번 읽고 닫혔다** — 3차 = 2026-08-28 사전등록(H1·H5 실패 게재), **4차 = 2026-09-08 사전등록 교과서 PDA·JPDA(H6a·H6d 실패, X47)**. ⛔ 재판독 금지, 정오표 X41/X42는 저장 행 재집계만 |
-| 남은 일 | **사용자 제출뿐**. 공저자 Kyogu Lee(교신) 확정(4056940). `pytest -q tests` **186 passed**(09-08, PDA/JPDA 테스트 11건 추가) |
-| 리뷰 | **6라운드 전부 상환** — 08-27 패널 / 08-28 / 08-28c / 08-28e / 09-07 냉정 / **09-08 GPT**. 통합 표 = [`REVIEW_STATUS.md`](REVIEW_STATUS.md), 09-07·09-08 원장 = [`../paper/REVIEW_2026-09-07_cold.md`](../paper/REVIEW_2026-09-07_cold.md) |
-| 하지 않는 것 | v1 쪽 추가 학습·실험 없음 — test가 닫혔고 4쪽이 꽉 차 val 결과를 실을 지면도 없다. 외부 비교(Lluis 2023·PSELDNets)는 인용/전이 프로브로 갈음(`paper/TODO_SUBMISSION.md` 말미) |
+| 09-09 상환 | 프레이밍 패스(cite-or-die 3건, M-estimator 배치 문장, X48 비용)·ICASSP 페이퍼킷 준수(9pt 바닥, 표 `\small`, Fig.1 9pt, 초록 ≤150, ORCID PDF 미출력)·검증 8건 재작성 반영·최종 냉정 리뷰(3/5) 상환(matches→reaches, null-where-gate-rarely-fails, Table 3 X38 구간, Eigenmike 범위 한정)·X49 민감도 문장. 원장 = [`../paper/REVIEW_2026-09-07_cold.md`](../paper/REVIEW_2026-09-07_cold.md), [`../paper/VERIFY_2026-09-09.md`](../paper/VERIFY_2026-09-09.md), [`../paper/COLD_REVIEW_2026-09-09_final.md`](../paper/COLD_REVIEW_2026-09-09_final.md), [`../paper/ICASSP2027_FORMAT_RULES.md`](../paper/ICASSP2027_FORMAT_RULES.md), [`PRIOR_ART_DEEP_2026-09-09.md`](PRIOR_ART_DEEP_2026-09-09.md), [`40_novelty/H_pda_jpda_result.md`](40_novelty/H_pda_jpda_result.md) |
+| 남은 일 | **저자 통독 + 제출뿐**. 공저자 Kyogu Lee(교신) 확정(4056940). `pytest -q tests` **186 passed**(09-08, PDA/JPDA 테스트 11건 추가) |
+| 리뷰 | **8라운드 전부 상환** — 08-27 패널 / 08-28 / 08-28c / 08-28e / 09-07 냉정 / 09-08 GPT / **09-09 독립 검증** / **09-09 최종 냉정 리뷰(3/5)**. 통합 표 = [`REVIEW_STATUS.md`](REVIEW_STATUS.md) |
+| 하지 않는 것 | v1 쪽 추가 학습·실험 없음(held-out test 닫힘, 4쪽 예산 소진). 외부 비교(Lluis 2023·PSELDNets)는 인용/전이 프로브로 갈음(`paper/TODO_SUBMISSION.md` 말미) |
 
 ## 1. 권위 문서 (헷갈리면 이 순서)
 

@@ -8,15 +8,21 @@
 
 ---
 
-## ⏹ 현재 상태 (2026-09-08) — 아래 체크박스는 이력이다
+## ⏹ 현재 상태 (2026-09-09) — 아래 체크박스는 이력이다
 
-- **집필·측정 종료, test 닫힘(4회 판독), 제출본 `paper/main.pdf`.** 남은 것 = 사용자 제출.
+- **v1 제출 준비 완료(e87c81b), held-out test 4회 판독 후 닫힘, 추가 실험 없음.** PDF
+  `~/backups/icassp2027_hoa_derender_v1_2026-09-09.pdf`. 남은 것 = **저자 통독 + 2026-09-16 제출**.
 - **2026-09-08**: 09-08 GPT 냉정 리뷰(2/5) 상환으로 세 가지가 더 붙었다 — §2 프로토콜 표(R3),
   Slakh2100 음악 스템 프로덕션 P10(X45, 포레스트 9→10편), **교과서 PDA·JPDA 구현 + 4차 held-out 판독**(X46/X47).
   4차 판독에서 **H6a(JPDA 대비 비열등 δ=0.5 dB)와 H6d가 실패**했고, 그 결과 기여가
   "정확도"가 아니라 **"비용·단순성"**으로 정직화됐다(초록 실패 가설 계수 "Two of five" → "Four of nine").
   ⛔ **test 재판독 금지 — 이 레그 종료.**
-- 상태 표·문서 지도 = [`docs/INDEX.md`](docs/INDEX.md) §0. **리뷰 6라운드 상환 표 = [`docs/REVIEW_STATUS.md`](docs/REVIEW_STATUS.md)**.
+- **2026-09-09**: 프레이밍 패스(cite-or-die 3건 인용, M-estimator 배치 문장, X48 비용 문장) →
+  ICASSP 2027 페이퍼킷 준수 확정(9 pt 바닥, 표 `\small`, Fig.1 9 pt, 초록 ≤150단어, ORCID는 CMS
+  폼에만·PDF 미출력) → 검증 8건 문구 재작성 → **최종 냉정 리뷰(3/5) 상환**("matches"→"reaches",
+  게이트가 드물게 실패하는 곳에서는 이득이 null이라는 문장, Table 3에 X38 구간 추가, Eigenmike절
+  범위 한정) → X49 파라미터 민감도 문장(soft c 폭 0.31 dB vs JPDA 그리드 폭 12.0 dB) 추가.
+- 상태 표·문서 지도 = [`docs/INDEX.md`](docs/INDEX.md) §0. **리뷰 8라운드 상환 표 = [`docs/REVIEW_STATUS.md`](docs/REVIEW_STATUS.md)**.
   제출 체크리스트·⛔ 금지 목록 = `paper/TODO_SUBMISSION.md`.
 - 동반 v2(학습형 디렌더러, 같은 분할, ICASSP 2027 동시 투고) = `/home/seung/mmhoa-hoa-derender-v2/mmhoa/hoa_derender_v2/docs/INDEX.md`.
 - 아래 "다음" 항목들(SKELETON 재작성, H6 대체 등)은 전부 소진됐다 — 체크되지 않은 것은 SKELETON_v3/최종 본문에서 다른 방식으로 닫힌 것.
