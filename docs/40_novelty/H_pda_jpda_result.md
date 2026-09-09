@@ -239,8 +239,8 @@ cliff on this grid. The cliff is the clutter density: every JPDA point at
 SI-SDR costs a full separator run per grid point, so it cannot be swept over 57
 points. What was run instead is one **complete** sub-grid, declared before the
 runs and not chosen after looking: true JPDA over P_G × λ × p_D at the frozen
-dynamics (q = 1, r = \ang{10}), 18 points, of which the frozen setting is the
-already-existing `runs/b4_val_truejpda.json`. Driver
+dynamics (q = 1, r = \ang{10}), 18 points, all of them run, of which the frozen
+setting is the already-existing `runs/b4_val_truejpda.json`. Driver
 `runs/sens/run_jpda_grid.sh`, outputs `runs/sens/val_jpda_*.json`, tuning split
 throughout. The (q, r) axes are reported in angle only.
 
@@ -248,14 +248,15 @@ Paired SI-SDR gain over the hard \ang{20} gate, dB:
 
 | arm | at the frozen setting | across the grid | within 0.25 dB of best |
 |---|---|---|---|
-| true JPDA, P_G × λ × p_D | **+0.56** [+0.23, +0.91] | **−11.41 … +0.58** (range **12.0**) | 13/16 |
-| soft, c ∈ {10 … 160} | +0.55 [+0.21, +0.88] | **+0.31 … +0.62** (range **0.31**) | 4/5 |
+| true JPDA, P_G × λ × p_D | **+0.56** [+0.23, +0.91] | **−11.41 … +0.58** (range **12.0**), 18 points | 14/18 |
+| soft, c ∈ {10 … 160} | +0.55 [+0.21, +0.88] | **+0.31 … +0.62** (range **0.31**), 5 points | 4/5 |
 
-The soft row reproduces X26 from the stored rows. The three points that fall off
-the cliff are the λ = 10^-2 settings with p_D ≤ 0.95: **−11.41, −11.38, −9.11
-dB**, i.e. the classical arm ends up **worse than the gate it replaces by more
-than 9 dB**, and they are exactly the points the angular grid already flagged at
-+21 … +34\deg. Every λ ≤ 10^-3 point sits between +0.42 and +0.58 dB. So the
+The soft row reproduces X26 from the stored rows. The four points that fall off
+the cliff are the λ = 10^-2 settings with p_D ≤ 0.95: **−11.41, −11.38, −9.56,
+−9.11 dB**, i.e. the classical arm ends up **worse than the gate it replaces by
+more than 9 dB**, and they are exactly the points the angular grid already
+flagged at +21 … +34\deg. Every other point of the sub-grid, λ ≤ 10^-3 or
+p_D = 0.99, sits between +0.37 and +0.58 dB. So the
 knob that matters is the clutter density, and it matters by an order of
 magnitude more than anything the soft scale can do to itself.
 
@@ -266,7 +267,7 @@ magnitude more than anything the soft scale can do to itself.
   gain and a mis-set c cannot. That is a real, measured version of the "one
   scale against five parameters" sentence, which until now was only an
   argument about counting knobs.
-* It is **not** the case that JPDA is generically fragile. Thirteen of sixteen
+* It is **not** the case that JPDA is generically fragile. Fourteen of eighteen
   settings are within 0.25 dB of the best, and 26 of 57 angular grid points are
   within 0.25\deg. The failure is concentrated in one parameter, λ, at one
   value, and a practitioner who sets λ sensibly never sees it.
