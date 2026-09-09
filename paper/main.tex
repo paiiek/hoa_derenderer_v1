@@ -61,7 +61,7 @@ $^2$Department of Intelligence and Information, Seoul National University (SNU)}
 
 
 \begin{abstract}
-De-rendering a higher-order ambisonic (HOA) mixture recovers each source's dry stem and trajectory. Between the direction estimates and the separator sits an association step, gated hard on angle in reference implementations including ours. We delete that gate and reuse its angle as the scale of a robust weight, Cauchy's IRLS weight $\alpha(d)=1/(1+(d/c)^2)$, in the association update and in an existence mass with birth and death. The update is worth \SI{+1.14}{\dB} SI-SDR at no added compute or new hyperparameter, concentrated where the gate fails; the mass makes the pipeline self-counting, raising counting accuracy from \SI{46.9}{\percent} to \SI{78.8}{\percent}. A textbook JPDA reaches the same gain; the weight matches it with one scale and no filter state. Both were pre-registered on a held-out split of one production multitrack rendered to fifth-order HOA, where our learned trajectory head instead loses to narrowband MUSIC. Four of nine pre-registered hypotheses failed and are reported in full.
+De-rendering a higher-order ambisonic (HOA) mixture recovers each source's dry stem and trajectory. Between direction estimation and separation sits an association step, gated hard on angle in reference implementations. We delete that gate and reuse its angle as the scale of a robust weight, Cauchy's IRLS weight $\alpha(d)=1/(1+(d/c)^2)$, in the association update and in an existence mass with birth and death. The update is worth \SI{+1.14}{\dB} SI-SDR at no added compute or new hyperparameter, concentrated where the gate fails and null where it rarely fails; the mass makes the pipeline self-counting, from our feature counter's \SI{46.9}{\percent} to \SI{78.8}{\percent}. A textbook JPDA reaches the same gain; the weight reaches it with one scale and no filter state. Both were pre-registered on a held-out split of one production rendered to fifth-order HOA, where our learned trajectory head instead loses to MUSIC. Four of nine pre-registered hypotheses failed and are reported.
 \end{abstract}
 
 \begin{keywords}
@@ -71,7 +71,7 @@ Ambisonics, source separation, direction of arrival, data association, robust es
 \section{Introduction}
 \label{sec:intro}
 
-\emph{De-rendering} recovers each source's dry stem and direction from an HOA mixture. Neighbouring work returns a signal given the direction \cite{lluis2023,soundsculpt2025} or directional streams, not dry objects \cite{compass2018}; \cite{arteaga2021} inverse-renders a cinematic mix without trajectories; \cite{wu2025trajectories} conditions separation on trajectories, refined in simulation; \cite{kienegger2026,kienegger2026b} extract one moving speaker at a time from recorded HOA under a Bayesian tracker; \cite{guzik2022ntf} tracks and separates in the spherical-harmonic domain, count known, no trajectories. No work we know of recovers dry stems \emph{and} trajectories for several moving sources in HOA on production material.
+\emph{De-rendering} recovers each source's dry stem and direction from an HOA mixture. Neighbouring work returns a signal given the direction \cite{lluis2023,soundsculpt2025} or directional streams, not dry objects \cite{compass2018}; \cite{arteaga2021} inverse-renders a cinematic mix without trajectories; \cite{wu2025trajectories} conditions separation on trajectories, refined in simulation; \cite{kienegger2026,kienegger2026b} extract one moving speaker at a time from recorded HOA under a Bayesian tracker; \cite{guzik2022ntf} tracks and separates in the spherical-harmonic domain, count known, no trajectories. We are not aware of prior work recovering both dry stems and trajectories for multiple moving sources in HOA.
 
 Between the per-frame directions and the separator sits an \emph{association} step: which peak continues which track. Ours, like the field's reference implementations, gated hard: peaks beyond \SI{20}{\degree} are rejected, the track holding; the DCASE SELD baselines ship the same decision (\texttt{thresh\_unify}$=$\SI{15}{\degree}, \texttt{lad\_doa\_thresh}$=$\SI{20}{\degree} \cite{dcase_baseline}). We delete it and reuse the replacing weight once more, on \emph{existence}.
 
@@ -88,7 +88,7 @@ Three further results are not uses of the weight. Learning the front end does no
 
 \textbf{The arms.} The hard-gate baseline is the shipped pipeline; the proposed system adds the soft weight and \emph{selective escalation}: windows flagged by a model-free jitter statistic are re-run through joint maximum-likelihood refinement, \SI{3.9}{\second} each (\SI{+1.8}{\second} per window over the split). Two counters appear: our \emph{feature counter}, a head-free threshold on the top-1 to top-3 MUSIC peak separation transferred from synthetic scenes, and the \emph{existence counter} (Sec.~\ref{sec:method}).
 
-\textbf{Data.} The corpus is Ambisonic-DML \cite{paik2026ambdml}: real production stems at original mix levels, rendered at \SI{16}{\kHz} to fifth-order HOA (36 channels) on synthetic trajectories, each on its own; $k \in \{2,3\}$, $n=160$ \SI{4}{\second} cuts per split at distinct offsets (159 of 160), split by scene into 47 training, 11 tuning and 31 held-out. % X22
+\textbf{Data.} The corpus is Ambisonic-DML \cite{paik2026ambdml}: real production stems at original mix levels, rendered at \SI{16}{\kHz} to fifth-order HOA (36 channels) on synthetic trajectories, each on its own; $k \in \{2,3\}$, $n=160$ \SI{4}{\second} cuts per split at distinct offsets (159 of the 160 offsets distinct), split by scene into 47 training, 11 tuning and 31 held-out. % X22
 Splits are scene-disjoint within one production and timeline, testing generalisation across sources rather than rooms; they form no independent clusters, hence the block bootstrap.
 
 \textbf{Implementation.} Front end: \SI{80}{\ms} frames, \SI{40}{\ms} hop; the $36\times36$ covariance averaged over four STFT sub-frames and four bands, 0.13--\SI{8}{\kHz}; MUSIC on a rank-3 subspace over a 642-point Fibonacci grid, peaks under a \SI{30}{\degree} exclusion cone, $k_{\max}=3$ per frame whatever $k$. Separator: a fifth-order matched beam along the trajectory, then a \num{2.0}\,M-parameter mask network on the log beam, log omni, their ratio and the beam--omni phase cosine (a unit mask is the beamformer), trained with permutation-invariant SI-SDR on synthetic scenes, fine-tuned on training; the \num{14.6}\,M-parameter trajectory head never sees held-out scenes. Code, pre-registrations and the scene generator will be released on acceptance; the corpus is licensed and cannot be.
@@ -229,8 +229,8 @@ JPDA-shaped & $-1.21[-1.74,-0.70]$ & $+1.47$ & $+1.75[+1.28,+2.25]$\\
 PDA \cite{barshalom1975} & $-0.02[-0.51,+0.45]$ & $-0.04$ & $+0.56[+0.13,+1.01]$\\
 JPDA \cite{fortmann1983} & $+0.56[+0.23,+0.91]$ & $-3.27$ & $-0.02[-0.20,+0.15]$\\
 Soft, Gauss. & $+0.52[+0.16,+0.89]$ & --- & $+0.03[-0.16,+0.19]$\\
-Soft, Huber & $+0.58$ & $-2.94$ & $-0.04$\\
-Soft, GM & $+0.47$ & $-1.69$ & $+0.07$\\
+Soft, Huber & $+0.58[+0.12,+1.05]$ & $-2.94$ & $-0.04[-0.42,+0.31]$\\ % X38
+Soft, GM & $+0.47[+0.20,+0.80]$ & $-1.69$ & $+0.07[-0.18,+0.30]$\\ % X38
 \textbf{Soft, Cauchy} & $+0.55[+0.21,+0.88]$ & $-3.05$ & ---\\
 \bottomrule
 \end{tabular}
@@ -256,7 +256,7 @@ Soft, GM & $+0.47$ & $-1.69$ & $+0.07$\\
 \textbf{A learned association weight.} We put 161 parameters into the association step, a two-layer MLP on eight hand features (peak strength, contention, neighbours) replacing $\alpha$, trained on training-split trajectories and passing on tuning over three seeds ($+0.27/+0.33/+0.35$\,dB).
 Held out it gives \SI{+0.37}{\dB} $[+0.00, +0.77]$, median $+0.01$, corrected $[-0.11, +0.89]$, including zero \textbf{(H5 fail)}; the offline prior subsumes it on tuning.
 
-\textbf{Fourteen further levers} are null or negative on tuning. A closed-loop EM re-associating from the separated stems gains \SI{+1.9}{\dB} on the 6\,\% of windows where proximity fails, $+0.16$ overall; tripling the covariance context is worse ($-0.54$ $[-1.05,-0.09]$). The head's \SI{5.16}{\dB} deficit is a re-aggregation; an external SELD model \cite{pseldnets} does not transfer, so a fine-tuned one is the check we owe.
+\textbf{Fourteen further levers} are null or negative on tuning. A closed-loop EM re-associating from the separated stems gains \SI{+1.9}{\dB} on the 6\,\% of windows where proximity fails, $+0.16$ overall; tripling the covariance context is worse ($-0.54$ $[-1.05,-0.09]$). The head's \SI{5.16}{\dB} deficit is a re-aggregation; an external SELD model \cite{pseldnets} does not transfer, so fine-tuning one on this corpus remains untested.
 
 
 \section{Limitations and conclusion}
@@ -267,10 +267,10 @@ varying stem type, level spread (0--\SI{20}{\dB}), $k$, speed and room ($n=120$
 each), eight are clear of zero ($+0.12$ to $+3.69$\,dB); the two on real speech and Slakh music stems are null ($-0.21$ $[-0.79,+0.39]$ and $+0.10$ $[-0.44,+0.64]$), their hard gate rarely failing (median \ang{3.4} and \ang{3.5}): the gain is conditional on gate failure, not the corpus.
 % NUMBERS: X43, X44, X45
 The sign reproduces on the separator's renderer (\SI{+1.34}{\dB} /
-\SI{+1.95}{\dB}) and on \emph{real} Eigenmike recordings. On STARSS23 dev-test
+\SI{+1.95}{\dB}) and, as a sign check, on real Eigenmike recordings. On STARSS23 dev-test
 \cite{starss23}, first order, 1363 four-second windows with measured DOA labels, $k\in\{1,2\}$ known, one read, the same weight at the same $c$ lowers the hard gate's angle from \ang{47.0} to \ang{33.7}, paired \ang{-13.3} $[-14.7,-12.0]$, winning 1025 to 320. This checks the sign under real array imperfection, not the magnitude, the front end being far from its fifth-order operating point; $k$ is given, so the counter is untested, no stems ship, and only angle is checked, not separation or a LOCATA-style metric \cite{locata2020}.
 
-The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right, the held-out split holds nearly twice that wide-spread share. Standardising levels recovers about 3 of the 16.8 points lost from tuning (\SI{95.6}{\percent}); the rest sits on birth persistence, the grid $\{12,18,25,35\}$ giving 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge whose off-peak plateau is nearer \SI{92}{\percent}. The count is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; $k\ge4$ and elevation untested. Within these limits one weight does both; only textbook JPDA matches its gain.
+The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right, the held-out split holds nearly twice that wide-spread share. Standardising levels recovers about 3 of the 16.8 points lost from tuning (\SI{95.6}{\percent}); the rest sits on birth persistence, the grid $\{12,18,25,35\}$ giving 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge whose off-peak plateau is nearer \SI{92}{\percent}. The count is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; $k\ge4$ and elevation untested. Within these limits one weight does both; only textbook JPDA reaches its gain.
 
 \bibliographystyle{IEEEbib}
 \bibliography{refs}
