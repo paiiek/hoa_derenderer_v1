@@ -187,3 +187,92 @@ the tuning split (X46); the soft arm tunes none beyond the c it inherits from
 the gate it replaces.
 
 Ledger: `docs/30_results/NUMBERS.md` X48.
+
+## Sensitivity (2026-09-09)
+
+X48 measured what the soft weight costs. This section measures what it costs
+**to get the parameters wrong**, which is the other half of the same claim: the
+paper says the soft arm carries one scale c where JPDA carries five knobs
+(q, r, P_G, λ, p_D), and until now nothing said whether those five knobs
+matter. **Tuning split only** (n = 160, seed 0, the draws of
+`tools/nov_pdajpda_tune.py`); the held-out files were not touched and no
+parameter was re-selected. Everything is paired window by window against the
+hard \ang{20} gate by `(ids, offset)`, 10^4 percentile bootstrap at seed 0.
+Tool: `tools/sens_pda_vs_soft.py`; ledger row X49.
+
+Two metrics, because only one of them is affordable over a whole grid.
+
+### Angle — the full grid, re-aggregation
+
+The tuning JSONs already store the per-window median Hungarian angular error at
+every grid point, so the whole PDA/JPDA grid is free. The soft arm's c sweep was
+scored on the same 160 windows by the same replay (`--sweep-soft`, one
+narrowband-MUSIC pass, no separator, no head), which is why its c = 20 value
+lands on the −3.05\deg of X26 measured from a full separator run.
+
+Paired angular gain over the hard gate, deg, negative = better:
+
+| arm | at the frozen setting | across the grid | within 0.25\deg of best |
+|---|---|---|---|
+| true JPDA | **−3.27** [−4.61, −2.06] | **−3.27 … +34.30** (range 37.6), 57 points | 26/57 |
+| true PDA | −0.04 [−1.12, +1.09] | −0.04 … +27.92 (range 28.0), 57 points | 6/57 |
+| soft, c ∈ {10 … 160} | **−3.05** [−4.37, −1.85] | **−3.05 … −1.70** (range **1.35**), 5 points | 4/5 |
+| soft, c ∈ {5 … 160} | the same | −3.05 … +3.01 (range 6.06), 6 points | 4/6 |
+
+The 57 points are stage A (q × r at the association centre, 28 points including
+the low-q extension) and stage B (P_G × λ × p_D at the stage-A winner, 30
+points including the low-λ extension). c = 5 is a new point added here to push
+the soft sweep below X26's floor of 10; it is the only c at which the soft arm
+is **worse** than the gate.
+
+Two things are true at once and both are reported. The **range** is where the
+arms differ: 37.6\deg for JPDA against 1.35\deg for the soft scale over its
+deployed sweep, a factor of 28. The **fraction near the best** is where they do
+not: 26 of 57 JPDA settings (46 %) are within 0.25\deg of the best, against 4 of
+5 for c. JPDA has a broad good region *and* a cliff; the soft weight has no
+cliff on this grid. The cliff is the clutter density: every JPDA point at
+λ = 10^-2 with p_D ≤ 0.95 falls to +21 … +34\deg, while every point at
+λ ≤ 10^-3 sits between −3.27 and −3.04.
+
+### SI-SDR — the association sub-grid, one full separator run per point
+
+SI-SDR costs a full separator run per grid point, so it cannot be swept over 57
+points. What was run instead is one **complete** sub-grid, declared before the
+runs and not chosen after looking: true JPDA over P_G × λ × p_D at the frozen
+dynamics (q = 1, r = \ang{10}), 18 points, of which the frozen setting is the
+already-existing `runs/b4_val_truejpda.json`. Driver
+`runs/sens/run_jpda_grid.sh`, outputs `runs/sens/val_jpda_*.json`, tuning split
+throughout. The (q, r) axes are reported in angle only.
+
+Paired SI-SDR gain over the hard \ang{20} gate, dB:
+
+| arm | at the frozen setting | across the grid | within 0.25 dB of best |
+|---|---|---|---|
+| true JPDA, P_G × λ × p_D | **+0.56** [+0.23, +0.91] | **−11.41 … +0.58** (range **12.0**) | 13/16 |
+| soft, c ∈ {10 … 160} | +0.55 [+0.21, +0.88] | **+0.31 … +0.62** (range **0.31**) | 4/5 |
+
+The soft row reproduces X26 from the stored rows. The three points that fall off
+the cliff are the λ = 10^-2 settings with p_D ≤ 0.95: **−11.41, −11.38, −9.11
+dB**, i.e. the classical arm ends up **worse than the gate it replaces by more
+than 9 dB**, and they are exactly the points the angular grid already flagged at
++21 … +34\deg. Every λ ≤ 10^-3 point sits between +0.42 and +0.58 dB. So the
+knob that matters is the clutter density, and it matters by an order of
+magnitude more than anything the soft scale can do to itself.
+
+### Honest reading
+
+* The **spans are not comparable in size**: 12.0 dB against 0.31 dB, 37.6\deg
+  against 1.35\deg. On this corpus a mis-set JPDA can destroy the association
+  gain and a mis-set c cannot. That is a real, measured version of the "one
+  scale against five parameters" sentence, which until now was only an
+  argument about counting knobs.
+* It is **not** the case that JPDA is generically fragile. Thirteen of sixteen
+  settings are within 0.25 dB of the best, and 26 of 57 angular grid points are
+  within 0.25\deg. The failure is concentrated in one parameter, λ, at one
+  value, and a practitioner who sets λ sensibly never sees it.
+* Both statements go in the paper together, or neither does. The cliff is worth
+  one sentence; "JPDA is hard to tune" would be an overclaim.
+* ⚠ Tuning split only. Nothing here was read on the held-out split, no
+  parameter was re-selected, and this section changes no held-out number.
+
+Ledger: `docs/30_results/NUMBERS.md` X49.
