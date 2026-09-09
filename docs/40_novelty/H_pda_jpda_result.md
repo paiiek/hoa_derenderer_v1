@@ -118,3 +118,72 @@ established at the registered margin.
   any claim of beating every association lever.
 
 Ledger: `docs/30_results/NUMBERS.md` X47 (X46 is the tuning-split row).
+
+## Cost (2026-09-09)
+
+The held-out read above settles accuracy: soft − true JPDA is a point-estimate
+tie whose equality is not established (−0.13 dB, Bonferroni [−0.74, +0.44]), so
+what the soft weight offers over JPDA is **cost and simplicity**. That claim was
+asserted and never measured. This section measures it.
+
+**Tuning split only, timing only.** No SI-SDR, no separator, no angular score,
+no held-out file touched. The peaks are the same narrowband-MUSIC streams every
+Table 2 arm consumes, drawn by the same loop as `tools/nov_pdajpda_tune.py`
+(n = 160 windows, seed 0, session mixing, k ∈ {2, 3}, 99 control frames per
+window), computed once and cached to `runs/time_peaks.npz`. Each linker is then
+timed on that one set of peaks, 3 repeats, single thread
+(`OMP/MKL/OPENBLAS_NUM_THREADS=1`), `time.perf_counter` around the linker call
+alone. Per window we take the median over repeats, then report the median and
+IQR over the 160 windows. Tool: `tools/time_association.py`; output:
+`runs/time_association.json`. Parameters are the frozen ones of the
+pre-registration.
+
+### Association step alone (median over 160 windows [IQR])
+
+| arm | ms / window | µs / frame | k = 2 | k = 3 |
+|---|---|---|---|---|
+| hard \ang{20} gate | 2.39 [2.30, 4.25] | 24.1 [23.3, 42.9] | 2.32 | 4.26 |
+| soft Cauchy (c = 20) | **3.50** [3.42, 5.91] | 35.3 [34.6, 59.7] | 3.42 | 5.95 |
+| true PDA | 6.66 [6.52, 10.26] | 67.3 [65.8, 103.6] | 6.52 | 10.29 |
+| true JPDA | **7.35** [7.16, 11.58] | 74.3 [72.3, 117.0] | 7.18 | 11.66 |
+
+Soft against true JPDA: **2.1×** cheaper at the median (2.10× at k = 2, 1.96× at
+k = 3); against true PDA 1.9×. Soft costs 1.5× the hard gate, which is the price
+of the weighted update the paper's headline buys its +1.14 dB with.
+
+### Joint events enumerated by JPDA
+
+Counted by replaying the same validation gate frame by frame
+(`tools/time_association.py::jpda_event_counts`, the recursion of
+`spatial/tracking.py::_pda_joint_marginals`); an event is a feasible assignment
+of each track to at most one validated peak, the all-unassigned event included.
+
+| | mean / frame | max / frame |
+|---|---|---|
+| all windows | 7.76 | 34 |
+| k = 2 | 4.46 | 7 |
+| k = 3 | 12.10 | 34 |
+
+The count grows combinatorially in k, so the 2.1× measured here is a floor for
+this corpus, not a general ratio: at k = 2 and k = 3 with a tight gate the
+enumeration is still small. The honest statement is that the gap is real but
+modest in absolute terms — every arm runs a 6.2 s window in under 12 ms — and
+that it widens with the number of sources.
+
+### Machinery, the part that does not depend on the timer
+
+| arm | state carried between frames | tuned parameters | executable lines |
+|---|---|---|---|
+| hard \ang{20} | k track positions (2k floats) | 1 (gate) | 20 |
+| soft Cauchy | k track positions (2k floats) | 1 (c, inherited) | 40 |
+| true PDA | k Kalman means (4) + covariances (4×4) | 5 (q, r, P_G, λ, p_D) | 116 |
+| true JPDA | the same + the joint-event table | 5 | 116 |
+
+Lines are non-blank, non-comment statements of the function bodies in
+`spatial/tracking.py` (`link_frames_gated`; the Cauchy path of `_link_soft`;
+`link_frames_pda` plus `_pda_joint_marginals`, `_pda_matrices`, `_pda_gate_g2`,
+`_wrap180`), counted by `ast`. Both true filters need five parameters tuned on
+the tuning split (X46); the soft arm tunes none beyond the c it inherits from
+the gate it replaces.
+
+Ledger: `docs/30_results/NUMBERS.md` X48.

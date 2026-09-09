@@ -22,6 +22,7 @@
 \usepackage{siunitx}
 \sisetup{detect-weight=true,detect-family=true,retain-explicit-plus}
 \usepackage[T1]{fontenc}
+\usepackage{microtype}
 \emergencystretch=2em
 \setlength{\intextsep}{3pt plus 1pt minus 1pt}
 \makeatletter
@@ -41,13 +42,19 @@
 \setlength{\belowdisplayskip}{3pt plus 1pt minus 1pt}
 \setlength{\abovedisplayshortskip}{2pt}
 \setlength{\belowdisplayshortskip}{2pt}
+\makeatletter
+\let\@oldthebibliography\thebibliography
+\renewcommand\thebibliography[1]{\@oldthebibliography{#1}%
+  \small\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}}
+\makeatother
 
 \title{One Robust Weight for Linking and Counting Sources\\
 in Higher-Order Ambisonic De-rendering}
 
 \name{Seungryeol Paik$^{1,2}$\thanks{This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).}}
 \address{$^1$KAIST InnoCORE AI Meta-Scientist, Korea Advanced Institute of Science and Technology (KAIST)\\
-$^2$Department of Intelligence and Information, Seoul National University (SNU)}
+$^2$Department of Intelligence and Information, Seoul National University (SNU)\\
+ORCID: https://orcid.org/0009-0005-5698-0751}
 
 \begin{document}
 \maketitle
@@ -55,9 +62,9 @@ $^2$Department of Intelligence and Information, Seoul National University (SNU)}
 
 \begin{abstract}
 De-rendering a higher-order ambisonic (HOA) mixture means recovering each
-source's dry stem and its trajectory over time. Between the per-frame direction estimates and the separator sits an association step, deciding which peak continues which track; reference implementations including ours use a hard angular gate. We remove that decision and reuse the angle it fixed as the scale of a robust weight, Cauchy's IRLS weight $\alpha(d)=1/(1+(d/c)^2)$, in the association update and in an existence mass with birth and death. Both uses were pre-registered on a held-out split of one production multitrack rendered to fifth-order HOA, where the association update is worth \SI{+1.14}{\dB} SI-SDR at no
-added compute and no new hyperparameter, and the existence mass lets the pipeline count its own sources, raising counting accuracy from \SI{46.9}{\percent} to \SI{78.8}{\percent}, the gain surviving blind counting. Our learned trajectory head instead underperforms narrowband
-MUSIC at this corpus size, and a textbook JPDA reaches the same association gain, so the weight buys cost, not accuracy. Four of nine pre-registered hypotheses failed and are reported in full.
+source's dry stem and its trajectory over time. Between the per-frame direction estimates and the separator sits an association step deciding which peak continues which track; reference implementations including ours gate hard on angle. We remove that decision and reuse the angle it fixed as the scale of a robust weight, Cauchy's IRLS weight $\alpha(d)=1/(1+(d/c)^2)$, in the association update and in an existence mass with birth and death. The association update is worth \SI{+1.14}{\dB} SI-SDR at no
+added compute and no new hyperparameter, the gain concentrated on the windows where the gate fails; the existence mass lets the pipeline count its own sources, raising counting accuracy from \SI{46.9}{\percent} to \SI{78.8}{\percent}, the gain surviving blind counting. A textbook JPDA reaches the same gain, which the weight matches with one scale and no filter state. Both uses were pre-registered on a held-out split of one production multitrack rendered to fifth-order HOA, where our learned trajectory head instead underperforms narrowband
+MUSIC at this corpus size. Four of nine pre-registered hypotheses failed and are reported in full.
 \end{abstract}
 
 \begin{keywords}
@@ -67,21 +74,21 @@ Ambisonics, source separation, direction of arrival, data association, robust es
 \section{Introduction}
 \label{sec:intro}
 
-\emph{De-rendering} recovers, from an HOA mixture, each source's dry stem and its direction over time. Neighbouring work returns a signal given the direction \cite{lluis2023,soundsculpt2025} or directional streams rather than dry objects \cite{compass2018}; \cite{arteaga2021} inverse-renders a cinematic mix without trajectories; \cite{wu2025trajectories} conditions separation on trajectories and refines them in simulation; \cite{kienegger2026,kienegger2026b} extract one moving speaker at a time from recorded HOA under a Bayesian tracker. None recovers both dry stems and trajectories for several moving sources in HOA on real production material.
+\emph{De-rendering} recovers each source's dry stem and direction from an HOA mixture. Neighbouring work returns a signal given the direction \cite{lluis2023,soundsculpt2025} or directional streams rather than dry objects \cite{compass2018}; \cite{arteaga2021} inverse-renders a cinematic mix without trajectories; \cite{wu2025trajectories} conditions separation on trajectories and refines them in simulation; \cite{kienegger2026,kienegger2026b} extract one moving speaker at a time from recorded HOA under a Bayesian tracker; \cite{guzik2022ntf} tracks and separates moving sources in the spherical-harmonic domain with a known count and no trajectory output. None recovers both dry stems and trajectories for several moving sources in HOA on real production material.
 
 Between the per-frame directions and the separator sits an \emph{association}
-step deciding which peak continues which track. Ours, like the field's reference implementations, used a hard angular gate: peaks beyond \SI{20}{\degree} are rejected and the track holds position. The DCASE SELD baselines ship the same decision (\texttt{thresh\_unify}$=$\SI{15}{\degree}, \texttt{lad\_doa\_thresh}$=$\SI{20}{\degree} \cite{dcase_baseline}). We delete it and reuse the replacing weight once more, on \emph{existence}.
+step deciding which peak continues which track. Ours, like the field's reference implementations, gated hard: peaks beyond \SI{20}{\degree} are rejected and the track holds. The DCASE SELD baselines ship the same decision (\texttt{thresh\_unify}$=$\SI{15}{\degree}, \texttt{lad\_doa\_thresh}$=$\SI{20}{\degree} \cite{dcase_baseline}). We delete it and reuse the replacing weight once more, on \emph{existence}.
 
-The mechanisms are all known: soft association is probabilistic data association \cite{barshalom1975,fortmann1983}, on the sphere \cite{traa2014}, differentiable inside a localiser's loss \cite{adavanne2021} or with a varying count \cite{diazguerra2023}; the weight is Cauchy's IRLS weight \cite{black1996}, one of a family \cite{barron2019}; the existence recursion is IPDA \cite{musicki1994} in deterministic single-hypothesis form; the offline pass is fixed-interval smoothing. Ours is inference-time and gradient-free; the novelty is the measurement, what these decisions are worth in separation dB inside a de-rendering pipeline.
+The mechanisms are all known: soft association is probabilistic data association \cite{barshalom1975,fortmann1983}, on the sphere \cite{traa2014}, differentiable inside a localiser's loss \cite{adavanne2021} or with a varying count \cite{diazguerra2023}; the weight is Cauchy's IRLS weight \cite{black1996}, one of a family \cite{barron2019}; the existence recursion is IPDA \cite{musicki1994} in deterministic single-hypothesis form; the offline pass is fixed-interval smoothing. Robust M-estimators already sit on the other side of this step, inside the angle estimate \cite{ollila2024mdoa} and inside the filter update of bearings-only tracks \cite{li2026rsckf}. Ours is inference-time and gradient-free, on the link: the components are known, and what is new is that placement and the measurement of what it is worth in separation dB against textbook JPDA.
 
 Three contributions follow, each with its number and its failure.
 (1)~We diagnose the hard gate: its error arrives in bursts that carry the
 measured gain, dropping the gate trades those bursts for jitter, and a multi-measurement update collapses track identity.
-(2)~As the association update, $\alpha$ is worth \SI{+1.14}{\dB} SI-SDR and \ang{-7.23} with $k$ known, at no added compute and no new hyperparameter. A textbook JPDA \cite{fortmann1983} reaches the same gain held out and is not shown unequal (H6a failed), so we claim cost, not accuracy. (3)~As an existence mass, $\alpha$ lets the pipeline count its own sources, \SI{78.8}{\percent} against \SI{46.9}{\percent} for our feature counter, the soft gain surviving blind counting; it does not close the gap to known $k$ (H1 failed).
+(2)~As the association update, $\alpha$ is worth \SI{+1.14}{\dB} SI-SDR and \ang{-7.23} with $k$ known, at no added compute and no new hyperparameter. A textbook JPDA \cite{fortmann1983} reaches the same gain held out and is not shown unequal (H6a failed), so we claim cost and simplicity, not accuracy. (3)~As an existence mass, $\alpha$ lets the pipeline count its own sources, \SI{78.8}{\percent} against \SI{46.9}{\percent} for our feature counter, the soft gain surviving blind counting; it does not close the gap to known $k$ (H1 failed).
 
 Three further results are not uses of the weight. Learning the front
 end does not help: a \num{14.6}\,M-parameter trajectory head loses to narrowband MUSIC \cite{schmidt1986} by \SI{5.16}{\dB} $[+4.24,+6.06]$ on 128 of 160 held-out windows, a corpus-size result at 47 training scenes, not a verdict on learned de-rendering. No learned lever survives once association is soft, including a 161-parameter association weight that passed on tuning and failed held out (H5, Sec.~\ref{sec:negative}). Offline smoothing adds \SI{+0.43}{\dB}, but an RTS smoother matches it, so it is not a third job of the weight. A companion submission \cite{paik2027v2} replaces this
-pipeline's count and link with a set-prediction model under Hungarian matching on the same corpus and split; it separates better and localises worse, but needs training, compute and trajectory supervision. It read this split once under its own pre-registration ($n=80$ windows, a different draw from the same 31 scenes) and once on a disjoint recovered split.
+pipeline's count and link with a set-prediction model under Hungarian matching on the same corpus and split; it separates better and localises worse, but needs training and trajectory supervision, and read this split once under its own pre-registration ($n=80$ windows, a different draw from the same 31 scenes) and once on a disjoint recovered split.
 
 \section{Task, pipeline and protocol}
 \label{sec:setup}
@@ -89,14 +96,14 @@ pipeline's count and link with a set-prediction model under Hungarian matching o
 \textbf{Task and pipeline.} From a fifth-order ambisonic mixture of $k$ moving
 sources we recover $k$ dry stems and trajectories along the chain HOA mixture $\rightarrow$ narrowband MUSIC peaks per frame \cite{schmidt1986} $\rightarrow$ \emph{association} (link peaks to tracks, count sources) $\rightarrow$ a matched beamformer per trajectory $\rightarrow$ a mask network $\rightarrow$ dry stems. Only association changes.
 
-\textbf{The arms.} The hard-gate baseline is the shipped pipeline; the proposed system adds the soft weight and \emph{selective escalation}, which re-runs windows flagged by a model-free jitter statistic through a joint maximum-likelihood refinement, \SI{3.9}{\second} each (\SI{+1.8}{\second} per window over the split). Two counters appear: our \emph{feature counter}, a head-free threshold on the top-1 to top-3 MUSIC peak separation transferred from synthetic scenes, and the \emph{existence counter} (Sec.~\ref{sec:method}).
+\textbf{The arms.} The hard-gate baseline is the shipped pipeline; the proposed system adds the soft weight and \emph{selective escalation}, re-running windows flagged by a model-free jitter statistic through a joint maximum-likelihood refinement, \SI{3.9}{\second} each (\SI{+1.8}{\second} per window over the split). Two counters appear: our \emph{feature counter}, a head-free threshold on the top-1 to top-3 MUSIC peak separation transferred from synthetic scenes, and the \emph{existence counter} (Sec.~\ref{sec:method}).
 
-\textbf{Data.} The corpus is Ambisonic-DML \cite{paik2026ambdml}, a multitrack piece whose real production stems, at original mix levels, are rendered at \SI{16}{\kHz} to fifth-order HOA (36 channels) on synthetic trajectories, every stem on its own; $k \in \{2,3\}$, $n=160$ \SI{4}{\second} cuts per split at distinct offsets within the scenes (159 of 160), split by scene into 47 training, 11 tuning and 31 held-out. % X22
-Splits are scene-disjoint within one production and timeline, testing generalisation across sources rather than scenes or rooms, and form no independent clusters, hence the block bootstrap.
+\textbf{Data.} The corpus is Ambisonic-DML \cite{paik2026ambdml}, whose real production stems, at original mix levels, are rendered at \SI{16}{\kHz} to fifth-order HOA (36 channels) on synthetic trajectories, every stem on its own; $k \in \{2,3\}$, $n=160$ \SI{4}{\second} cuts per split at distinct offsets within the scenes (159 of 160), split by scene into 47 training, 11 tuning and 31 held-out. % X22
+Splits are scene-disjoint within one production and timeline, testing generalisation across sources rather than rooms, and form no independent clusters, hence the block bootstrap.
 
 \textbf{Implementation.} Front end: \SI{80}{\ms} frames, \SI{40}{\ms} hop; the $36\times36$ covariance averaged over four STFT sub-frames and four bands over 0.13--\SI{8}{\kHz}; MUSIC on a rank-3 subspace over a 642-point Fibonacci grid, peaks under a \SI{30}{\degree} exclusion cone, $k_{\max}=3$ per frame whatever $k$. Separator: a fifth-order matched beam along the trajectory, then a \num{2.0}\,M-parameter mask network on the log beam, log omni, their ratio and the beam--omni phase cosine (a unit mask is the beamformer), trained with permutation-invariant SI-SDR on synthetic scenes, fine-tuned on training scenes; the \num{14.6}\,M-parameter trajectory head never sees held-out scenes. Code, pre-registrations and the scene generator will be released; the corpus is licensed and cannot be.
 
-\textbf{Metrics.} SI-SDR \cite{leroux2019} on the dry stems is primary, SA-SDR \cite{vonneumann2022} once beside it, always as \emph{paired} differences. The effect being sparse, the paired mean leads with each arm's median beside it, never one arm's median minus another's. Intervals are bootstrap with $10^4$ resamples; the windows being cuts from one timeline, the headline also carries a moving-block bootstrap, widening it to at most $[+0.44, +1.67]$ without crossing zero. Angular error is a per-frame Hungarian matching, rectangular when $\hat{k}\ne k$ (an unmatched reference leaves the angle, charged in the count); ``localised within \SI{20}{\degree}'' is the share of matched source-frames inside it. Blind-$k$ arms are scored non-injectively: an under-count makes one estimate serve two sources, a surplus going where it costs least.
+\textbf{Metrics.} SI-SDR \cite{leroux2019} on the dry stems is primary, SA-SDR \cite{vonneumann2022} once beside it, always as \emph{paired} differences. The effect being sparse, the paired mean leads with each arm's median beside it. Intervals are bootstrap with $10^4$ resamples; the windows being cuts from one timeline, the headline also carries a moving-block bootstrap, widening it to at most $[+0.44, +1.67]$ without crossing zero. Angular error is a per-frame Hungarian matching, rectangular when $\hat{k}\ne k$ (an unmatched reference leaves the angle, charged in the count); ``localised within \SI{20}{\degree}'' is the share of matched source-frames inside it. Blind-$k$ arms are scored non-injectively: an under-count makes one estimate serve two sources, a surplus going where it costs least.
 
 \textbf{Protocol.} Every threshold and lever was chosen on tuning; each held-out read followed a rule registered before it (Table~\ref{tab:proto}). Table~\ref{tab:assoc} is the tuning
 family at $m=7$; block (0), the \SI{5.16}{\dB} head comparison and the ablation moving the second read's gain from escalation to association re-aggregate read windows, uncorrected. In
@@ -126,14 +133,14 @@ third & H1--H5 one family, $m=5$, no primary endpoint & H2, H3, H4 pass; H1, H5 
 fourth & H6a--H6d, $m=4$, margin \SI{0.5}{\dB}; H6d expected to fail & H6b, H6c pass; H6a, H6d fail & ---\\
 \bottomrule
 \end{tabular}
-\vspace{-3pt}
+\vspace{-7pt}
 \end{table}
 
 \section{One weight, two uses}
 \label{sec:method}
 
 \textbf{(1) Association.} Let $\mathbf{u}$ be a track's direction as a unit
-vector, $\mathbf{v}$ the peak assigned to it by Hungarian matching on angular distance and $d$ the angle between them. The baseline gates hard at $c$: $\mathbf{u} \leftarrow \mathbf{v}$ if $d \le c$, unchanged otherwise, so a source moving faster than $c$ per frame is never followed and its error grows. We replace the gate with a weighted step toward the peak (normalised interpolation, a chordal approximation of the geodesic),
+vector, $\mathbf{v}$ the peak assigned to it by Hungarian matching on angular distance and $d$ the angle between them. The baseline gates hard at $c$: $\mathbf{u} \leftarrow \mathbf{v}$ if $d \le c$, unchanged otherwise, so a source moving faster than $c$ per frame is never followed. We replace the gate with a weighted step toward the peak (normalised interpolation, a chordal approximation of the geodesic),
 %
 \begin{equation}
 \mathbf{u} \leftarrow \frac{(1-\alpha)\,\mathbf{u} + \alpha\,\mathbf{v}}
@@ -149,7 +156,7 @@ The form of $\alpha$ follows from the Cauchy loss, not from empirical choice: fo
 the line-process limit of the same loss, $\alpha$ projected onto $\{0,1\}$ at
 $d=c$ \cite{black1996}, buying immunity to a wrong peak at the cost of every correct but distant one. The soft update adds no compute, replacing a comparison with a weighted average of two unit vectors. Three variants are measured: a Gaussian weight at the same scale, a PDA-shaped update in which every peak contributes to every track, and the same with joint exclusivity, from the marginals of the injective track-to-peak events. The last two reuse $\alpha$ as an association likelihood but carry none of the machinery of \cite{barshalom1975,fortmann1983} (no Kalman state, innovation covariance, clutter density, $p_D$ or gate), so we call them \emph{shaped} and run the textbook filters beside them.
 
-\textbf{(2) Existence.} The result above assumes $k$ known, so we apply $\alpha$ again as a \emph{detection probability}, in the manner of IPDA \cite{musicki1994}, replacing the feature counter. Each track carries a mass $q\in[0,1]$; linearising the Bayes update about the current mass collapses the recursion to exponential forgetting,
+\textbf{(2) Existence.} The result above assumes $k$ known, so we apply $\alpha$ again as a \emph{detection probability}, after IPDA \cite{musicki1994}, replacing the feature counter. Each track carries a mass $q\in[0,1]$; linearising the Bayes update about the current mass collapses the recursion to exponential forgetting,
 %
 \begin{equation}
 q \leftarrow (1-\gamma)\,q + \gamma\,\alpha(d)\,\mathbf{1}[\text{assigned}],
@@ -161,7 +168,7 @@ It is not the Bernoulli limit (clutter-free miss branch $(1-p_D)q/(1-p_D q)$ \ci
 dies; $\hat{k}$ counts tracks of mean mass at least $0.5$. This use is not free: it adds $\gamma$, the radius $3c$ and four thresholds frozen on tuning (counter \SI{95.6}{\percent} accurate, \SI{94.4}{\percent}
 cross-validated), one of which fails to transfer (Sec.~\ref{sec:limits}). The mass serves only as a counter: $\hat{k}$ goes to the linker of \eqref{eq:soft} and the tracker's trajectories are discarded, keeping them losing \SI{1.7}{\dB} because a variable track count breaks the fixed-$k$ re-ordering.
 
-\textbf{An offline pass, separately motivated.} De-rendering is offline, so we drop the causal constraint and fit the whole window in the chordal metric by IRLS, minimising $\sum_f \rho_c(e_f)$,
+\textbf{An offline pass, separately motivated.} Being offline, we drop the causal constraint and fit the whole window in the chordal metric by IRLS, minimising $\sum_f \rho_c(e_f)$,
 $e_f=\lVert\mathbf{u}_f-\mathbf{m}_f\rVert$, against
 $\lambda\sum_f\lVert\mathbf{u}_f-\mathbf{u}_{f+1}\rVert^2$, $\lambda=16$ (squared chordal units per frame, a tuning plateau).
 
@@ -196,7 +203,7 @@ Blind-$k$ soft $-$ known-$k$ soft \textbf{(H1 fail)} & $-0.32$ $[-0.68, +0.03]$\
 Offline $-$ soft \textbf{(H4 pass)} & $+0.43$ $[+0.21, +0.67]$\,dB & $\{+0.15,$ $+0.74\}$\\
 \bottomrule
 \end{tabular}
-\vspace{-3pt}
+\vspace{-7pt}
 \end{table}
 
 \begin{figure}[!t]
@@ -204,10 +211,10 @@ Offline $-$ soft \textbf{(H4 pass)} & $+0.43$ $[+0.21, +0.67]$\,dB & $\{+0.15,$ 
 \includegraphics[width=\linewidth]{fig_window_delta_1p.pdf}
 \caption{Per-window paired SI-SDR difference, held out, sorted. Of 160 windows, 32\,\% gain and 12\,\% lose over \SI{1}{\dB}, median (dashed) \SI{+0.05}{\dB}; \SI{84}{\percent} improve in angular error, not the within-\ang{20} share of the text.}
 \label{fig:dist}
-\vspace{-3pt}
+\vspace{-7pt}
 \end{figure}
 
-\textbf{Oracle headroom and gain.} Given the true trajectory the separator reaches \SI{7.33}{\dB} against the baseline's \SI{3.40}{\dB}, a headroom of \SI{3.93}{\dB} $[+3.16, +4.73]$, of which the weight recovers \SI{29}{\percent} and the offline prior a further \SI{11}{\percent}. Of the system's \SI{+1.21}{\dB}, the association update supplies \SI{+1.14}{\dB}, SA-SDR moving \SI{+0.27}{\dB} and sources localised within \ang{20} rising from \SI{79.7}{\percent} to \SI{92.8}{\percent}. The remaining ${\approx}\,$\SI{0.07}{\dB} is escalation (\SI{+0.06}{\dB} paired, Table~\ref{tab:proto}), which adds nothing once association is soft; we carry the association number.
+\textbf{Oracle headroom and gain.} Given the true trajectory the separator reaches \SI{7.33}{\dB} against the baseline's \SI{3.40}{\dB}, a headroom of \SI{3.93}{\dB} $[+3.16, +4.73]$, of which the weight recovers \SI{29}{\percent} and the offline prior a further \SI{11}{\percent}. Of the system's \SI{+1.21}{\dB}, the association update supplies \SI{+1.14}{\dB}, SA-SDR moving \SI{+0.27}{\dB} and sources localised within \ang{20} rising from \SI{79.7}{\percent} to \SI{92.8}{\percent}. The remaining ${\approx}\,$\SI{0.07}{\dB} is escalation (\SI{+0.06}{\dB} paired, Table~\ref{tab:proto}), which adds nothing once association is soft.
 % X2
 
 \textbf{Gate width, kernel and scale.} Widening the gate does not reproduce the effect (Table~\ref{tab:assoc}): gates of \ang{40}, \ang{90} and \ang{180} (no rejection) and a constant-velocity tracker are each indistinguishable from the \ang{20} baseline. The soft weight leads all four and wins 126--128 windows by sign; after correction at $m=7$ it separates from the \ang{180},
@@ -245,26 +252,26 @@ Soft, Geman--McClure & $+0.47$ & $-1.69$ & $+0.07$\\
 \textbf{Soft, Cauchy (ours)} & $\mathbf{+0.55}\,[+0.21,+0.88]$ & $\mathbf{-3.05}$ & ---\\
 \bottomrule
 \end{tabular}
-\vspace{-3pt}
+\vspace{-7pt}
 \end{table}
 
 \textbf{Multi-measurement updates.} Letting every peak pull every track loses \SI{4.72}{\dB}, the average over the other sources collapsing track identity; joint exclusivity repairs \SI{2.97}{\dB} but still loses \SI{1.75}{\dB}. Neither shaped arm carries a state covariance, so we run the textbook filters in full, tuned on angular error alone: they beat those proxies by \SI{+4.16}{\dB} and \SI{+1.77}{\dB} (Table~\ref{tab:assoc}), and neither difference from our weight separates after correction at $m=9$ ($[-0.06,+1.21]$ against PDA, $[-0.28,+0.22]$ against JPDA).
 % X46
 
-\textbf{Textbook JPDA, held out (fourth read).} Registered before the read (H6a--H6d, $m=4$, margin \SI{0.5}{\dB}), both filters were run once held out at frozen parameters. Textbook JPDA beats the \ang{20} gate by \SI{+1.27}{\dB} $[+0.70,+1.87]$ on 101 windows and by \ang{-7.36}: our association gain, reached by a classical filter. Against it our weight ties by every point statistic (\SI{-0.13}{\dB} $[-0.58,+0.32]$, 79--81 by sign, angle \ang{+0.12}) but the corrected bound $[-0.74,+0.44]$ misses the \SI{0.5}{\dB} margin, so \textbf{H6a fails}: equality is not established, and superiority over JPDA fails as pre-stated \textbf{(H6d)}. Against textbook PDA both pass: \SI{+1.69}{\dB} $[+0.98,+2.41]$, corrected $[+0.78,+2.59]$ \textbf{(H6b, H6c)}. PDA alone is worse than the hard gate (\SI{-0.55}{\dB} $[-1.23,+0.11]$), joint exclusivity being the repair (\SI{+1.82}{\dB}). Over JPDA the weight offers cost, not accuracy: one Cauchy-weighted step with no filter state, gate, clutter model or joint enumeration.
-% X47
+\textbf{Textbook JPDA, held out (fourth read).} Registered before the read (H6a--H6d, $m=4$, margin \SI{0.5}{\dB}), both filters were run once held out at frozen parameters. Textbook JPDA beats the \ang{20} gate by \SI{+1.27}{\dB} $[+0.70,+1.87]$ on 101 windows and by \ang{-7.36}: our association gain, reached by a classical filter. Against it our weight ties by every point statistic (\SI{-0.13}{\dB} $[-0.58,+0.32]$, 79--81 by sign, angle \ang{+0.12}) but the corrected bound $[-0.74,+0.44]$ misses the \SI{0.5}{\dB} margin, so \textbf{H6a fails}: equality is not established, and superiority over JPDA fails as pre-stated \textbf{(H6d)}. Against textbook PDA both pass: \SI{+1.69}{\dB} $[+0.98,+2.41]$, corrected $[+0.78,+2.59]$ \textbf{(H6b, H6c)}. PDA alone is worse than the hard gate (\SI{-0.55}{\dB} $[-1.23,+0.11]$), joint exclusivity being the repair (\SI{+1.82}{\dB}). Over JPDA the weight offers cost, not accuracy. At the association step alone it costs \SI{3.50}{\ms} per window against \SI{7.35}{\ms} for JPDA (tuning), both negligible against the pipeline; the saving is machinery, one scale $c$ against five ($q$, $r$, $P_G$, $\lambda$, $p_D$), no per-track state, no gate, no joint enumeration.
+% X47, X48
 
 \textbf{Blind source counting.} The existence mass raises $\hat{k}$ accuracy from \SI{46.9}{\percent} to \SI{78.8}{\percent}, worth \SI{+2.20}{\dB}, against 48--\SI{52}{\percent} for a constant $\hat{k}$. On tuning it beats $\hat{k}=2$ by \SI{+1.14}{\dB} $[+0.32,+2.00]$ but $\hat{k}=3$, which over-counts cheaply under our scoring, by only $+0.38$ $[-0.14,+0.91]$. Soft still beats hard by \SI{+1.19}{\dB} on 124 windows and by \ang{-6.69}, the size of the known-$k$ gain, and the known-$k$ hard arm by \SI{+0.82}{\dB} $[+0.17, +1.47]$, not separated after correction $\{-0.01, +1.66\}$. H1 fails: blind $k$ was to fall within \SI{0.5}{\dB} of known $k$, and the corrected bound $[-0.81,+0.12]$ around $-0.32$ misses it. The failure is local: the 126 windows counted right differ by \SI{0.00}{\dB} window for window, the deficit sitting on the 34 miscounted (\SI{-1.85}{\dB} $[-3.75, +0.06]$ on 25 under-counts, \SI{-0.63}{\dB} on 9 over-counts).
 
 \textbf{Two failure modes, one weight.} Under the \SI{20}{\degree} gate the error arrives in bursts: 19 of 160 tuning windows hold a run of $\ge$\SI{1}{\second} above \SI{20}{\degree}, the gain concentrates there (\SI{+3.71}{\dB} against \SI{+0.12}{\dB} elsewhere), and the weight removes it in 16. Without a gate the bursts vanish but every wrong peak is accepted: frame-to-frame error change rises from \ang{1.16} to
 \ang{1.53}, the statistic best correlated with the paired difference ($r_s=-0.43$).
 
-\textbf{Which windows move.} The paired median is \SI{+0.05}{\dB} with $k$ known (arm medians $+4.31$, $+5.42$): most windows are untouched (Fig.~\ref{fig:dist}). The stratum that moves is nameable without the reference: the 32\,\% gaining over \SI{1}{\dB} have a median baseline angular error of \ang{21.5}, outside their own gate, and \SI{6.92}{\dB} of oracle headroom, against \ang{4.2} and \SI{0.36}{\dB} elsewhere. The 12\,\% that lose have the widest level spread and are 65\,\% three-source, consistent with partial capture of the weaker track by a dominant peak the gate would have rejected, a mechanism we did not test. The offline prior also moves the median (\SI{+0.19}{\dB}, 120:40), but not past the classical smoother: an RTS pass on a constant-velocity model over the same causal output ties it ($-0.02$ $[-0.14,+0.11]$, 74/86), a quadratic loss matching the robust one ($<0.01$). That gain is temporal smoothing itself, not a third use of the weight.
+\textbf{Which windows move.} The paired median is \SI{+0.05}{\dB} with $k$ known (arm medians $+4.31$, $+5.42$): most windows are untouched (Fig.~\ref{fig:dist}). The stratum that moves is nameable without the reference: the 32\,\% gaining over \SI{1}{\dB} have a median baseline angular error of \ang{21.5}, outside their own gate, and \SI{6.92}{\dB} of oracle headroom, against \ang{4.2} and \SI{0.36}{\dB} elsewhere. The 12\,\% that lose have the widest level spread and are 65\,\% three-source, consistent with partial capture of the weaker track by a dominant peak the gate would have rejected, untested. The offline prior also moves the median (\SI{+0.19}{\dB}, 120:40), but not past the classical smoother: an RTS pass on a constant-velocity model over the same causal output ties it ($-0.02$ $[-0.14,+0.11]$, 74/86), a quadratic loss matching the robust one ($<0.01$), so that gain is temporal smoothing itself, not a third use of the weight.
 
 \section{What does not work}
 \label{sec:negative}
 
-\textbf{A learned association weight.} We put 161 parameters into the association step, a two-layer MLP on eight hand features (peak strength, contention, neighbours) replacing $\alpha$, trained on training-split trajectories and passing on tuning over three seeds ($+0.27/+0.33/+0.35$\,dB).
+\textbf{A learned association weight.} We put 161 parameters into the association step, a two-layer MLP on eight hand features (peak strength, contention, neighbours) replacing $\alpha$, trained on training-split trajectories, passing on tuning over three seeds ($+0.27/+0.33/+0.35$\,dB).
 Held out it gives \SI{+0.37}{\dB} $[+0.00, +0.77]$, median $+0.01$, corrected $[-0.11, +0.89]$, including zero \textbf{(H5 fail)}; the offline prior subsumes it on tuning.
 
 \textbf{Fourteen further levers} are null or negative on tuning. A closed-loop EM re-associating from the separated stems gains \SI{+1.9}{\dB} on the 6\,\% of windows where proximity fails, $+0.16$ overall; tripling the covariance context is worse ($-0.54$ $[-1.05,-0.09]$). The head's \SI{5.16}{\dB} deficit is a re-aggregation; an external SELD model \cite{pseldnets} does not transfer, so a fine-tuned one is the check we owe.

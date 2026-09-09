@@ -1,0 +1,120 @@
+{
+ "n_windows": 160,
+ "repeats": 3,
+ "seed": 0,
+ "side": "val",
+ "split_note": "TUNING SPLIT ONLY; timing only",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+ },
+ "frames": {
+  "mean": 99.0,
+  "min": 99,
+  "max": 99
+ },
+ "arms": {
+  "hard20": {
+   "ms_per_window_median": 2.388602530118078,
+   "ms_per_window_iqr": [
+    2.3044620756991208,
+    4.247353557730094
+   ],
+   "ms_per_window_mean": 3.1563108881528024,
+   "us_per_frame_median": 24.127298284020988,
+   "us_per_frame_iqr": [
+    23.277394704031522,
+    42.902561189192866
+   ],
+   "by_k": {
+    "2": 2.3180710850283504,
+    "3": 4.25824907142669
+   }
+  },
+  "soft": {
+   "ms_per_window_median": 3.4980694763362408,
+   "ms_per_window_iqr": [
+    3.4199969959445298,
+    5.9096105105709285
+   ],
+   "ms_per_window_mean": 4.505732405232266,
+   "us_per_frame_median": 35.334035114507486,
+   "us_per_frame_iqr": [
+    34.5454242014599,
+    59.6930354603124
+   ],
+   "by_k": {
+    "2": 3.4249209566041827,
+    "3": 5.954685038886964
+   }
+  },
+  "truepda": {
+   "ms_per_window_median": 6.65942596970126,
+   "ms_per_window_iqr": [
+    6.515452754683793,
+    10.258394497213885
+   ],
+   "ms_per_window_mean": 8.156889538804535,
+   "us_per_frame_median": 67.26692898688142,
+   "us_per_frame_iqr": [
+    65.81265408771509,
+    103.62014643650389
+   ],
+   "by_k": {
+    "2": 6.521207978948951,
+    "3": 10.290959966368973
+   }
+  },
+  "truejpda": {
+   "ms_per_window_median": 7.352115528192371,
+   "ms_per_window_iqr": [
+    7.158548571169376,
+    11.581843544263393
+   ],
+   "ms_per_window_mean": 9.129668509558542,
+   "us_per_frame_median": 74.26379321406435,
+   "us_per_frame_iqr": [
+    72.3085714259533,
+    116.98831862892315
+   ],
+   "by_k": {
+    "2": 7.179284002631903,
+    "3": 11.656560935080051
+   }
+  }
+ },
+ "jpda_events_per_frame": {
+  "mean": 7.755518693377568,
+  "max": 34,
+  "median": 7.0,
+  "by_k": {
+   "2": {
+    "mean": 4.457248653500898,
+    "max": 7
+   },
+   "3": {
+    "mean": 12.102484472049689,
+    "max": 34
+   }
+  }
+ },
+ "machinery": {
+  "hard20": {
+   "state": "k track positions (2k floats)",
+   "params": 1
+  },
+  "soft": {
+   "state": "k track positions (2k floats)",
+   "params": 1
+  },
+  "truepda": {
+   "state": "k Kalman means x (4) + covariances P (4x4)",
+   "params": 5
+  },
+  "truejpda": {
+   "state": "k Kalman means x (4) + covariances P (4x4) + joint-event table",
+   "params": 5
+  }
+ }
+}
