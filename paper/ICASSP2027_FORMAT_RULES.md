@@ -6,7 +6,7 @@ Any branch/repo/worktree that builds one of these papers MUST keep these invaria
 - Deadline 2026-09-16 23:59:59 UTC-12. No extension.
 - Max 5 pages. Pages 1–4: technical content/figures/refs. Page 5: ONLY references, funding acknowledgements, Compliance-with-Ethical-Standards statement. No body text, figures or tables on page 5.
 - Template: the 2027 kit's spconf.sty + IEEEbib.bst (identical bytes to the copies in each paper dir as of 2026-09-09; do not swap for IEEEtran). Do NOT use ICASSP 2025 templates.
-- ORCID: every author needs one; entered ONLY in the CMS submission form (author-confirmed ORCID: https://orcid.org/0009-0005-5698-0751). NOT printed in the PDF (decision 2026-09-09).
+- ORCID (author-confirmed 2026-09-09): https://orcid.org/0009-0005-5698-0751 — enter in the CMS form; not printed on the PDF.
 - Author names on the PDF must match the CMS form exactly (name + order). Not blind: real name/affiliation on the PDF.
 - Title: bold, ALL CAPS (spconf uppercases automatically), no LaTeX math in the title, Unicode-representable.
 - Fonts: Times (spconf default). Minimum 9 pt everywhere incl. captions/tables (\small = 9 pt is the floor; \footnotesize/\scriptsize are below it).
