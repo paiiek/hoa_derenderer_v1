@@ -22,14 +22,12 @@ ship = json.load(open(sys.argv[2]))["rows"]
 d = np.array([r.get("classic_esc", r["classic_cond"])["si_sdr"] for r in new]) \
     - np.array([r["classic_cond"]["si_sdr"] for r in ship])
 
-fig, a = plt.subplots(1, 1, figsize=(3.35, 1.45))
+fig, a = plt.subplots(1, 1, figsize=(3.35, 0.86))
 s = np.sort(d)[::-1]
 a.bar(np.arange(len(s)), s, width=1.0,
       color=np.where(s > 0, "#2b6cb0", "#c53030"))
 a.axhline(0, lw=0.6, color="k")
 a.axhline(np.median(d), lw=0.8, ls="--", color="k")
-a.set_title(f"SI-SDR: mean {d.mean():+.2f}, median {np.median(d):+.2f} dB",
-            fontsize=7.5, pad=3)
 a.set_ylabel(r"$\Delta$ (dB)", fontsize=7)
 a.set_xlabel("window, sorted (improvements first)", fontsize=7)
 a.tick_params(labelsize=6, length=2, pad=1)
