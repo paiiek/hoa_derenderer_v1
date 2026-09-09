@@ -99,7 +99,7 @@ https://github.com/paiiek/hoa_derenderer_v2
 ## Acknowledgement
 
 This work was supported by the InnoCORE program of the Ministry of Science and ICT
-(AI Meta-Scientist, N10260110). Affiliations: InnoCORE AI Meta-Scientist, Korea Advanced Institute
+(AI Meta-Scientist, N10260110). Affiliations: KAIST InnoCORE AI Meta-Scientist, Korea Advanced Institute
 of Science and Technology (KAIST); Department of Intelligence and Information, Seoul National
 University (SNU).
 
