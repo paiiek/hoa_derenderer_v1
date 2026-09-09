@@ -15,6 +15,7 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+matplotlib.rcParams.update({'pdf.fonttype': 42, 'ps.fonttype': 42})  # ICASSP: no Type 3 fonts
 import numpy as np  # noqa: E402
 
 new = json.load(open(sys.argv[1]))["rows"]
@@ -22,18 +23,18 @@ ship = json.load(open(sys.argv[2]))["rows"]
 d = np.array([r.get("classic_esc", r["classic_cond"])["si_sdr"] for r in new]) \
     - np.array([r["classic_cond"]["si_sdr"] for r in ship])
 
-fig, a = plt.subplots(1, 1, figsize=(3.35, 1.3))
+fig, a = plt.subplots(1, 1, figsize=(3.30, 1.08))
 s = np.sort(d)[::-1]
 a.bar(np.arange(len(s)), s, width=1.0,
       color=np.where(s > 0, "#2b6cb0", "#c53030"))
 a.axhline(0, lw=0.6, color="k")
 a.axhline(np.median(d), lw=0.8, ls="--", color="k")
-a.set_ylabel(r"$\Delta$ (dB)", fontsize=7)
-a.set_xlabel("window, sorted (improvements first)", fontsize=7)
-a.tick_params(labelsize=6, length=2, pad=1)
+a.set_ylabel(r"$\Delta$ (dB)", fontsize=9)
+a.set_xlabel("window, sorted (improvements first)", fontsize=9)
+a.tick_params(labelsize=9, length=2, pad=1)
 for sp in ("top", "right"):
     a.spines[sp].set_visible(False)
-fig.tight_layout()
+fig.tight_layout(pad=0.2)
 fig.savefig("paper/fig_window_delta_1p.pdf")
 print("wrote paper/fig_window_delta_1p.pdf")
 print(f"SI-SDR  >+1 dB {100*(d>1).mean():.0f}%  <-1 dB {100*(d<-1).mean():.0f}%")
