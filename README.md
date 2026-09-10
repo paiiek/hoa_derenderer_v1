@@ -28,10 +28,10 @@ fifth-order HOA.
 Two honest negatives sit alongside those numbers. The learned trajectory head underperforms
 narrowband MUSIC at this corpus size. A textbook JPDA, implemented with Kalman state, innovation
 covariance, a chi-square validation gate, Poisson clutter and detection probability, and read once
-on the same held-out split, reaches the same association gain, and non-inferiority of our weight to
-JPDA at a 0.5 dB margin is not established. What the weight buys is therefore cost and simplicity,
-not accuracy: one Cauchy-weighted step with no filter state, no validation gate, no clutter model
-and no joint enumeration.
+on the same held-out split, reaches an indistinguishable association gain, and non-inferiority of
+our weight to JPDA at a 0.5 dB margin is not established. What the weight saves is therefore
+machinery, not accuracy: one Cauchy-weighted step with no filter state, no validation gate, no
+clutter model and no joint enumeration, at a per-window compute saving too small to matter.
 
 ## Repository layout
 
