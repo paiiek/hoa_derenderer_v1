@@ -257,7 +257,8 @@ def classic_tracks(mix, k, order, n_ctrl, tracker="cv", spec="bartlett", k_sub=3
         # the offline smoother: the reviewer question "why causal?" answered by
         # measurement rather than by argument.
         az, el = link_frames_soft_fb(az, el, gate_deg=soft_gate_deg)
-    elif tracker in ("softgauss", "softpda", "softjpda", "softhuber", "softgm"):
+    elif tracker in ("softgauss", "softpda", "softjpda", "softhuber", "softgm",
+                     "softconst"):
         # the two ablation siblings of the shipped soft linker: a different
         # robust weight at the same scale, and a PDA-shaped update in which
         # every peak contributes. Both answer reviewer questions about the
@@ -266,7 +267,7 @@ def classic_tracks(mix, k, order, n_ctrl, tracker="cv", spec="bartlett", k_sub=3
             az, el, gate_deg=soft_gate_deg,
             kernel={"softgauss": "gauss", "softpda": "pda",
                     "softjpda": "jpda", "softhuber": "huber",
-                    "softgm": "gm"}[tracker])
+                    "softgm": "gm", "softconst": "const"}[tracker])
     elif tracker in ("truepda", "truejpda"):
         # H: textbook PDA (Bar-Shalom & Tse 1975) and JPDA (Fortmann,
         # Bar-Shalom & Scheffe 1983) -- the real filters, with the Kalman
@@ -616,7 +617,8 @@ def main():
     ap.add_argument("--out", default="runs/b4_real_eval.json")
     ap.add_argument("--classic-tracker", default="cv",
                     choices=["nn", "cv", "gate", "soft", "softgauss", "softpda",
-                             "softjpda", "softhuber", "softgm", "softfb", "softrts",
+                             "softjpda", "softhuber", "softgm", "softconst",
+                             "softfb", "softrts",
                              "truepda", "truejpda",
                              "softadapt", "softglobal",
                              "softglobaladapt", "softglobalquad", "softbd",

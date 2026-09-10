@@ -201,11 +201,11 @@ Offline $-$ soft \mbox{\textbf{(H4 pass)}} & $+0.43$ $[+0.21, +0.67]$\,dB & $\{+
 PDA- and JPDA-shaped arms, but not the \ang{40} gate ($[-0.05, +0.60]$) or the tracker. The gain holds with more sources (rule pre-stated, front end run at $k_{\max}=k$): \SI{+0.69}{\dB} $[+0.34, +1.04]$ at $k=4$, \SI{+0.76}{\dB}
 $[+0.49, +1.02]$ at $k=5$, the first $k$ at which the paired median moves ($+0.30$).
 % X40
-Neither kernel nor scale is critical: softness matters, not the robust shape, and a constant $\alpha$ independent of $d$ is the control we did not run. Gaussian, Huber and Geman--McClure are indistinguishable from Cauchy (each minus Cauchy $-0.03$, $+0.04$, $-0.07$\,dB); over $c \in \{10,20,40,80\}$\si{\degree} the gain runs $+0.49$ to $+0.62$\,dB, a null $+0.31$\,dB at \ang{160}.
+Neither kernel nor scale is critical, nor the distance dependence: a constant $\alpha=\tfrac12$ that ignores $d$, plain exponential smoothing toward the peak, is not separable from Cauchy ($-0.18$ $[-0.44, +0.06]$\,dB, Table~\ref{tab:assoc}); what the gain needs is the soft update, not the robust shape. Gaussian, Huber and Geman--McClure differ from Cauchy by at most \SI{0.07}{\dB}; over $c \in \{10,20,40,80\}$\si{\degree} the gain runs $+0.49$ to $+0.62$\,dB, null ($+0.31$\,dB) at \ang{160}.
 
 \begin{table}[!tb]
 \centering
-\caption{\textbf{Tuning split, not held out.} Association family, $n=160$: paired SI-SDR (dB) and angle (\si{\degree}) vs the \ang{20} hard gate, then our weight minus that row; corrected at $m=7$ over the first seven rows.}
+\caption{\textbf{Tuning split, not held out.} Association family, $n=160$: paired SI-SDR (dB) and angle (\si{\degree}) vs the \ang{20} hard gate, then our weight minus that row; corrected at $m=7$ over the first seven rows; the constant-$\alpha$ control is later, uncorrected.}
 \label{tab:assoc}
 \small
 \setlength{\tabcolsep}{0.6pt}
@@ -225,6 +225,7 @@ JPDA-shaped & $-1.21\,[-1.74, -0.70]$ & $+1.47$ & $+1.75\,[+1.28, +2.25]$\\
 PDA \cite{barshalom1975} & $-0.02\,[-0.51, +0.45]$ & $-0.04$ & $+0.56\,[+0.13, +1.01]$\\
 JPDA \cite{fortmann1983} & $+0.56\,[+0.23, +0.91]$ & $-3.27$ & $-0.02\,[-0.20, +0.15]$\\
 Soft, Gauss. & $+0.52\,[+0.16, +0.89]$ & $-2.79$ & $+0.03\,[-0.16, +0.19]$\\ % X50
+Const.\ $\alpha{=}\tfrac12$ & $+0.37\,[-0.04, +0.77]$ & $-3.15$ & $+0.18\,[-0.06, +0.44]$\\ % X52
 \textbf{Soft, Cauchy} & $+0.55\,[+0.21, +0.88]$ & $-3.05$ & ---\\
 \bottomrule
 \end{tabular}
@@ -241,9 +242,9 @@ Held out (fourth read), both filters ran once at frozen parameters (H6a--H6d, $m
 \textbf{Two failure modes.} Under the \ang{20} gate the error arrives in bursts: 19 of 160 tuning windows hold a run of $\ge$\SI{1}{\second} above \ang{20}, the gain concentrates there (\SI{+3.71}{\dB} against \SI{+0.12}{\dB} elsewhere), and the weight removes it in 16. Without a gate the bursts vanish but every wrong peak is accepted: frame-to-frame error change rises from \ang{1.16} to
 \ang{1.53}, the statistic best correlated with the paired difference ($r_s=-0.43$).
 
-\textbf{Which windows move.} The paired median is \SI{+0.05}{\dB} with $k$ known (arm medians $+4.31$, $+5.42$): most windows untouched (Fig.~\ref{fig:dist}). The windows that move can be identified from the estimates alone, without the reference. The \SI{32}{\percent} gaining over \SI{1}{\dB} have median baseline angular error \ang{21.5}, outside their own gate, and \SI{6.92}{\dB} of oracle headroom, against \ang{4.2} and \SI{0.36}{\dB} elsewhere. The \SI{12}{\percent} that lose have the widest level spread and are \SI{65}{\percent} three-source. The offline prior also moves the median (\SI{+0.19}{\dB}, 120:40), but an RTS pass on a constant-velocity model over the same causal output ties it on tuning ($-0.02$ $[-0.14, +0.11]$, 74/86): that gain is temporal smoothing, not a third use of the weight.
+\textbf{Which windows move.} The paired median is \SI{+0.05}{\dB} with $k$ known: most windows untouched (Fig.~\ref{fig:dist}). The windows that move can be identified from the estimates alone, without the reference. The \SI{32}{\percent} gaining over \SI{1}{\dB} have median baseline angular error \ang{21.5}, outside their own gate, and \SI{6.92}{\dB} of oracle headroom, against \ang{4.2} and \SI{0.36}{\dB} elsewhere. The \SI{12}{\percent} that lose have the widest level spread and are \SI{65}{\percent} three-source. The offline prior also moves the median (\SI{+0.19}{\dB}, 120:40), but an RTS pass on a constant-velocity model over the same causal output ties it on tuning ($-0.02$ $[-0.14, +0.11]$, 74/86): that gain is temporal smoothing, not a third use of the weight.
 
-\textbf{What does not work: a learned association weight.}\label{sec:negative} We put 161 parameters into the association step, a two-layer MLP on eight hand-crafted features replacing $\alpha$, trained on training-split trajectories and passing on tuning over three seeds ($+0.27/+0.33/+0.35$\,dB).
+\textbf{What does not work: a learned association weight.}\label{sec:negative} We put 161 parameters into the association step, a two-layer MLP on eight hand-crafted features replacing $\alpha$, trained on training-split trajectories (three tuning seeds $+0.27/+0.33/+0.35$\,dB).
 Held out it gives \SI{+0.37}{\dB} $[+0.00, +0.77]$, median $+0.01$, corrected $[-0.11, +0.89]$, including zero \textbf{(H5 fail)}.
 
 \textbf{Fourteen further levers} are null or negative on tuning, among them a closed-loop EM re-association from the separated stems ($+0.16$ overall) and a tripled covariance context ($-0.54$ $[-1.05, -0.09]$). An external SELD model \cite{pseldnets} does not transfer; fine-tuning one here is untested.
@@ -252,14 +253,14 @@ Held out it gives \SI{+0.37}{\dB} $[+0.00, +0.77]$, median $+0.01$, corrected $[
 \section{Limitations and conclusion}
 \label{sec:limits}
 
-The corpus is a single production, \emph{rendered, not recorded}. Stems and levels are real; the field is synthesised, without array imperfection, sensor noise or encoding error, favouring the classical front end. Under an EM32-like stress on tuning (\SI{20}{\dB} sensor noise, \SI{1}{\dB}/\ang{10} mismatch, order 3, diffuse \SI{-10}{\dB}, rule pre-stated) soft still beats hard, \SI{+1.27}{\dB} $[+0.84, +1.72]$, MUSIC leading the learned trajectory head by less (\SI{+1.85}{\dB}). Across ten synthetic productions
+The corpus is a single production, \emph{rendered, not recorded}. Stems and levels are real; the field is synthesised, without array imperfection, sensor noise or encoding error, favouring the classical front end. Under an EM32-like stress on tuning (\SI{20}{\dB} sensor noise, \SI{1}{\dB}/\ang{10} mismatch, order 3, diffuse \SI{-10}{\dB}) soft still beats hard, \SI{+1.27}{\dB} $[+0.84, +1.72]$, MUSIC leading the learned trajectory head by less (\SI{+1.85}{\dB}). Across ten synthetic productions
 varying stem type, level spread (0--\SI{20}{\dB}), $k$, speed and room ($n=120$
 each), eight are clear of zero ($+0.12$ to $+3.69$\,dB). The two built on real speech and on Slakh music stems are null ($-0.21$ $[-0.79, +0.39]$ and $+0.10$ $[-0.44, +0.64]$); in both the hard gate rarely fails (median \ang{3.4} and \ang{3.5}). In this sweep the gain tracks how often the hard gate fails; the two productions with realistic stems also have the best-behaved gates, so corpus and gate failure are not separated.
 % NUMBERS: X43, X44, X45
 As a sign check on real Eigenmike recordings, on STARSS23 dev-test
-\cite{starss23}, first-order, 1363 four-second windows, measured DOA labels, $k\in\{1,2\}$ known, one read, the same weight at the same $c$ lowers the hard gate's angle from \ang{47.0} to \ang{33.7}, paired \ang{-13.3} $[-14.7, -12.0]$, winning 1025 to 320. This checks the sign under real array imperfection, not the magnitude, the front end being far from its fifth-order operating point; with $k$ given, only angle is checked.
+\cite{starss23}, first-order, 1363 four-second windows, measured DOA labels, $k\in\{1,2\}$ known, one read, the same weight at the same $c$ lowers the hard gate's angle from \ang{47.0} to \ang{33.7}, paired \ang{-13.3} $[-14.7, -12.0]$. This checks the sign under real array imperfection, not the magnitude, the front end being far from its fifth-order operating point; with $k$ given, only angle is checked.
 
-The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right; the held-out split holds nearly twice the tuning split's share of such wide-spread windows. Standardising levels recovers about 3 of the 16.8 points lost from tuning; the rest sits on birth persistence, whose grid $\{12,18,25,35\}$ gives 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge. The counter is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; for it, $k\ge4$ and elevation are untested. Within these limits the gate's bursty failures are the target, one stateless weight is the remedy for both the link and the count, and the textbook JPDA that matches it shows the filter machinery is not required.
+The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right; the held-out split holds nearly twice the tuning split's share of such wide-spread windows. Standardising levels recovers about 3 of the 16.8 points lost from tuning; the rest sits on birth persistence, whose grid $\{12,18,25,35\}$ gives 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge. The counter is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; for it, $k\ge4$ and elevation are untested. Within these limits the gate's bursty failures are the target, one stateless soft update, not its robust shape, is the remedy for both the link and the count, and the textbook JPDA that matches it shows the filter machinery is not required either.
 
 \bibliographystyle{IEEEbib}
 \bibliography{refs}

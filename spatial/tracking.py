@@ -287,6 +287,14 @@ def _link_soft(az_est, el_est, gate_deg, kernel):
         if kernel == "huber":
             # Huber M-estimator IRLS weight: quadratic inside c, linear beyond
             return 1.0 if d <= c else float(c / d)
+        if kernel == "const":
+            # Control for "is it robustness, or just softness?": a constant
+            # step size that ignores d entirely, so the update is plain
+            # exponential smoothing toward the assigned peak. 1/2 is the
+            # matched constant -- it is the Cauchy weight at d = c -- so this
+            # arm differs from the shipped linker only in that the weight no
+            # longer falls away as the peak moves off the track.
+            return 0.5
         if kernel == "gm":
             # Geman-McClure IRLS weight: redescends faster than Cauchy
             return float(1.0 / (1.0 + (d / c) ** 2) ** 2)
