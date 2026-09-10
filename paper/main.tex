@@ -201,7 +201,7 @@ Offline $-$ soft \mbox{\textbf{(H4 pass)}} & $+0.43$ $[+0.21, +0.67]$\,dB & $\{+
 PDA- and JPDA-shaped arms, but not the \ang{40} gate ($[-0.05, +0.60]$) or the tracker. The gain holds with more sources (rule pre-stated, front end run at $k_{\max}=k$): \SI{+0.69}{\dB} $[+0.34, +1.04]$ at $k=4$, \SI{+0.76}{\dB}
 $[+0.49, +1.02]$ at $k=5$, the first $k$ at which the paired median moves ($+0.30$).
 % X40
-Neither kernel nor scale is critical, nor the distance dependence: a constant $\alpha=\tfrac12$ that ignores $d$, plain exponential smoothing toward the peak, is not separable from Cauchy ($-0.18$ $[-0.44, +0.06]$\,dB, Table~\ref{tab:assoc}); what the gain needs is the soft update, not the robust shape. Gaussian, Huber and Geman--McClure differ from Cauchy by at most \SI{0.07}{\dB}; over $c \in \{10,20,40,80\}$\si{\degree} the gain runs $+0.49$ to $+0.62$\,dB, null ($+0.31$\,dB) at \ang{160}.
+Neither kernel nor scale is critical, nor the distance dependence: a constant $\alpha=\tfrac12$ that ignores $d$, plain exponential smoothing toward the peak, is not separable from Cauchy ($-0.18$ $[-0.44, +0.06]$\,dB, Table~\ref{tab:assoc}); the soft update, not the robust shape, carries the gain, any residual being below what $n=160$ resolves. Gaussian, Huber and Geman--McClure differ from Cauchy by at most \SI{0.07}{\dB}; over $c \in \{10,20,40,80\}$\si{\degree} the gain runs $+0.49$ to $+0.62$\,dB, null ($+0.31$\,dB) at \ang{160}.
 
 \begin{table}[!tb]
 \centering
