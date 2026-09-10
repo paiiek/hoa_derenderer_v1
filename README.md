@@ -1,4 +1,4 @@
-# One Robust Weight for Linking and Counting Sources in Higher-Order Ambisonic De-rendering
+# Where the Hard Gate Fails: One Robust Weight for Linking and Counting Sources in Higher-Order Ambisonic De-rendering
 
 Companion code and review trail for a paper submitted to ICASSP 2027. The submitted manuscript is
 `paper/pdf/hoa_derenderer_v1_icassp2027.pdf`, four pages of content plus a references page.
