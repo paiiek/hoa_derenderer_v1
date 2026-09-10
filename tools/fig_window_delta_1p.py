@@ -23,7 +23,7 @@ ship = json.load(open(sys.argv[2]))["rows"]
 d = np.array([r.get("classic_esc", r["classic_cond"])["si_sdr"] for r in new]) \
     - np.array([r["classic_cond"]["si_sdr"] for r in ship])
 
-fig, a = plt.subplots(1, 1, figsize=(3.30, 0.74))
+fig, a = plt.subplots(1, 1, figsize=(3.30, 1.15))
 s = np.sort(d)[::-1]
 a.bar(np.arange(len(s)), s, width=1.0,
       color=np.where(s > 0, "#2b6cb0", "#c53030"))
