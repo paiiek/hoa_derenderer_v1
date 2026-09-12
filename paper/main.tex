@@ -23,8 +23,10 @@
 \sisetup{detect-weight=true,detect-family=true,retain-explicit-plus}
 \usepackage[T1]{fontenc}
 \usepackage{microtype}
+\usepackage[hidelinks,pdfusetitle]{hyperref} % clickable citations, sections, tables, equations
 \let\footnotesize\small % ICASSP 9 pt floor: the \thanks footnote must not be 8 pt
 \emergencystretch=2em
+\raggedbottom % spconf forces \flushbottom, which stretched p.1 paragraph gaps
 \setlength{\intextsep}{1pt plus 1pt minus 1pt}
 \makeatletter
 \renewcommand\section{\@startsection{section}{1}{\z@}%
