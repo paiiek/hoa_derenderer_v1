@@ -24,7 +24,6 @@
 \usepackage[T1]{fontenc}
 \usepackage{microtype}
 \usepackage[hidelinks,pdfusetitle]{hyperref} % clickable citations, sections, tables, equations
-\let\footnotesize\small % ICASSP 9 pt floor: the \thanks footnote must not be 8 pt
 \emergencystretch=2em
 \raggedbottom % spconf forces \flushbottom, which stretched p.1 paragraph gaps
 \setlength{\intextsep}{1pt plus 1pt minus 1pt}
@@ -54,7 +53,7 @@
 \title{Where the Hard Gate Fails: One Robust Weight for Linking\\
 and Counting Sources in Higher-Order Ambisonic De-rendering}
 
-\name{Seungryeol Paik$^{1,2}$\thanks{This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).}}
+\name{Seungryeol Paik$^{1,2}$}
 \address{$^1$KAIST InnoCORE AI Meta-Scientist, Korea Advanced Institute of Science and Technology (KAIST)\\
 $^2$Department of Intelligence and Information, Seoul National University (SNU)}
 
@@ -252,17 +251,32 @@ Held out it beats $\alpha$ by \SI{+0.37}{\dB} $[+0.00, +0.77]$, median $+0.01$, 
 \textbf{Fourteen further levers} are null or negative on tuning, among them a closed-loop EM re-association from the separated stems ($+0.16$ overall) and a tripled covariance context ($-0.54$ $[-1.05, -0.09]$). An external SELD model \cite{pseldnets} does not transfer; fine-tuning one here is untested.
 
 
-\section{Limitations and conclusion}
+\section{Discussion and limitations}
 \label{sec:limits}
 
-The corpus is a single production, \emph{rendered, not recorded}. Stems and levels are real; the field is synthesised, without array imperfection, sensor noise or encoding error, favouring the classical front end. Under an Eigenmike-like stress on tuning (\SI{20}{\dB} sensor noise, \SI{1}{\dB}/\ang{10} mismatch, order 3, diffuse \SI{-10}{\dB}) soft still beats hard, \SI{+1.27}{\dB} $[+0.84, +1.72]$, MUSIC leading the learned trajectory head by less (\SI{+1.85}{\dB}). Across ten synthetic productions
+\textbf{Bursts transfer to synthetic conditions.} Bursts are not specific to the rendered production. In two synthetic conditions of our renderer, one with mixed reverberation and one an image-source room, hard-gate bursts occur in 35 and 83 of 160 held-out-seed windows; soft beats hard there by \SI{+6.60}{\dB} and \SI{+4.05}{\dB}, elsewhere by $-0.14$ and $-0.31$\,dB, and the change in longest run tracks the paired difference ($\rho=-0.72$, $-0.62$). % X29
+This suggests a check before replacing a gate: on annotated windows, count runs of \SI{1}{\second} or more beyond it. We have not tested this check on a new production.
+
+\textbf{Why a stateless weight.} Our JPDA-shaped arm degrades as tracks are added: on tuning it trails the weight by \SI{0.60}{\dB} at $k=2$ and \SI{3.27}{\dB} at $k=3$, consistent with track coalescence. % X27
+Textbook JPDA, with its validation gate and Kalman state, recovers this (Table~\ref{tab:assoc}); the weight needs neither, and it is differentiable, so the link could sit inside a learned de-renderer such as \cite{paik2027v2}.
+
+\textbf{Limitations.} The corpus is a single production, \emph{rendered, not recorded}. Stems and levels are real; the field is synthesised, without array imperfection, sensor noise or encoding error, favouring the classical front end. Under an Eigenmike-like stress on tuning (\SI{20}{\dB} sensor noise, \SI{1}{\dB}/\ang{10} mismatch, order 3, diffuse \SI{-10}{\dB}) soft still beats hard, \SI{+1.27}{\dB} $[+0.84, +1.72]$, MUSIC leading the learned trajectory head by less (\SI{+1.85}{\dB}). Across ten synthetic productions
 varying stem type, level spread (0--\SI{20}{\dB}), $k$, speed and room ($n=120$
 each), eight are clear of zero ($+0.12$ to $+3.69$\,dB). The two built on real speech and on Slakh music stems are null ($-0.21$ $[-0.79, +0.39]$ and $+0.10$ $[-0.44, +0.64]$); in both the hard gate rarely fails (median \ang{3.4} and \ang{3.5}). In this sweep the gain tracks how often the hard gate fails; the two productions with real stems also have the best-behaved gates, so corpus and gate failure are not separated.
 % NUMBERS: X43, X44, X45
 On real Eigenmike recordings, STARSS23 dev-test
 \cite{starss23}, first-order, 1363 four-second windows, measured DOA labels, $k\in\{1,2\}$ known, one read, the same weight at the same $c$ lowers the hard gate's angle from \ang{47.0} to \ang{33.7}, paired \ang{-13.3} $[-14.7, -12.0]$: a check of sign under real array imperfection, not of magnitude, with the front end far from its fifth-order operating point.
 
-The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right; the held-out split holds nearly twice the tuning split's share of such wide-spread windows. Standardising levels recovers about 3 of the 16.8 points lost from tuning; the rest sits on birth persistence, whose grid $\{12,18,25,35\}$ gives 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge. The counter is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; for it, $k\ge4$ and elevation are untested. Within these limits the gate's bursty failures are the target; one stateless soft update, its robust shape not separable on tuning, remedies the link, and the same weight counts the sources.
+The counter misses \emph{quiet} sources: under-counted three-source windows span \SI{26.1}{\dB} loudest-to-quietest against \SI{21.0}{\dB} when counted right; the held-out split holds nearly twice the tuning split's share of such wide-spread windows. Standardising levels recovers about 3 of the 16.8 points lost from tuning; the rest sits on birth persistence, whose grid $\{12,18,25,35\}$ gives 88.1/93.8/95.6/\SI{90.6}{\percent}, a sharp ridge. The counter is near-binary at $k\in\{2,3\}$ with $k_{\max}=3$; for it, $k\ge4$ and elevation are untested. A level-aware birth rule is untested.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+A hard angular gate fails in bursts, and on tuning those bursts carry most of the soft link's gain. Replacing the gate with a soft update such as its Cauchy weight is a stateless, one-line change worth \SI{+1.14}{\dB} SI-SDR held out; as an existence mass, the same weight raises count accuracy from \SI{46.9}{\percent} to \SI{78.8}{\percent}. A textbook JPDA reaches an indistinguishable gain, but needs a Kalman state and five parameters. Across productions the gain tracks how often the gate fails, though not separably from the corpus.
+
+\section{Acknowledgements}
+
+This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).
 
 \bibliographystyle{IEEEbib}
 \bibliography{refs}
