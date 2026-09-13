@@ -1,4 +1,4 @@
-# Where the Hard Gate Fails: One Robust Weight for Linking and Counting Sources in Higher-Order Ambisonic De-rendering
+# Where the Hard Gate Fails: Soft Association for Linking and Counting Sources in Higher-Order Ambisonic De-rendering
 
 Companion code and review trail for a paper submitted to ICASSP 2027. The submitted manuscript is
 `paper/pdf/hoa_derenderer_v1_icassp2027.pdf`, four pages of content plus a references page.
@@ -90,7 +90,7 @@ https://github.com/paiiek/hoa_derenderer_v2
 ```bibtex
 @misc{paik2026robustweight,
   author = {Seungryeol Paik},
-  title  = {One Robust Weight for Linking and Counting Sources in Higher-Order Ambisonic De-rendering},
+  title  = {Soft Association for Linking and Counting Sources in Higher-Order Ambisonic De-rendering},
   year   = {2026},
   note   = {Submitted to ICASSP 2027}
 }
