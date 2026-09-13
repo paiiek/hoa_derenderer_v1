@@ -1,35 +1,81 @@
-# ICASSP 2027 format rules — applies to ALL three submissions (vid2spatial, hoa_derender v1, hoa_derender v2)
-Source: https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php + ICASSP2027_Paper_Templates.zip (verified 2026-09-09).
-Any branch/repo/worktree that builds one of these papers MUST keep these invariants.
+<!-- copy of /home/seung/mmhoa/ICASSP2027_Paper_Templates/ICASSP2027_SUBMISSION_RULES.md (canonical); updated 2026-09-13 -->
+# ICASSP 2027 — submission rules and decisions (canonical, verified 2026-09-13)
 
-## Hard rules (violations = automatic reject/withdrawal)
+Applies to every ICASSP 2027 paper in this workspace (hoa_derender v1, hoa_derender v2, vid2spatial).
+Copies: `hoa_derender/paper/ICASSP2027_FORMAT_RULES.md`, `hoa_derender_v2/paper/icassp/ICASSP2027_FORMAT_RULES.md`.
+If a copy and this file disagree, this file wins.
+
+## 0. Official sources (the user says: use exactly these)
+- Paper Kit page: https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php
+  (snapshot `paper_kit_page_2026-09-13.html` in this folder)
+- Template zip (Google Drive, from the user): https://drive.google.com/file/d/1Kl3PL0kEvPWqPwe-1UjxdX-WczUXr1JR/view
+  Stored as `/home/seung/mmhoa/ICASSP2027_Paper_Templates.zip`, extracted in this folder
+  (spconf.sty, IEEEbib.bst, Template.tex/.pdf, WordTemplate.doc, format.pdf/.ps, Author-PDF-Guide-V32.pdf).
+- Policies snapshots: `sps_policies_2026-09-13.html` (https://2027.ieeeicassp.org/sps-policies/),
+  `author_guidelines_2026-09-13.html`, `editorial_policies_2026-09-13.html`.
+- Style file hashes (sha1 prefix): spconf.sty `e6aba4946a`, IEEEbib.bst `784bd7628e`.
+  Both hoa_derender papers use byte-identical copies (checked 2026-09-13). The ICASSP 2026 template folders
+  in mmhoa have the same two files, but always copy from THIS folder.
+
+## 1. Hard rules (Paper Kit; violation = rejection)
 - Deadline 2026-09-16 23:59:59 UTC-12. No extension.
-- Max 5 pages. Pages 1–4: technical content/figures/refs. Page 5: ONLY references, funding acknowledgements, Compliance-with-Ethical-Standards statement. No body text, figures or tables on page 5.
-- Template: the 2027 kit's spconf.sty + IEEEbib.bst (identical bytes to the copies in each paper dir as of 2026-09-09; do not swap for IEEEtran). Do NOT use ICASSP 2025 templates.
-- ORCID (author-confirmed 2026-09-09): https://orcid.org/0009-0005-5698-0751 — enter in the CMS form; not printed on the PDF.
-- Author names on the PDF must match the CMS form exactly (name + order). Not blind: real name/affiliation on the PDF.
-- Title: bold, ALL CAPS (spconf uppercases automatically), no LaTeX math in the title, Unicode-representable.
-- Fonts: Times (spconf default). Minimum 9 pt everywhere incl. captions/tables (\small = 9 pt is the floor; \footnotesize/\scriptsize are below it).
-- PDF: all fonts embedded+subsetted, Type 1 preferred, NO Type 3 (matplotlib: pdf.fonttype=42, or outline with `gs -dNoOutputFonts`), no security, Letter or A4, ≤5 MB, no page numbers (spconf sets \pagestyle{empty}), filename `Paik.pdf`.
-- Abstract 100–150 words, identical to the CMS abstract field; ≤5 keywords.
-- A "relation to prior work" discussion must be present in the body.
-- Max 9 submissions per author.
+- Max 5 pages. Pages 1–4: technical content, figures, references. Page 5: ONLY references, funding
+  acknowledgements, and a Compliance with Ethical Standards statement. Anything else on page 5 = rejected.
+  (Kit Template.tex still carries the older sentence "fifth page … only references"; the Paper Kit page is the
+  current rule and explicitly allows funding acknowledgements and the ethics statement on page 5.)
+- Not blind: "ICASSP does not perform blind reviews, so be sure to include the author list in your submitted paper."
+  Author names/order on the PDF must match the CMS form exactly (single-anonymous review: reviewers see authors).
+- Every author needs an ORCID in the CMS form (not printed). Seungryeol Paik: 0009-0005-5698-0751.
+- Title bold ALL CAPS (spconf does it); no LaTeX math in the title.
+- Font >= 9 pt everywhere incl. captions and tables: no \scriptsize / \footnotesize / \tiny. Times; Type 1/TrueType.
+- No page numbers. Letter (or A4). All fonts embedded and subset, Type 3 avoided (target 0), no PDF security, <= 5 MB.
+- Abstract about 100–150 words, identical to the CMS abstract field. Up to 5 keywords.
+- A "relation to prior work" discussion must be present (separate section or elsewhere in the body).
+- Filename = first author's surname: `Paik.pdf`.
+- Max 9 submissions per author. No multiple simultaneous submissions of the same paper.
 
-## Author block (canonical, copy verbatim)
-\name{Seungryeol Paik$^{1,2}$\thanks{This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).}}
-\address{$^1$KAIST InnoCORE AI Meta-Scientist, Korea Advanced Institute of Science and Technology (KAIST)\\
-$^2$Department of Intelligence and Information, Seoul National University (SNU)}
+## 2. Policies (not Paper Kit hard rules) and our decisions
+- Preprints: arXiv.org explicitly allowed; "does not count as a prior publication" (sps-policies).
+- Compliance with Ethical Standards: sps-policies, under "Human and/or Animal Subjects": "reporting on compliance
+  with ethical standards is required (irrespective of whether ethical approval was needed for the study)";
+  example "This is a numerical simulation study for which no ethical approval was required."
+  The Paper Kit only says page 5 MAY contain it and refers to the policies for WHEN it is needed.
+  DECISION 2026-09-13 (user): not included, as in all previous accepted papers (ICASSP 2026 DML, Lang2SPAT).
+  If added later: one short paragraph on page 5 titled "Compliance with Ethical Standards"; re-check page 5 fits.
+- AI-generated content: author-guidelines: content generated by AI (text, figures, images, code) "shall be
+  disclosed in the acknowledgments section" (system, sections, level); editing/grammar assistance is outside the
+  intent, disclosure "recommended". Not a format check. DECISION 2026-09-13 (user): not included.
+- Funding acknowledgement: allowed on page 5 (Paper Kit page) or as \thanks on the author name (Template.tex).
+  hoa_derender v1/v2 use a page-5 "Acknowledgements" section (InnoCORE, MSIT, AI Meta-Scientist, N10260110).
+- Self-plagiarism: iThenticate runs on submissions. v1 vs v2 verbatim 8-gram overlap measured 1.5 %
+  (author block, acknowledgement, one +1.14 dB phrase, one scoring sentence) — fine.
 
-## Build + compliance check (authoritative engine = real pdflatex, TeX Live at ~/texlive/2025)
-export PATH=$HOME/texlive/2025/bin/x86_64-linux:$PATH
-pdflatex main; bibtex main; pdflatex main; pdflatex main
-pdfinfo main.pdf   # Pages ≤ 5, Letter
-pdffonts main.pdf  # every row: emb=yes, sub=yes, no "Type 3"
-Then confirm page 5 begins with REFERENCES (pdftotext). Tectonic/XeTeX builds substitute Latin Modern and are NOT authoritative for page count.
+## 3. CMS form choices (hoa_derender, 2026-09-13)
+- Contact author: Seungryeol Paik, paik402@snu.ac.kr (single author on both).
+- Student flag: author decides by enrolment status at submission (affects student awards/travel only).
+- Topics (final recommendation):
+  v1 primary 9.3.2 Spatial audio recording and reproduction [AA-ENV-ACQN], secondary 9.1.2 Audio and speech
+  source separation [AA-AUD-SEP]; v2 primary [AA-AUD-SEP], secondary [AA-ENV-ACQN]
+  (primaries crossed so the companion papers do not land in one reviewer pool; array-processing and tracking
+  topics rejected: rendered HOA, reviewers would probe array imperfection).
+- Titles: v1 "Where the Hard Gate Fails: Soft Association for Linking and Counting Sources in Higher-Order
+  Ambisonic De-rendering"; v2 "Separating an Unknown Number of Moving Sources from Higher-Order Ambisonics by Set Prediction".
+- Upload bundles: `~/upload/ICASSP2027_v1_upload.zip`, `~/upload/ICASSP2027_v2_upload.zip`
+  (Paik.pdf + CMS_FORM.txt with title/author/ORCID/affiliations/abstract/keywords; v1 also arxiv/).
+  Submit v1 and v2 separately; both files are named Paik.pdf.
 
-## Status 2026-09-09
-| paper | pages | refs start | Type 3 | ≥9 pt | overfull |
-|---|---|---|---|---|---|
-| vid2spatial (mmhoa-vid2spatial worktree) | 5 | p5 | none | tables still use \scriptsize (fixing → 6 pp) | 0 |
-| hoa_derender v1 (~/mmhoa/hoa_derender) | 5 | p5 | fixed (fig_window_delta_1p outlined; script patched) | 3× \scriptsize remain (fixing → 6 pp) | 0 |
-| hoa_derender v2 (mmhoa-hoa-derender-v2 worktree) | 5 | p5 | none | enforced (\small) | 0 |
+## 4. Pre-submission check (run for every paper, every rebuild)
+```
+export PATH=$HOME/texlive/2025/bin/x86_64-linux:$PATH      # no latexmk
+pdflatex main; bibtex main; pdflatex main; pdflatex main; pdflatex main
+pdfinfo main.pdf | grep -E 'Pages|Page size|Encrypted'      # 5, letter, no
+pdffonts main.pdf | grep -c 'Type 3'                        # 0; every font emb=yes sub=yes
+grep -c Overfull main.log; grep -ci undefined main.log      # 0, 0
+grep -v '^\s*%' main.tex | grep -E '\\(scriptsize|footnotesize|tiny)'   # nothing
+pdftotext -f 4 -l 4 main.pdf - | tail                       # body ends on page 4
+pdftotext -f 5 -l 5 main.pdf - | head                       # page 5 starts with ACKNOWLEDGEMENTS/REFERENCES
+pdftotext main.pdf - | python3 -c "import sys;t=sys.stdin.read();print(len(t.split('ABSTRACT',1)[1].split('Index Terms',1)[0].split()))"  # 100-150
+sha1sum spconf.sty IEEEbib.bst                               # e6aba4946a, 784bd7628e
+```
+Also: author block identical to CMS form; filename Paik.pdf; abstract pasted into CMS matches the PDF
+(check Greek letters and superscripts, e.g. v1 alpha(d) = 1/(1+(d/c)^2)).
