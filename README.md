@@ -85,9 +85,7 @@ traces to the file it came from. The synthetic generator is self-contained and d
 Every read of the held-out split was pre-registered before the read; the registrations are in
 `docs/40_novelty/*_prereg.md`. The split has been read four times and is now **closed**.
 
-`docs/REVIEW_STATUS.md` is the single redemption table across all review rounds, and
-`docs/30_results/NUMBERS.md` is the authority for every number. The review originals are the
-`paper/REVIEW_*.md` ledgers.
+`docs/30_results/NUMBERS.md` is the authority for every number.
 
 </details>
 
